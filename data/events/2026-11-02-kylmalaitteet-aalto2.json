@@ -1,0 +1,43 @@
+{
+  "attribution": "ei nimetty",
+  "category": "kyber",
+  "claimant": "EU-komissaari Hansen; Romanian kyberviranomainen",
+  "confidence": "epaily",
+  "countries": [
+    "FI",
+    "EE",
+    "SE",
+    "BE",
+    "LU",
+    "IE",
+    "NL",
+    "DE",
+    "RO",
+    "GB"
+  ],
+  "date": "2026-11-02",
+  "finland": true,
+  "origin": "viikkokatsaus",
+  "published": "2026-11-03",
+  "sources": [
+    {
+      "d": "2026-11-03",
+      "t": "AFP/The Local DK: European countries snared in freezer cyberattacks",
+      "u": "https://www.thelocal.dk/20261103/fridge-cyberattack-on-supermarkets-across-europe-prompts-eu-warning"
+    },
+    {
+      "d": "2026-11-04",
+      "t": "Al Jazeera: EU urges action as Germany, Romania and UK report attacks",
+      "u": "https://aljazeera.com/news/2026/11/4/eu-urges-action-as-germany-romania-and-uk-report-supermarket-cyberattacks"
+    },
+    {
+      "d": "2026-11-04",
+      "t": "LRT: Cyberattacks spare Lithuania",
+      "u": "https://lrt.lt/en/news-in-english/19/3104650/cyberattacks-on-supermarket-refrigeration-systems-spare-lithuania-retailers-say"
+    }
+  ],
+  "summary": "Myös Suomessa, Virossa ja Ruotsissa. EU-komissaari Hansen kutsui iskuja tahalliseksi yritykseksi häiritä elintarvikeketjua; Romanian kyberviranomainen ei epäile valtiollista toimijaa. Belgian syyttäjä tutkii.",
+  "thread": "kylmalaitteet",
+  "title": "Toinen kylmälaiteiskujen aalto ainakin 11 maassa",
+  "week": 45
+}

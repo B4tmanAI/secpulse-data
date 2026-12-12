@@ -1,0 +1,24 @@
+{
+  "attribution": "ei nimetty",
+  "category": "painostus",
+  "claimant": "Puolustusvoimat",
+  "confidence": "viranomainen",
+  "countries": [
+    "FI"
+  ],
+  "date": "2026-12-11",
+  "finland": true,
+  "origin": "paivittainen",
+  "published": "2026-12-11",
+  "sources": [
+    {
+      "d": "2026-12-11",
+      "t": "Yle News: Finland again restricts sea and airspace in eastern Gulf",
+      "u": "https://yle.fi/a/74-20261862"
+    }
+  ],
+  "summary": "Puolustusvoimat rajoitti varotoimena ilma- ja meriliikennettä itäisellä Suomenlahdella 11.12. noin klo 3.30–5.00, jotta viranomaiset voisivat torjua mahdollisia harhautuvia droonia. Yle ei raportoi, että yksikään drooni olisi tullut Suomen ilmatilaan; vastaavia rajoituksia on tehty syksyllä useita kertoja. Yle viittaa Reutersiin, jonka mukaan Leningradin alueen kuvernööri kertoi Venäjän ampuneen alas yli 50 droonia alueella perjantaina.",
+  "thread": "suomenlahti-droonit",
+  "title": "Puolustusvoimat rajoitti jälleen ilma- ja meriliikennettä itäisellä Suomenlahdella",
+  "week": 50
+}

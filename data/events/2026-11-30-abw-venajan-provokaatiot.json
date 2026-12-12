@@ -1,0 +1,24 @@
+{
+  "attribution": "Venäjä",
+  "category": "sabotaasi",
+  "claimant": "ABW",
+  "confidence": "viranomainen",
+  "countries": [
+    "PL"
+  ],
+  "date": "2026-11-30",
+  "finland": false,
+  "origin": "viikkokatsaus",
+  "published": "2026-11-30",
+  "sources": [
+    {
+      "d": "2026-11-30",
+      "t": "ABW: Rosyjskie służby płacą za prowokacje w Polsce. ABW ujawnia mechanizm i zatrzymuje wykonawców",
+      "u": "https://www.abw.gov.pl/pl/aktualnosci/2854,Rosyjskie-sluzby-placa-za-prowokacje-w-Polsce-ABW-ujawnia-mechanizm-i-zatrzymuje.html"
+    }
+  ],
+  "summary": "ABW kertoo, että Venäjän erikoispalvelut maksavat ihmisille, usein Ukrainan kansalaisille, muistomerkkien töhrimisestä UPA-aiheisilla teksteillä ja QR-koodeilla Telegramin kautta annetuin ohjein (ABW:n mukaan korkeintaan 500 dollaria teosta). Marraskuussa pidätettiin epäiltyjä Łódźissa, Poznańissa ja Gdańskin/Gdynian alueella; Łódźin epäilty on kolmen kuukauden tutkintavankeudessa, kun taas Poznańin kahden epäillyn osalta tuomioistuin ei määrännyt vangitsemista ja syyttäjä valitti. ABW sai QR-koodien taustasivuston estettyä.",
+  "thread": null,
+  "title": "ABW: Venäjän palvelut maksavat provokaatioista Puolassa – kolme tapausta marraskuussa",
+  "week": 49
+}

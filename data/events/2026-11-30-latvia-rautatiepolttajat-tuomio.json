@@ -1,0 +1,29 @@
+{
+  "attribution": "ei nimetty",
+  "category": "sabotaasi",
+  "claimant": "Riian kaupunginoikeus (LETA:n mukaan)",
+  "confidence": "oikeus",
+  "countries": [
+    "LV"
+  ],
+  "date": "2026-11-30",
+  "finland": false,
+  "origin": "viikkokatsaus",
+  "published": "2026-11-30",
+  "sources": [
+    {
+      "d": "2026-05-26",
+      "t": "VDD: VDD seeks criminal prosecution against a group of persons for arson in the interests of a foreign state",
+      "u": "https://vdd.gov.lv/en/news/press-releases/vdd-seeks-criminal-prosecution-against-a-group-of-persons-for-arson-in-the-interests-of-a-foreign-state"
+    },
+    {
+      "d": "2026-11-30",
+      "t": "LSM (LETA): Railway arsonists get prison sentences in Latvia",
+      "u": "https://eng.lsm.lv/article/society/crime/30.11.2026-railway-arsonists-get-prison-sentences-in-latvia.a674118/"
+    }
+  ],
+  "summary": "Riian kaupunginoikeus tuomitsi 30.11. kaksi miestä rautatiekohteiden tuhopoltosta ja ulkovallan avustamisesta Latviaa vastaan: vankeutta 5 v 10 kk ja 5 v 4 kk sekä neljän vuoden koeaika. Tuomiot ovat valituskelpoisia (Riian alueoikeuteen). Kaksi muuta syytettyä oli saanut aiemmin tuomion sopimusmenettelyssä; VDD tutki neljä Riian rautatiepolttoa (kolme lokakuussa 2025, yksi tammikuussa 2026). Lähteet puhuvat vain ulkovallasta eivätkä nimeä Venäjää.",
+  "thread": null,
+  "title": "Latvia: kaksi miestä tuomittiin rautatiepoltoista ja ulkovallan avustamisesta",
+  "week": 49
+}

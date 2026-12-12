@@ -1,0 +1,29 @@
+{
+  "attribution": "Venäjä",
+  "category": "sabotaasi",
+  "claimant": "KAPO",
+  "confidence": "viranomainen",
+  "countries": [
+    "EE"
+  ],
+  "date": "2026-11-02",
+  "finland": false,
+  "origin": "viikkokatsaus",
+  "published": "2026-11-02",
+  "sources": [
+    {
+      "d": "2026-11-02",
+      "t": "ERR: Russian citizen expelled",
+      "u": "https://news.err.ee/1610183218/russian-citizen-expelled-to-prevent-activities-that-threaten-estonia"
+    },
+    {
+      "d": "2026-11-07",
+      "t": "ERR: 400 Estonian students in Russia face recruitment risk",
+      "u": "https://news.err.ee/1610189221/400-estonian-students-in-russia-face-recruitment-risk-warns-kapo"
+    }
+  ],
+  "summary": "KAPOn mukaan Karabeskinilla oli yhteyksiä Venäjän tiedusteluun. KAPO varoitti 7.11. myös Venäjällä opiskelevien virolaisten värväysriskistä.",
+  "thread": null,
+  "title": "Viro karkotti KAPOn suosituksesta Venäjän kansalaisen",
+  "week": 45
+}

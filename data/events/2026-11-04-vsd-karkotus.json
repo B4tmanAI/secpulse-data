@@ -1,0 +1,29 @@
+{
+  "attribution": "ei nimetty",
+  "category": "sabotaasi",
+  "claimant": "Liettuan VSD",
+  "confidence": "viranomainen",
+  "countries": [
+    "LT"
+  ],
+  "date": "2026-11-04",
+  "finland": false,
+  "origin": "viikkokatsaus",
+  "published": "2026-11-04",
+  "sources": [
+    {
+      "d": "2026-11-04",
+      "t": "LRT/BNS: Lithuania expels three Ukrainians",
+      "u": "https://lrt.lt/en/news-in-english/19/3103112/lithuania-expels-three-ukrainians-accused-of-working-for-foreign-intelligence-services"
+    },
+    {
+      "d": "2026-11-05",
+      "t": "LRT: expelled before doing any actual damage – VSD",
+      "u": "https://lrt.lt/en/news-in-english/19/3105180/three-ukrainians-expelled-from-lithuania-before-doing-any-actual-damage-vsd"
+    }
+  ],
+  "summary": "VSD:n mukaan he tekivät maksua vastaan tehtäviä vihamielisille tiedustelupalveluille; maata ei nimetty.",
+  "thread": null,
+  "title": "VSD karkotti kolme ukrainalaista",
+  "week": 45
+}

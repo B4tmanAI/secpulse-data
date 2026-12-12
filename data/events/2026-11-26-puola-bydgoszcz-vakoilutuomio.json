@@ -1,0 +1,29 @@
+{
+  "attribution": "Venäjä",
+  "category": "sabotaasi",
+  "claimant": "ABW; Bydgoszczin tuomioistuin",
+  "confidence": "oikeus",
+  "countries": [
+    "PL"
+  ],
+  "date": "2026-11-26",
+  "finland": false,
+  "origin": "paivittainen",
+  "published": "2026-12-08",
+  "sources": [
+    {
+      "d": "2026-12-08",
+      "t": "ABW: Chciał szpiegować dla Rosji. ABW rozpoznała jego zamiary i udaremniła współpracę z wywiadem",
+      "u": "https://www.abw.gov.pl/pl/aktualnosci/2860,Chcial-szpiegowac-dla-Rosji-ABW-rozpoznala-jego-zamiary-i-udaremnila-wspolprace-.html"
+    },
+    {
+      "d": "2026-12-08",
+      "t": "Notes from Poland: Polish man who thought he was spying for Russia but was actually reporting to undercover agent convicted",
+      "u": "https://notesfrompoland.com/2026/12/08/polish-man-who-thought-he-was-spying-for-russia-but-was-actually-reporting-to-undercover-agent-convicted/"
+    }
+  ],
+  "summary": "Bydgoszczin tuomioistuin tuomitsi 26.11. puolalaismiehen kolmeksi vuodeksi vankeuteen vakoilun yrityksestä; tuomio ei ole lainvoimainen ja tuli julki 8.12. Mies luuli toimivansa Venäjän tiedustelulle, mutta oli yhteydessä ABW:n peitetehtävissä olleeseen virkamieheen.",
+  "thread": null,
+  "title": "Puola: mies tuomittiin yrityksestä vakoilla Venäjälle",
+  "week": 50
+}

@@ -1,0 +1,29 @@
+{
+  "attribution": "Venäjä",
+  "category": "painostus",
+  "claimant": "PST (Norjan suojelupoliisi), Agderin aluepäällikkö",
+  "confidence": "viranomainen",
+  "countries": [
+    "NO"
+  ],
+  "date": "2026-12-08",
+  "finland": false,
+  "origin": "paivittainen",
+  "published": "2026-12-08",
+  "sources": [
+    {
+      "d": "2026-12-08",
+      "t": "Fædrelandsvennen: Avdekket russisk spionasje i Agder",
+      "u": "https://www.fvn.no/nyheter/lokalt/n/0vKo3o/avdekket-russisk-spionasje-i-agder-frykter-sabotasjeaksjoner"
+    },
+    {
+      "d": "2026-12-09",
+      "t": "Agder Press: Avdekket russisk spionasje i Agder",
+      "u": "https://apress.no/avdekket-russisk-spionasje-i-agder/"
+    }
+  ],
+  "summary": "Norjan suojelupoliisi PST vahvisti, että Venäjän tiedusteluun kytkeytyneet henkilöt ovat kartoittaneet kohteita Agderin alueella Etelä-Norjassa. Agder Pressin mukaan PST:n aluepäällikkö arvioi, että Norjassa on syytä odottaa sabotaasia, mahdollisina kohteina muun muassa puolustusteollisuus ja yhteiskunnan kriittiset toiminnot.",
+  "thread": null,
+  "title": "PST: Venäjän tiedustelu on kartoittanut kohteita Agderissa",
+  "week": 50
+}

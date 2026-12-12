@@ -1,0 +1,24 @@
+{
+  "attribution": "ei nimetty",
+  "category": "painostus",
+  "claimant": "Latvian puolustusvoimat",
+  "confidence": "epaily",
+  "countries": [
+    "LV"
+  ],
+  "date": "2026-10-18",
+  "finland": false,
+  "origin": "viikkokatsaus",
+  "published": "2026-10-24",
+  "sources": [
+    {
+      "d": "2026-10-24",
+      "t": "LSM: Crashed drone found in Alūksne district",
+      "u": "https://eng.lsm.lv/article/society/defence/24.10.2026-crashed-drone-found-in-aluksne-district.a668940/"
+    }
+  ],
+  "summary": "Arvioidaan pudonneen 18.10.; alkuperää tutkitaan.",
+  "thread": "baltia-droonit",
+  "title": "Pudonnut lennokki löytyi Alūksnen piiristä",
+  "week": 43
+}

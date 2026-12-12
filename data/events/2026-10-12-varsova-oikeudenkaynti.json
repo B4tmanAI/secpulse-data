@@ -1,0 +1,25 @@
+{
+  "attribution": "Venäjä",
+  "category": "sabotaasi",
+  "claimant": "Puolan syyttäjä",
+  "confidence": "oikeus",
+  "countries": [
+    "PL",
+    "LT"
+  ],
+  "date": "2026-10-12",
+  "finland": false,
+  "origin": "viikkokatsaus",
+  "published": "2026-10-12",
+  "sources": [
+    {
+      "d": "2026-10-12",
+      "t": "Notes from Poland: Four go on trial in Warsaw over arson attacks",
+      "u": "https://notesfrompoland.com/2026/10/12/four-go-on-trial-in-warsaw-over-arson-attacks-carried-out-on-russian-orders/"
+    }
+  ],
+  "summary": "Syyttäjän mukaan neljän miehen oli määrä tehdä sabotaaseja ja terroritekoja Venäjän tiedustelun toimeksiannosta keväällä 2024.",
+  "thread": null,
+  "title": "Varsovassa alkoi oikeudenkäynti Venäjän toimeksiannosta tehdyistä tuhopoltoista",
+  "week": 42
+}

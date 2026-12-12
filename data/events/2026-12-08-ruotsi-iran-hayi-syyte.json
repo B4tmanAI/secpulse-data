@@ -1,0 +1,30 @@
+{
+  "attribution": "Iran",
+  "category": "sabotaasi",
+  "claimant": "Ruotsin syyttäjäviranomainen (syyttäjä Carl Mellberg)",
+  "confidence": "oikeus",
+  "countries": [
+    "SE",
+    "DE"
+  ],
+  "date": "2026-12-08",
+  "finland": false,
+  "origin": "paivittainen",
+  "published": "2026-12-08",
+  "sources": [
+    {
+      "d": "2026-12-08",
+      "t": "AFP (Times of Israel): Iraqi charged with plotting synagogue attacks in Germany and Sweden",
+      "u": "https://www.timesofisrael.com/iraqi-charged-with-plotting-synagogue-attacks-in-germany-sweden/"
+    },
+    {
+      "d": "2026-12-08",
+      "t": "Belga (Brussels Times): Iraqi national charged with planning attacks on synagogues",
+      "u": "https://www.brusselstimes.com/world/2441806/iraqi-national-charged-with-planning-attacks-on-synagogues"
+    }
+  ],
+  "summary": "Ruotsin syyttäjä nosti 8.12. syytteen Belgiassa asuvaa Irakin kansalaista vastaan terroririkoksen valmistelusta: syytteen mukaan hän välitti kohdetietoja iskuihin Malmön ja Kölnin synagogiin sekä juutalaisyhteisöön kytkeytyvää ruotsalaista vastaan HAYI-ryhmän lukuun, jonka syyttäjä sanoo olevan yhteydessä Iranin hallintoon. Iskut eivät toteutuneet; mies on ollut vangittuna huhtikuusta ja kiistää syytteet, oikeudenkäynti on 15.–22.12.",
+  "thread": null,
+  "title": "Ruotsi: syyte Iraniin kytketyn HAYI-ryhmän synagogaiskujen valmistelusta",
+  "week": 50
+}

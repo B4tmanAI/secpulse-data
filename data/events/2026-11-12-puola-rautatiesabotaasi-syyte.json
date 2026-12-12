@@ -1,0 +1,29 @@
+{
+  "attribution": "Venäjä",
+  "category": "sabotaasi",
+  "claimant": "Puolan valtakunnansyyttäjä ja keskusrikospoliisi CBŚP",
+  "confidence": "oikeus",
+  "countries": [
+    "PL"
+  ],
+  "date": "2026-11-12",
+  "finland": false,
+  "origin": "paivittainen",
+  "published": "2026-11-12",
+  "sources": [
+    {
+      "d": "2026-11-12",
+      "t": "CBŚP: Akt oskarżenia w sprawie dywersji na torach kolejowych",
+      "u": "https://cbsp.policja.pl/cbs/aktualnosci/283794,Akt-oskarzenia-w-sprawie-dywersji-na-torach-kolejowych-Wazna-rola-funkcjonariusz.html"
+    },
+    {
+      "d": "2026-11-12",
+      "t": "Notes from Poland: Poland indicts Ukrainian man for assisting in rail sabotage on behalf of Russia",
+      "u": "https://notesfrompoland.com/2026/11/12/poland-indicts-ukrainian-man-for-assisting-in-rail-sabotage-on-behalf-of-russia/"
+    }
+  ],
+  "summary": "Puolan valtakunnansyyttäjä nosti syytteen Volodymyr B:tä vastaan osallistumisesta Venäjän tiedustelun toimintaan ja avunannosta marraskuun 2025 rautatiesabotaaseihin Mikan ja Gołąbin lähellä. Varsinaiset tekijät poistuivat Puolasta, ja heistä on annettu eurooppalaiset pidätysmääräykset.",
+  "thread": null,
+  "title": "Syyte ukrainalaismiehelle avusta Varsova–Lublin-radan sabotaaseihin",
+  "week": 46
+}

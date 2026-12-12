@@ -1,0 +1,173 @@
+{
+  "annual": [
+    {
+      "lang": "en",
+      "q": "intelligence service annual threat assessment Russia {kk}"
+    },
+    {
+      "lang": "sv",
+      "q": "Säpo lägesbild MUST årsöversikt {kk}"
+    },
+    {
+      "lang": "no",
+      "q": "PST nasjonal trusselvurdering E-tjenesten Fokus {kk}"
+    },
+    {
+      "lang": "da",
+      "q": "PET FE trusselsvurdering {kk}"
+    },
+    {
+      "lang": "de",
+      "q": "Verfassungsschutzbericht BfV Lagebild {kk}"
+    },
+    {
+      "lang": "fi",
+      "q": "Supo kansallinen turvallisuuskatsaus {kk}"
+    }
+  ],
+  "domain": [
+    {
+      "d": "nato.int",
+      "q": "statement {kk}"
+    },
+    {
+      "d": "ac.nato.int",
+      "q": "intercept {kk}"
+    },
+    {
+      "d": "kam.lt",
+      "q": "{kk}"
+    },
+    {
+      "d": "kapo.ee",
+      "q": "{kk}"
+    },
+    {
+      "d": "vsd.lt",
+      "q": "{kk}"
+    },
+    {
+      "d": "sakerhetspolisen.se",
+      "q": "{kk}"
+    },
+    {
+      "d": "pet.dk",
+      "q": "{kk}"
+    },
+    {
+      "d": "mi5.gov.uk",
+      "q": "threat warning {kk}"
+    },
+    {
+      "d": "gov.uk",
+      "q": "Russia sabotage warning {pvm}"
+    },
+    {
+      "d": "polisen.se",
+      "q": "sabotage spionage {kk}"
+    },
+    {
+      "d": "politi.dk",
+      "q": "sabotage spionage {kk}"
+    },
+    {
+      "d": "traficom.fi",
+      "q": "GNSS häirintä {kk}"
+    },
+    {
+      "d": "easa.europa.eu",
+      "q": "GNSS interference {kk}"
+    }
+  ],
+  "note": "Vakiohaut päivittäiselle ajolle. Lisää eiliseen päivämäärä tai kuukausi hakuun. allowed_domains: vain yksi verkkotunnus kerrallaan. 25.11.2026: haut, jotka Pi-keräimen syötteet kattavat (Yle, ERR, LRT, Notes from Poland, EU:n neuvosto, Europol, EUvsDisinfo, NPSA, NCSC UK), poistettiin. Syyttäjähaut (Generalbundesanwalt) poistettiin, koska syyttäjiä ei seurata. annual-haut ajetaan kerran kuussa (viikkotarkistus).",
+  "search": [
+    {
+      "lang": "en",
+      "q": "Russia sabotage espionage arrest Europe {pvm}"
+    },
+    {
+      "lang": "en",
+      "q": "drone airspace violation Poland Lithuania Latvia Estonia {pvm}"
+    },
+    {
+      "lang": "en",
+      "q": "shadow fleet tanker Baltic Sea {kk}"
+    },
+    {
+      "lang": "en",
+      "q": "GPS jamming Baltic aviation {kk}"
+    },
+    {
+      "lang": "fi",
+      "q": "Venäjä vakoilu sabotaasi Suomi {pvm}"
+    },
+    {
+      "lang": "fi",
+      "q": "alueloukkaus Suomi drooni {pvm}"
+    },
+    {
+      "lang": "sv",
+      "q": "Säpo spionage sabotage {pvm}"
+    },
+    {
+      "lang": "no",
+      "q": "PST spionasje sabotasje {pvm}"
+    },
+    {
+      "lang": "da",
+      "q": "PET spionage sabotage Danmark {pvm}"
+    },
+    {
+      "lang": "et",
+      "q": "KAPO kaitsepolitsei vahistas {pvm}"
+    },
+    {
+      "lang": "lv",
+      "q": "VDD aizturēts spiegošana {pvm}"
+    },
+    {
+      "lang": "lt",
+      "q": "VSD sulaikė šnipinėjimas {pvm}"
+    },
+    {
+      "lang": "pl",
+      "q": "ABW zatrzymanie szpiegostwo dywersja {pvm}"
+    },
+    {
+      "lang": "pl",
+      "q": "Dowództwo Operacyjne poderwane myśliwce {pvm}"
+    },
+    {
+      "lang": "de",
+      "q": "Deutschland Festnahme Spionage Sabotage {pvm}"
+    },
+    {
+      "lang": "en",
+      "q": "Latvia Lithuania Poland Belarus border migrants {pvm}"
+    },
+    {
+      "lang": "en",
+      "q": "Russian disinformation campaign Europe authority warns {pvm}"
+    },
+    {
+      "lang": "en",
+      "q": "state-sponsored cyberattack Europe authority attributes {pvm}"
+    },
+    {
+      "lang": "en",
+      "q": "Romania drone airspace MApN {pvm}"
+    },
+    {
+      "lang": "en",
+      "q": "UK MI5 NPSA Ministry of Defence warning Russia sabotage {pvm}"
+    },
+    {
+      "lang": "en",
+      "q": "Britain police arrest Russia espionage arson sabotage {pvm}"
+    },
+    {
+      "lang": "en",
+      "q": "authority warns businesses Russia sabotage threat Europe {pvm}"
+    }
+  ]
+}

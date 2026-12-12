@@ -1,0 +1,25 @@
+{
+  "attribution": "ei nimetty",
+  "category": "painostus",
+  "claimant": "Latvian puolustusvoimat",
+  "confidence": "epaily",
+  "countries": [
+    "LT",
+    "LV"
+  ],
+  "date": "2026-10-18",
+  "finland": false,
+  "origin": "viikkokatsaus",
+  "published": "2026-10-18",
+  "sources": [
+    {
+      "d": "2026-10-18",
+      "t": "LSM: Suspected drone destroyed in Lithuania",
+      "u": "https://eng.lsm.lv/article/society/defence/18.10.2026-suspected-drone-destroyed-in-lithuania-as-it-approached-latvia.a664326/"
+    }
+  ],
+  "summary": "Naton hävittäjät hälytettiin; Latvian puolustusvoimien mukaan kohde tuhoutui ilmeisesti itse Pasvalysin piirissä. Myöhemmin todettu ukrainalaiseksi (ks. viikko 43).",
+  "thread": "baltia-droonit",
+  "title": "Tunnistamaton kohde tuhoutui Liettuan ilmatilassa",
+  "week": 42
+}

@@ -1,0 +1,24 @@
+{
+  "attribution": "ei nimetty",
+  "category": "sabotaasi",
+  "claimant": "Berliinin poliisi",
+  "confidence": "epaily",
+  "countries": [
+    "DE"
+  ],
+  "date": "2026-10-05",
+  "finland": false,
+  "origin": "viikkokatsaus",
+  "published": "2026-10-05",
+  "sources": [
+    {
+      "d": "2026-10-05",
+      "t": "Polizei Berlin: Schwere Brandstiftung",
+      "u": "https://www.berlin.de/polizei/polizeimeldungen/2026/pressemitteilung.1721507.php"
+    }
+  ],
+  "summary": "Poliisin valtiollinen turvallisuusosasto tutkii tuhopolttoa; tekijää tai motiivia ei tiedetä.",
+  "thread": null,
+  "title": "Berliinissä sytytettiin 110 kV:n kaapelisilta",
+  "week": 41
+}

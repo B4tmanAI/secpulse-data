@@ -1,0 +1,29 @@
+{
+  "attribution": "ei nimetty",
+  "category": "sabotaasi",
+  "claimant": "Puolan poliisi",
+  "confidence": "viranomainen",
+  "countries": [
+    "PL"
+  ],
+  "date": "2026-12-04",
+  "finland": false,
+  "origin": "paivittainen",
+  "published": "2026-12-07",
+  "sources": [
+    {
+      "d": "2026-12-07",
+      "t": "Policja.pl: Międzynarodowa operacja specjalna „Proxy Break”",
+      "u": "https://policja.pl/pol/aktualnosci/284767,Miedzynarodowa-operacja-specjalna-Proxy-Break.html"
+    },
+    {
+      "d": "2026-12-07",
+      "t": "Polskie Radio (IAR/PAP): Poland detains 19-year-old Ukrainian suspected of espionage, planning sabotage",
+      "u": "https://www.polskieradio.pl/395/7784/Artykul/3761054,poland-detains-19yearold-ukrainian-suspected-of-espionage-planning-sabotage"
+    }
+  ],
+  "summary": "Puolan poliisi otti Kaliszissa kiinni 19-vuotiaan Ukrainan kansalaisen epäiltynä tiedustelutoiminnasta sekä sabotaasi- ja terroritekojen valmistelusta, ja hänet karkotettiin. Kiinniotto kuuluu kansainväliseen Proxy Break -operaatioon; poliisin tiedote ei nimeä taustavaltiota.",
+  "thread": "proxy-break",
+  "title": "Puola: 19-vuotias ukrainalainen otettiin kiinni sabotaasiepäilynä ja karkotettiin",
+  "week": 50
+}

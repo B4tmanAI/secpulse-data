@@ -1,0 +1,24 @@
+{
+  "attribution": "Venäjä",
+  "category": "sabotaasi",
+  "claimant": "Latvian turvallisuuspalvelu VDD",
+  "confidence": "viranomainen",
+  "countries": [
+    "LV"
+  ],
+  "date": "2026-12-04",
+  "finland": false,
+  "origin": "paivittainen",
+  "published": "2026-12-09",
+  "sources": [
+    {
+      "d": "2026-12-09",
+      "t": "VDD: VDD seeks criminal prosecution against two persons for espionage on behalf of Russia's GRU",
+      "u": "https://vdd.gov.lv/en/news/press-releases/vdd-seeks-criminal-prosecution-against-two-persons-for-espionage-on-behalf-of-russias-gru"
+    }
+  ],
+  "summary": "Latvian turvallisuuspalvelu VDD sai 4.12. tutkintansa valmiiksi ja pyysi syyttäjää nostamaan vakoilusyytteen kahta Latvian kansalaista vastaan, jotka VDD:n mukaan keräsivät GRU:lle tietoja Latvian puolustuksesta, Naton liittolaisjoukoista, tuesta Ukrainalle sekä Ādažin tukikohdasta (myös pienkoneesta kuvaten). VDD:n mukaan he myös etsivät kätköpaikkoja mahdollisille tiedustelu- ja sabotaasiryhmille; molemmat ovat olleet vangittuina 27.6. lähtien.",
+  "thread": null,
+  "title": "Latvia: VDD esittää vakoilusyytettä GRU:lle tietoja keränneelle pariskunnalle",
+  "week": 50
+}

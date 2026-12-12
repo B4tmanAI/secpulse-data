@@ -1,0 +1,26 @@
+{
+  "attribution": "Venäjä",
+  "category": "painostus",
+  "claimant": "Ranskan ja Britannian johtaman ministerikokouksen osallistujat",
+  "confidence": "poliittinen",
+  "countries": [
+    "FR",
+    "GB",
+    "EU"
+  ],
+  "date": "2026-12-04",
+  "finland": false,
+  "origin": "viikkokatsaus",
+  "published": "2026-12-04",
+  "sources": [
+    {
+      "d": "2026-12-04",
+      "t": "GOV.UK: Ministerial Conference on Combatting the Shadow Fleet and the Circumvention of Sanctions",
+      "u": "https://www.gov.uk/government/news/ministerial-conference-on-combatting-the-shadow-fleet-and-the-circumvention-of-sanctions"
+    }
+  ],
+  "summary": "Pariisissa pidettyyn Ranskan ja Britannian johtamaan ulko- ja puolustusministerien kokoukseen osallistui noin 20 maata ja EEAS (ei Suomea); osallistujat totesivat laajan yhteisymmärryksen pakotteiden vahvistamisesta ja koordinaation lisäämisestä alusten nousu- ja tarkastustoimissa kansainvälisen oikeuden mukaisesti.",
+  "thread": null,
+  "title": "Pariisin ministerikokous sopi tiukemmista toimista Venäjän varjolaivastoa vastaan",
+  "week": 49
+}

@@ -1,0 +1,32 @@
+{
+  "coverage": {
+    "abw": "luettu",
+    "bfv": "luettu",
+    "fe": "ei_pvm",
+    "kapo": "ei_pvm",
+    "pet": "estetty",
+    "pst": "luettu",
+    "pv": "estetty",
+    "raja": "estetty",
+    "sapo": "luettu",
+    "supo": "estetty",
+    "vdd": "luettu",
+    "vsd": "estetty"
+  },
+  "coverageNote": "Supon, Rajavartiolaitoksen, Puolustusvoimien, VSD:n ja PET:n sivut eivät auenneet; KAPOn ja FE:n listat ilman päivättyjä tiedotteita. Informaatio- ja kybervaikuttamisesta ei löytynyt vahvistettuja kohtia.",
+  "end": "2026-10-25",
+  "finlandNotes": [
+    {
+      "kind": "lahde",
+      "text": "Iceye kertoi STT:lle seuraavansa tilannetta; prof. Praksin arvion mukaan lähestyminen oli suunniteltu ja todennäköisesti viesti."
+    },
+    {
+      "kind": "oma",
+      "text": "Saksan ja Tanskan vakoilutapaukset sopivat Supon arvioon pienten puolustusteknologiayritysten haavoittuvuudesta."
+    }
+  ],
+  "picture": "Puolustusteollisuuteen kohdistuva vakoilu: pidätyksiä Saksassa, Tanskassa ja Puolassa, ja Bundeswehr nosti sabotaasiuhan arviotaan. Venäläinen sotilassatelliitti lähestyi Iceyen satelliittia. Liettuaan pudonnut drooni osoittautui ukrainalaiseksi.",
+  "start": "2026-10-19",
+  "week": 43,
+  "year": 2026
+}

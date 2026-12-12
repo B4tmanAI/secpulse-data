@@ -1,0 +1,29 @@
+{
+  "attribution": "ei nimetty",
+  "category": "sabotaasi",
+  "claimant": "ABW",
+  "confidence": "oikeus",
+  "countries": [
+    "PL"
+  ],
+  "date": "2026-10-22",
+  "finland": false,
+  "origin": "viikkokatsaus",
+  "published": "2026-10-22",
+  "sources": [
+    {
+      "d": "2026-10-22",
+      "t": "ABW: Aktualności (tiedote 22.10.)",
+      "u": "https://www.abw.gov.pl/pl/aktualnosci"
+    },
+    {
+      "d": "2026-10-22",
+      "t": "Super Express: Drugi podejrzany zatrzymany",
+      "u": "https://lublin.se.pl/brutalne-zabojstwo-na-osiedlu-w-bialej-podlaskiej-drugi-podejrzany-zatrzymany-abw-nie-konczy-sledztwa-aa-FcrT-i5vR-VyKa.html"
+    }
+  ],
+  "summary": "22-vuotiaan Georgian kansalaisen epäillään toimittaneen aseen, auton ja seurantapuhelimen. Vieraan valtion osuutta ei ole vahvistettu.",
+  "thread": null,
+  "title": "ABW pidätti toisen epäillyn Putin-kriitikon murhasta",
+  "week": 43
+}

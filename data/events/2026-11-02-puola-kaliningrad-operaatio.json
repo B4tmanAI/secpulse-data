@@ -1,0 +1,24 @@
+{
+  "attribution": "ei nimetty",
+  "category": "painostus",
+  "claimant": "Puolan poliisijohtaja Boroń",
+  "confidence": "viranomainen",
+  "countries": [
+    "PL"
+  ],
+  "date": "2026-11-02",
+  "finland": false,
+  "origin": "viikkokatsaus",
+  "published": "2026-11-02",
+  "sources": [
+    {
+      "d": "2026-11-02",
+      "t": "Notes from Poland: Poland launches operation along Russian border",
+      "u": "https://notesfrompoland.com/2026/11/02/poland-launches-operation-along-russian-border-in-response-to-reports-of-planned-sabotage/"
+    }
+  ],
+  "summary": "Poliisijohtajan mukaan taustalla osin ulkomaisilta turvallisuuspalveluilta saatu tieto mahdollisista sabotaaseista (yksi lähde).",
+  "thread": null,
+  "title": "Puolan poliisi aloitti erikoisoperaation Kaliningradin rajalla",
+  "week": 45
+}

@@ -1,0 +1,24 @@
+{
+  "attribution": "Ukraina",
+  "category": "sabotaasi",
+  "claimant": "Saksan syyttäjä",
+  "confidence": "oikeus",
+  "countries": [
+    "DE"
+  ],
+  "date": "2026-10-14",
+  "finland": false,
+  "origin": "viikkokatsaus",
+  "published": "2026-10-14",
+  "sources": [
+    {
+      "d": "2026-10-14",
+      "t": "AP/The Irish News: Nord Stream blast trial opens",
+      "u": "https://www.irishnews.com/news/world/lawyers-seek-dismissal-for-ukrainian-ex-officer-as-nord-stream-blast-trial-opens-NPDQ5UQO2ZLELIVJMXZHCSG5HY/"
+    }
+  ],
+  "summary": "Ukrainalaista entistä upseeria syytetään osallisuudesta putkien räjäytyksiin 2022; puolustus vaati syytteiden hylkäämistä.",
+  "thread": null,
+  "title": "Nord Stream -oikeudenkäynti alkoi Hampurissa",
+  "week": 42
+}

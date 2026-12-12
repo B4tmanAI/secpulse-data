@@ -1,0 +1,30 @@
+{
+  "attribution": "ei nimetty",
+  "category": "painostus",
+  "claimant": "Latvian kansalliset asevoimat (NBS)",
+  "confidence": "viranomainen",
+  "countries": [
+    "LV",
+    "EE"
+  ],
+  "date": "2026-11-27",
+  "finland": false,
+  "origin": "viikkokatsaus",
+  "published": "2026-11-27",
+  "sources": [
+    {
+      "d": "2026-11-27",
+      "t": "LSM: Possible air threats in Latvia's Balvi and Ludzas municipalities are over",
+      "u": "https://eng.lsm.lv/article/society/defence/27.11.2026-possible-air-threats-in-latvias-balvi-and-ludzas-municipalities-are-over.a673686/"
+    },
+    {
+      "d": "2026-11-27",
+      "t": "LRT (BNS): Latvia, Estonia issue drone warnings overnight amid reported attacks near St Petersburg",
+      "u": "https://www.lrt.lt/en/news-in-english/19/3127097/latvia-estonia-issue-drone-warnings-overnight-amid-reported-attacks-near-st-petersburg"
+    }
+  ],
+  "summary": "Latvian puolustusvoimien mukaan tunnistamaton drooni lähestyi rajaa ja ylitti hetkeksi Latvian alueen yöllä 27.11. Ludzan ja Balvin alueilla annettiin hälytykset, Naton ilmapuolustusvartion hävittäjät aktivoitiin ja Latvian torjuntadrooni nostettiin ilmaan. Viro antoi aamulla ilmauhkavaroituksen kuudelle maakunnalle; varoitus purettiin alle tunnissa.",
+  "thread": "baltia-droonit",
+  "title": "Drooni lensi hetkeksi Latvian ilmatilaan – Nato-hävittäjiä ja torjuntadrooni käytössä, Viro varoitti ilmauhasta",
+  "week": 48
+}

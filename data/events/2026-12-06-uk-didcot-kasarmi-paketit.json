@@ -1,0 +1,29 @@
+{
+  "attribution": "ei nimetty",
+  "category": "sabotaasi",
+  "claimant": "Thames Valleyn poliisi ja Britannian terrorismintorjuntapoliisi",
+  "confidence": "epaily",
+  "countries": [
+    "GB"
+  ],
+  "date": "2026-12-06",
+  "finland": false,
+  "origin": "paivittainen",
+  "published": "2026-12-07",
+  "sources": [
+    {
+      "d": "2026-12-07",
+      "t": "Reuters (SRN News): UK counter-terrorism police investigate package found at army barracks",
+      "u": "https://srnnews.com/uk-counter-terrorism-police-investigate-package-found-at-army-barracks/"
+    },
+    {
+      "d": "2026-12-07",
+      "t": "AP (CP24): Counterterrorism police investigate 3 suspicious packages sent to U.K. military barracks",
+      "u": "https://www.cp24.com/news/world/2026/12/07/counterterrorism-police-investigate-3-suspicious-packages-sent-to-uk-military-barracks/"
+    }
+  ],
+  "summary": "Vauxhallin kasarmilta löytyi sunnuntaina epäilyttävä paketti ja maanantaina kaksi muuta esinettä; ketään ei ole pidätetty. Brittilehtien mukaan paketti muistutti Pohjois-Irlannissa äskettäin postitettuja räjähteitä, mutta lähettäjää ei ole vahvistettu.",
+  "thread": null,
+  "title": "Epäilyttäviä paketteja brittiarmeijan kasarmilla Didcotissa – terrorismipoliisi tutkii",
+  "week": 50
+}

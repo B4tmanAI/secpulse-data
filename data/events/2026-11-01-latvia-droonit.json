@@ -1,0 +1,34 @@
+{
+  "attribution": "ei nimetty",
+  "category": "painostus",
+  "claimant": "Latvian asevoimat",
+  "confidence": "viranomainen",
+  "countries": [
+    "LV"
+  ],
+  "date": "2026-11-01",
+  "finland": false,
+  "origin": "viikkokatsaus",
+  "published": "2026-11-02",
+  "sources": [
+    {
+      "d": "2026-11-02",
+      "t": "Kyiv Independent: Suspicious object enters Latvian airspace",
+      "u": "https://kyivindependent.com/suspicious-object-enters-latvian-airspace-near-belarus-russia-border/"
+    },
+    {
+      "d": "2026-11-04",
+      "t": "The Defense Post: Latvia Launches Interceptor",
+      "u": "https://thedefensepost.com/2026/11/04/latvia-interceptor-drone-incursion/"
+    },
+    {
+      "d": "2026-11-03",
+      "t": "Jevropeiska Pravda: Drone crashes in Latvia",
+      "u": "https://www.eurointegration.com.ua/eng/news/2026/11/3/7249148/"
+    }
+  ],
+  "summary": "1.11. illalla laite seurattiin Blaze-torjuntadroonilla, jonka itsetuho laukaistiin ennen Venäjän rajaa; toinen drooni putosi Balviin 2.11. Naton hävittäjät nousivat. Alkuperää ei vahvistettu.",
+  "thread": "baltia-droonit",
+  "title": "Tunnistamattomia lentolaitteita Latvian ilmatilassa",
+  "week": 45
+}

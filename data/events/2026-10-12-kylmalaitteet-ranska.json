@@ -1,0 +1,24 @@
+{
+  "attribution": "ei nimetty",
+  "category": "kyber",
+  "claimant": "Pariisin syyttäjä",
+  "confidence": "epaily",
+  "countries": [
+    "FR"
+  ],
+  "date": "2026-10-12",
+  "finland": false,
+  "origin": "viikkokatsaus",
+  "published": "2026-10-12",
+  "sources": [
+    {
+      "d": "2026-10-12",
+      "t": "CBS News: Hackers turn up the heat in refrigerators",
+      "u": "https://www.cbsnews.com/news/cyberattack-supermarkets-refrigerators-france-fires-food-losses/"
+    }
+  ],
+  "summary": "Kylmälaitteet lämpenivät, ruokaa pilaantui ja syttyi paloja. Pariisin syyttäjä aloitti tutkinnan; tekijää ei tuolloin nimetty.",
+  "thread": "kylmalaitteet",
+  "title": "Kylmälaiteisku satoihin ranskalaisiin supermarketteihin",
+  "week": 42
+}

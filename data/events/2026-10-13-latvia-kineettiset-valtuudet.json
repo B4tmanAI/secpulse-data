@@ -1,0 +1,24 @@
+{
+  "attribution": "ei nimetty",
+  "category": "maahantulo",
+  "claimant": "Latvian pääministeri Kulbergs",
+  "confidence": "poliittinen",
+  "countries": [
+    "LV"
+  ],
+  "date": "2026-10-13",
+  "finland": false,
+  "origin": "viikkokatsaus",
+  "published": "2026-10-14",
+  "sources": [
+    {
+      "d": "2026-10-14",
+      "t": "LSM: Kulbergs claims Latvia will have more power to deal with border threats",
+      "u": "https://eng.lsm.lv/article/society/defence/14.10.2026-kulbergs-claims-latvia-will-have-more-power-to-deal-with-border-threats.a667470/"
+    }
+  ],
+  "summary": "Pääministeri Kulbergsin mukaan valtuuksiin kuuluu voimankäytön laajempi käyttö itärajalla.",
+  "thread": "latvian-raja",
+  "title": "Latvia antoi rajaviranomaisille laajemmat valtuudet",
+  "week": 42
+}

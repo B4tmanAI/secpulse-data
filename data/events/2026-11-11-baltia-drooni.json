@@ -1,0 +1,27 @@
+{
+  "attribution": "ei nimetty",
+  "category": "painostus",
+  "claimant": "Liettuan puolustusesikunta",
+  "confidence": "epaily",
+  "countries": [
+    "LT",
+    "LV",
+    "EE",
+    "PL"
+  ],
+  "date": "2026-11-11",
+  "finland": false,
+  "origin": "viikkokatsaus",
+  "published": "2026-11-11",
+  "sources": [
+    {
+      "d": "2026-11-11",
+      "t": "Euronews: A restless and difficult night in the Baltics",
+      "u": "https://www.euronews.com/2026/11/11/a-restless-and-difficult-night-in-the-baltics-as-nato-fighter-jets-fail-to-shoot-down-dron"
+    }
+  ],
+  "summary": "Valko-Venäjältä tullut drooni kävi hetken Puolan ilmatilassa; kaksi torjuntayritystä Biržain lähellä epäonnistui. Tyyppi ja alkuperä vahvistamatta.",
+  "thread": "baltia-droonit",
+  "title": "Drooni ylitti Liettuan, Latvian ja Viron – Naton hävittäjät ohittivat kahdesti",
+  "week": 46
+}

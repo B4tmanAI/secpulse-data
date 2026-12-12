@@ -1,0 +1,35 @@
+{
+  "attribution": "ei nimetty",
+  "category": "sabotaasi",
+  "claimant": "Puolan CBŚP; Münchenin syyttäjä",
+  "confidence": "oikeus",
+  "countries": [
+    "PL",
+    "DE"
+  ],
+  "date": "2026-10-27",
+  "finland": false,
+  "origin": "viikkokatsaus",
+  "published": "2026-10-28",
+  "sources": [
+    {
+      "d": "2026-10-28",
+      "t": "Notes from Poland: Poland detains Ukrainian accused of arson in Romania",
+      "u": "https://notesfrompoland.com/2026/10/28/poland-detains-ukrainian-accused-of-arson-attack-in-romania-on-behalf-of-russia/"
+    },
+    {
+      "d": "2026-10-28",
+      "t": "dpa/nordbayern: Zwei Männer wegen Sabotageplan festgenommen",
+      "u": "https://www.nordbayern.de/schlagzeilen/sabotageplan-in-nurnberg-zwei-mutmassliche-agenten-in-untersuchungshaft-1.15332611"
+    },
+    {
+      "d": "2026-10-29",
+      "t": "AFP/Kyiv Post: Two Belarussian Men Held in Germany",
+      "u": "https://www.kyivpost.com/post/88522"
+    }
+  ],
+  "summary": "Puolan CBŚP pidätti ukrainalaisen Romanian määräyksellä; Münchenin syyttäjän mukaan kaksi valkovenäläistä suunnitteli tuhopolttoa Nürnbergin seudulla vieraan valtion tai järjestön lukuun. Venäjä-kytkös on Spiegelin tieto, ei syyttäjän.",
+  "thread": "brasov",
+  "title": "Brașovin tapauksessa pidätyksiä Varsovassa ja Münchenissä",
+  "week": 44
+}

@@ -1,0 +1,24 @@
+{
+  "attribution": "Venäjä",
+  "category": "painostus",
+  "claimant": "PST (Norjan suojelupoliisi)",
+  "confidence": "viranomainen",
+  "countries": [
+    "NO"
+  ],
+  "date": "2026-11-12",
+  "finland": false,
+  "origin": "paivittainen",
+  "published": "2026-11-12",
+  "sources": [
+    {
+      "d": "2026-11-12",
+      "t": "PST: Sabotasjetrusselen i Norge er skjerpet",
+      "u": "https://www.pst.no/sabotasjetrusselen-i-norge-er-skjerpet/"
+    }
+  ],
+  "summary": "PST arvioi, että Venäjän tiedustelu yrittää todennäköisesti sabotaasia Norjassa tulevan vuoden aikana; sabotaasiyrityksiä norjalaiskohteisiin ei ole havaittu, mutta Venäjään kytkeytyneet toimijat ovat kartoittaneet infrastruktuuria. Todennäköisimpiä kohteita ovat puolustusteollisuus alihankkijoineen ja energiainfrastruktuuri.",
+  "thread": null,
+  "title": "PST: sabotaasiuhka Norjassa on kiristynyt",
+  "week": 46
+}

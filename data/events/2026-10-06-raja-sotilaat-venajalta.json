@@ -1,0 +1,24 @@
+{
+  "attribution": "ei nimetty",
+  "category": "maahantulo",
+  "claimant": "Rajavartiolaitos",
+  "confidence": "viranomainen",
+  "countries": [
+    "FI"
+  ],
+  "date": "2026-10-06",
+  "finland": true,
+  "origin": "viikkokatsaus",
+  "published": "2026-10-06",
+  "sources": [
+    {
+      "d": "2026-10-06",
+      "t": "Yle: Suomeen pakenee Venäjältä yksittäisiä sotilaita",
+      "u": "https://yle.fi/a/74-20250119"
+    }
+  ],
+  "summary": "Monet tulijat ovat sotilastaustaisia; kaikki on otettu kiinni.",
+  "thread": null,
+  "title": "Rajavartiolaitos: kymmenen laitonta rajanylitystä Venäjältä tänä vuonna",
+  "week": 41
+}

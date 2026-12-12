@@ -1,0 +1,34 @@
+{
+  "attribution": "Venäjä",
+  "category": "maahantulo",
+  "claimant": "Viron hallitus; ulkoministeri Tsahkna; pääministeri Michal; Viron suojelupoliisi KAPO (GRU-väite, ERR)",
+  "confidence": "poliittinen",
+  "countries": [
+    "EE"
+  ],
+  "date": "2026-11-20",
+  "finland": false,
+  "origin": "viikkokatsaus",
+  "published": "2026-11-20",
+  "sources": [
+    {
+      "d": "2026-11-20",
+      "t": "ERR News: Estonia's Foreign Ministry summons Russian chargé d'affaires",
+      "u": "https://news.err.ee/1610201860/estonia-s-foreign-ministry-summons-russian-charg-d-affaires"
+    },
+    {
+      "d": "2026-11-20",
+      "t": "Yle: Viro sulkee Venäjän-vastaisen rajansa puoleksi vuodeksi",
+      "u": "https://yle.fi/a/74-20258164"
+    },
+    {
+      "d": "2026-11-15",
+      "t": "ERR News: Estonia to close border crossings with Russia after GRU-linked sabotage attacks",
+      "u": "https://news.err.ee/1610196794/estonia-to-close-border-crossings-with-russia-after-gru-linked-sabotage-attacks"
+    }
+  ],
+  "summary": "Viron hallitus päätti 20.11. sulkea maantieylityspaikat Venäjän rajalla 1.12. alkaen vähintään kuudeksi kuukaudeksi; Yle:n mukaan junien tavaraliikenne jatkuu tarkastuksin. Ulkoministeri Tsahkna perusteli päätöstä sillä, että se rajoittaa Venäjän värväystä, vaikuttamistoimintaa, sabotaasia ja pakotteiden kiertoa; KAPO on ERR:n mukaan todennut Threod Systemsin tuhopolttoyrityksen 14.11. tehdyn Venäjän sotilastiedustelun GRU:n määräyksestä, ja Yle kertoo KAPO:n arvioivan Venäjän tiedustelupalvelujen tilanneen tämän vuoden kaksi iskua puolustusyrityksiin.",
+  "thread": "viron-raja",
+  "title": "Viro päätti sulkea maantieylityspaikat Venäjän rajalla 1.12. alkaen vähintään puoleksi vuodeksi",
+  "week": 47
+}

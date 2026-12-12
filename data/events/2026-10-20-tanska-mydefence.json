@@ -1,0 +1,29 @@
+{
+  "attribution": "Venäjä",
+  "category": "sabotaasi",
+  "claimant": "Pohjois-Jyllannin poliisi",
+  "confidence": "viranomainen",
+  "countries": [
+    "DK"
+  ],
+  "date": "2026-10-20",
+  "finland": false,
+  "origin": "viikkokatsaus",
+  "published": "2026-10-20",
+  "sources": [
+    {
+      "d": "2026-10-20",
+      "t": "Kristeligt Dagblad: To er anholdt i spionagesag",
+      "u": "https://www.kristeligt-dagblad.dk/danmark/til-print-er-anholdt-i-sag-om-spionage-mod-dansk-forsvarsvirksomhed"
+    },
+    {
+      "d": "2026-10-23",
+      "t": "Nordjyske: To mænd løsladt i spionagesag",
+      "u": "https://nordjyske.dk/nyheder/krimi/to-maend-loesladt-i-spionagesag-forsvarer-er-glad-og-bekymret/6220930"
+    }
+  ],
+  "summary": "Pohjois-Jyllannin poliisin mukaan mukana on venäläinen tiedustelupalvelu. Miehet vapautettiin 23.10., epäilyt voimassa.",
+  "thread": null,
+  "title": "Kaksi ukrainalaista epäiltynä vakoilusta drooniyhtiö MyDefenceä vastaan",
+  "week": 43
+}

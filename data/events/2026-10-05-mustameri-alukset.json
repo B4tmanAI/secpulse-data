@@ -1,0 +1,35 @@
+{
+  "attribution": "ei nimetty",
+  "category": "painostus",
+  "claimant": "Bulgarian pääministeri Radev; Ukrainan presidentti Zelenskyi",
+  "confidence": "epaily",
+  "countries": [
+    "RO",
+    "BG"
+  ],
+  "date": "2026-10-05",
+  "finland": false,
+  "origin": "viikkokatsaus",
+  "published": "2026-10-06",
+  "sources": [
+    {
+      "d": "2026-10-06",
+      "t": "Euronews: Bulgaria calls off search for 10 missing sailors",
+      "u": "https://www.euronews.com/2026/10/06/drones-hit-two-ships-off-coast-of-bulgaria-as-government-calls-emergency-meeting"
+    },
+    {
+      "d": "2026-10-06",
+      "t": "AP/ABC News: Bulgarian PM says drone attack is blatant violation",
+      "u": "https://abcnews.com/International/wireStory/bulgarian-pm-drone-attack-2-commercial-vessels-blatant-137025648"
+    },
+    {
+      "d": "2026-10-05",
+      "t": "Al Jazeera: Ukraine says Russian drone attack sinks ship in Romanian waters",
+      "u": "https://www.aljazeera.com/news/2026/10/5/ukraine-says-russian-drone-attack-sinks-ship-in-romanian-waters"
+    }
+  ],
+  "summary": "Kolmeen turkkilaisomisteiseen alukseen iskettiin 5.–6.10.; kaksi upposi, kaksi kuoli ja kymmenen jäi kadoksiin. Bulgaria ei nimennyt tekijää; Ukrainan presidentti syytti Venäjää.",
+  "thread": "mustameri",
+  "title": "Droonit upottivat kauppa-aluksia Romanian ja Bulgarian talousvyöhykkeillä",
+  "week": 41
+}

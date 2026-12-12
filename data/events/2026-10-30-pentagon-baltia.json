@@ -1,0 +1,31 @@
+{
+  "attribution": "ei nimetty",
+  "category": "painostus",
+  "claimant": "Reutersin nimettömät lähteet",
+  "confidence": "epaily",
+  "countries": [
+    "EE",
+    "LV",
+    "LT"
+  ],
+  "date": "2026-10-30",
+  "finland": false,
+  "origin": "viikkokatsaus",
+  "published": "2026-10-30",
+  "sources": [
+    {
+      "d": "2026-10-30",
+      "t": "LRT/BNS: Pentagon urges Baltic states to tone down rhetoric",
+      "u": "https://www.lrt.lt/en/news-in-english/19/3098101/pentagon-urges-baltic-states-to-tone-down-rhetoric-on-russia-media"
+    },
+    {
+      "d": "2026-10-31",
+      "t": "ERR: Prime minister: I will not remain silent about Russia",
+      "u": "https://news.err.ee/1610182324/prime-minister-i-will-not-remain-silent-about-russia"
+    }
+  ],
+  "summary": "Tieto nimettömiltä lähteiltä. Viron pääministeri ei aio vaimentaa viestiään; Liettuan presidentin kanslian mukaan pyyntöjä ei ole saatu.",
+  "thread": null,
+  "title": "Reuters: Pentagon pyysi Baltian maita hillitsemään Venäjä-puheitaan",
+  "week": 44
+}

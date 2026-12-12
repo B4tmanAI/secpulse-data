@@ -1,0 +1,24 @@
+{
+  "attribution": "Venäjä",
+  "category": "painostus",
+  "claimant": "Britannian ulkoministeriö (FCDO)",
+  "confidence": "viranomainen",
+  "countries": [
+    "GB"
+  ],
+  "date": "2026-12-02",
+  "finland": false,
+  "origin": "viikkokatsaus",
+  "published": "2026-12-02",
+  "sources": [
+    {
+      "d": "2026-12-02",
+      "t": "GOV.UK (FCDO): UK targets Kremlin's attempts to weaponise space with new round of sanctions",
+      "u": "https://www.gov.uk/government/news/uk-targets-kremlins-attempts-to-weaponise-space-with-new-round-of-sanctions"
+    }
+  ],
+  "summary": "Britannian ulkoministeriö (FCDO) asetti 2.12. pakotteita 17 taholle, joihin kuuluu viisi Venäjän Rassvet-satelliittijärjestelmää kehittävää yritystä ja yksi GRU:n 20. osaston upseeriksi väitetty henkilö. Britannian mukaan Rassvet parantaisi Venäjän sotilasviestintää ja droonien käyttöä; kyse on Britannian hallituksen väitteistä.",
+  "thread": null,
+  "title": "Britannia pakotti Rassvet-satelliittijärjestelmän kehittäjiä ja GRU-upseerin",
+  "week": 49
+}

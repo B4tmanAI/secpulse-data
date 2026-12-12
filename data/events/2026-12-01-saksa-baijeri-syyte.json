@@ -1,0 +1,24 @@
+{
+  "attribution": "Venäjä",
+  "category": "sabotaasi",
+  "claimant": "Saksan liittovaltion syyttäjänvirasto (Generalbundesanwalt)",
+  "confidence": "oikeus",
+  "countries": [
+    "DE"
+  ],
+  "date": "2026-12-01",
+  "finland": false,
+  "origin": "viikkokatsaus",
+  "published": "2026-12-01",
+  "sources": [
+    {
+      "d": "2026-12-01",
+      "t": "Generalbundesanwalt: Anklage wegen geheimdienstlicher Agententätigkeit erhoben",
+      "u": "https://www.generalbundesanwalt.de/SharedDocs/Pressemitteilungen/DE/2026/Pressemitteilung-vom-01-12-2026.html"
+    }
+  ],
+  "summary": "Syyttäjä nosti 12.11. syytteen Münchenin ylioikeudessa ukrainalaiselle Sergey N.:lle ja romanialais-moldovalais-turkkilaiselle Alla S.:lle toiminnasta ulkomaisen tiedustelupalvelun hyväksi. Syyttäjän mukaan he vakoilivat Ukrainaan lennokkeja toimittavaa saksalaisliikemiestä Venäjän tiedustelupalvelun toimeksiannosta tiedustelupalvelun ohjaaman tappo-operaation valmistelemiseksi; Alla S. pidätettiin 24.3. ja Sergey N. luovutettiin Espanjasta 14.5.",
+  "thread": null,
+  "title": "Saksa: syyte kahdesta Venäjän tiedustelun hyväksi vakoilleesta, tappo-operaatiota valmisteltiin",
+  "week": 49
+}

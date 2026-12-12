@@ -1,0 +1,29 @@
+{
+  "attribution": "ei nimetty",
+  "category": "sabotaasi",
+  "claimant": "Saksan liittovaltion syyttäjä",
+  "confidence": "oikeus",
+  "countries": [
+    "DE"
+  ],
+  "date": "2026-10-06",
+  "finland": false,
+  "origin": "viikkokatsaus",
+  "published": "2026-10-06",
+  "sources": [
+    {
+      "d": "2026-10-06",
+      "t": "Generalbundesanwalt: Arrests for Suspected Treasonous Espionage",
+      "u": "https://www.generalbundesanwalt.de/SharedDocs/Pressemitteilungen/EN/2026/Pressemitteilung-vom-06-10-2026-engl.html"
+    },
+    {
+      "d": "2026-10-06",
+      "t": "Tagesspiegel: Ex-BND-Chef Hanning festgenommen",
+      "u": "https://www.tagesspiegel.de/politik/ex-bnd-chef-hanning-festgenommen-das-ist-der-mann-der-staatsgeheimnisse-verraten-haben-soll-16130984.html"
+    }
+  ],
+  "summary": "Liittovaltion syyttäjä epäilee maanpetoksellista vakoilua: noin 2 000 BND:n asiakirjaa ulkomaisten tiedustelupalvelujen hyväksi. Maita ei nimetty; Hanning kiistää.",
+  "thread": "hanning",
+  "title": "BND:n entinen johtaja Hanning pidätettiin",
+  "week": 41
+}

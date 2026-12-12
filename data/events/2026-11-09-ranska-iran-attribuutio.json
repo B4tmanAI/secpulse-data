@@ -1,0 +1,24 @@
+{
+  "attribution": "Iran",
+  "category": "kyber",
+  "claimant": "Ranskan ulkoministeri; Pariisin syyttäjä",
+  "confidence": "oikeus",
+  "countries": [
+    "FR"
+  ],
+  "date": "2026-10-12",
+  "finland": false,
+  "origin": "viikkokatsaus",
+  "published": "2026-11-09",
+  "sources": [
+    {
+      "d": "2026-11-09",
+      "t": "Al Jazeera/AFP/AP: France accuses Iran of cyberattack on supermarket fridges",
+      "u": "https://www.aljazeera.com/news/2026/11/9/france-accuses-iran-of-cyberattack-on-european-fridges"
+    }
+  ],
+  "summary": "Ulkoministeri Barrot ja Pariisin syyttäjä: Shahid Kaveh -yksikkö; pidätysmääräyksiä pyydetty. Koskee vain Ranskan lokakuun aaltoa. Iran kiistää.",
+  "thread": "kylmalaitteet",
+  "title": "Ranska nimesi lokakuun kylmälaiteiskujen tekijäksi Iranin IRGC:n",
+  "week": 46
+}

@@ -1,0 +1,29 @@
+{
+  "attribution": "Venäjä",
+  "category": "painostus",
+  "claimant": "Saksan ulkoministeri Wadephul",
+  "confidence": "poliittinen",
+  "countries": [
+    "DE"
+  ],
+  "date": "2026-12-02",
+  "finland": false,
+  "origin": "viikkokatsaus",
+  "published": "2026-12-02",
+  "sources": [
+    {
+      "d": "2026-12-03",
+      "t": "dpa (Yahoo): Germany summons Russian ambassador after drone crash near Kiev embassy",
+      "u": "https://www.yahoo.com/news/world/articles/germany-summons-russian-ambassador-drone-101833296.html"
+    },
+    {
+      "d": "2026-12-03",
+      "t": "Euronews: Berlin summons Russian envoy and pledges more missiles to Ukraine",
+      "u": "https://www.euronews.com/2026/12/03/berlin-summons-russian-envoy-and-pledges-more-missiles-to-ukraine"
+    }
+  ],
+  "summary": "Drooni putosi Saksan suurlähetystön lähelle Kiovassa 2.12. ja vaurioitti rakennusta; henkilökunta ei loukkaantunut. Ulkoministeri Wadephul kutsutti Venäjän suurlähettilään puhutteluun ja kutsui tapahtumaa Venäjän hyväksymättömäksi toiminnaksi, vaikka dpa:n mukaan hän sanoi, ettei droonityyppi ollut vielä tiedossa eikä tiedetty, oliko suurlähetystö kohteena. Venäjän Berliinin-suurlähetystö kiistää, että vastuu olisi osoitettu (AFP).",
+  "thread": null,
+  "title": "Venäläisdrooni vaurioitti Saksan Kiovan-suurlähetystöä – Saksa kutsui Venäjän suurlähettilään puhutteluun",
+  "week": 49
+}

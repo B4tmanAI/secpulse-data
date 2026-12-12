@@ -1,0 +1,30 @@
+{
+  "attribution": "Venäjä",
+  "category": "painostus",
+  "claimant": "Puolustusministeriö (puolustusministeri Häkkänen); Rajavartiolaitos tutkii",
+  "confidence": "viranomainen",
+  "countries": [
+    "FI",
+    "RU"
+  ],
+  "date": "2026-11-21",
+  "finland": true,
+  "origin": "viikkokatsaus",
+  "published": "2026-11-21",
+  "sources": [
+    {
+      "d": "2026-11-21",
+      "t": "Yle: Venäläisen helikopterin epäillään loukanneen Suomen ilmatilaa",
+      "u": "https://yle.fi/a/74-20258277"
+    },
+    {
+      "d": "2026-11-21",
+      "t": "AFP (Yahoo): Russian cargo ship hit by drone in Baltic, Finland says",
+      "u": "https://www.yahoo.com/news/world/articles/russian-cargo-ship-hit-drone-154642990.html"
+    }
+  ],
+  "summary": "Puolustusministeriön mukaan venäläinen helikopteri loukkasi epäillysti Suomen ilmatilaa 21.11. klo 12.34 Loviisan edustalla, enimmillään 4,1 km Suomen alueelle. Ministeri Häkkänen arvioi tapauksen voivan liittyä Sparta II -aluksen pelastus- tai valvontatoimiin; Rajavartiolaitos tutkii epäiltyä alueloukkausta.",
+  "thread": "suomenlahti-droonit",
+  "title": "Venäläisen helikopterin epäillään loukanneen Suomen ilmatilaa Loviisan edustalla",
+  "week": 47
+}

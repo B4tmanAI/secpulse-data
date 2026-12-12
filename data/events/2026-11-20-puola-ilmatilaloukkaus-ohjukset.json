@@ -1,0 +1,29 @@
+{
+  "attribution": "Venäjä",
+  "category": "painostus",
+  "claimant": "Puolustusministeri Kosiniak-Kamysz; pääministeri Tusk (Venäjä-arvio); Nato-pääsihteeri Rutte; Puolan operatiivinen johto (voimien aktivointi)",
+  "confidence": "poliittinen",
+  "countries": [
+    "PL"
+  ],
+  "date": "2026-11-20",
+  "finland": false,
+  "origin": "viikkokatsaus",
+  "published": "2026-11-20",
+  "sources": [
+    {
+      "d": "2026-11-20",
+      "t": "Notes from Poland: Two Russian missiles and a drone hit Poland",
+      "u": "https://notesfrompoland.com/2026/11/20/unidentified-object-hits-poland-amid-russian-attacks-on-western-ukraine/"
+    },
+    {
+      "d": "2026-11-20",
+      "t": "TVP World: Cruise missile among three Russian objects to crash in Poland",
+      "u": "https://tvpworld.com/96585621/three-russian-objects-crash-in-poland-including-cruise-missile"
+    }
+  ],
+  "summary": "Puolustusministeri Kosiniak-Kamysz vahvisti 20.11., että Venäjän Ukrainan-iskujen aikana Kaakkois-Puolaan putosi kolme esinettä, joista hänen mukaansa yksi oli venäläinen Kh-101-risteilyohjus; Notes from Polandin mukaan kaksi oli ohjuksia ja yksi todennäköisesti suihkukäyttöinen drooni, eikä loukkaantuneita tai kriittisen infrastruktuurin vaurioita raportoitu. Pääministeri Tusk kutsui tapausta Venäjän eskalaatioksi ja Kosiniak-Kamysz provokaatioksi, ja Nato-pääsihteeri Rutte kertoi puhuneensa Tuskin kanssa Puolan ilmatilan vakavista rikkomuksista.",
+  "thread": null,
+  "title": "Kolme esinettä putosi Kaakkois-Puolaan Venäjän iskujen aikana – puolustusministerin mukaan yksi oli risteilyohjus",
+  "week": 47
+}

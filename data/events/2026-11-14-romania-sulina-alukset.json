@@ -1,0 +1,24 @@
+{
+  "attribution": "ei nimetty",
+  "category": "painostus",
+  "claimant": "Romanian pääministeri ja puolustusministeri",
+  "confidence": "epaily",
+  "countries": [
+    "RO"
+  ],
+  "date": "2026-11-14",
+  "finland": false,
+  "origin": "viikkokatsaus",
+  "published": "2026-11-15",
+  "sources": [
+    {
+      "d": "2026-11-15",
+      "t": "Euronews: Three commercial vessels struck by drones",
+      "u": "https://www.euronews.com/2026/11/15/three-commercial-vessels-struck-by-drones-near-romanias-black-sea-pm-says"
+    }
+  ],
+  "summary": "Ei henkilövahinkoja; Romania ei nimennyt tekijää, Venäjä kiistää iskevänsä Ukrainan naapurimaihin.",
+  "thread": "mustameri",
+  "title": "Droonit osuivat kolmeen kauppa-alukseen Sulinan kanavan lähellä",
+  "week": 46
+}

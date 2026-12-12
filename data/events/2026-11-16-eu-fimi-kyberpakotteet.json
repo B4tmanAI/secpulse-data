@@ -1,0 +1,29 @@
+{
+  "attribution": "Venäjä",
+  "category": "informaatio",
+  "claimant": "EU:n neuvosto",
+  "confidence": "viranomainen",
+  "countries": [
+    "EU"
+  ],
+  "date": "2026-11-16",
+  "finland": false,
+  "origin": "viikkokatsaus",
+  "published": "2026-11-16",
+  "sources": [
+    {
+      "d": "2026-11-16",
+      "t": "Kyiv Independent (Yahoo): EU sanctions Kremlin troll factory, hacker group in new push against Russian hybrid activities",
+      "u": "https://www.yahoo.com/news/world/articles/eu-sanctions-kremlin-troll-factory-115233311.html"
+    },
+    {
+      "d": "2026-11-16",
+      "t": "EUobserver: More EU sanctions on Russian propagandists and hackers, as thousands of fake accounts target voters",
+      "u": "https://euobserver.com/249258/more-eu-sanctions-on-russian-propagandists-and-hackers-as-thousands-of-fake-accounts-target-voters/"
+    }
+  ],
+  "summary": "EU:n neuvosto asetti pakotteet muun muassa Social Design Agencylle ja 24 sen työntekijälle sekä hakkeriryhmä NoName057(16):lle. Listalla on myös sotabloggaaja Juri Podoljaka ja RT:n kirjeenvaihtaja Chay Bowes.",
+  "thread": null,
+  "title": "EU pakotti 30 henkilöä ja kaksi tahoa Venäjän informaatio- ja kybertoiminnasta",
+  "week": 47
+}

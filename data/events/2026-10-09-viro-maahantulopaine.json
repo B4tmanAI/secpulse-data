@@ -1,0 +1,24 @@
+{
+  "attribution": "Valko-Venäjä",
+  "category": "maahantulo",
+  "claimant": "Viron poliisi- ja rajavartiolaitos PPA",
+  "confidence": "viranomainen",
+  "countries": [
+    "EE"
+  ],
+  "date": "2026-10-09",
+  "finland": false,
+  "origin": "viikkokatsaus",
+  "published": "2026-10-09",
+  "sources": [
+    {
+      "d": "2026-10-09",
+      "t": "ERR: Migration pressure could rise sharply",
+      "u": "https://news.err.ee/1610161669/migration-pressure-could-rise-sharply-in-coming-weeks-ppa-chief-says"
+    }
+  ],
+  "summary": "PPA:n päällikkö syytti Venäjää ja Valko-Venäjää reitin helpottamisesta.",
+  "thread": null,
+  "title": "Viron PPA: maahantulopaine voi kasvaa jyrkästi ennen talvea",
+  "week": 41
+}

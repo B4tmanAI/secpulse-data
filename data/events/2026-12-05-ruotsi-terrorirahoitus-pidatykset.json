@@ -1,0 +1,29 @@
+{
+  "attribution": "ei nimetty",
+  "category": "sabotaasi",
+  "claimant": "Ruotsin turvallisuuspoliisi Säpo",
+  "confidence": "viranomainen",
+  "countries": [
+    "SE"
+  ],
+  "date": "2026-12-05",
+  "finland": false,
+  "origin": "paivittainen",
+  "published": "2026-12-07",
+  "sources": [
+    {
+      "d": "2026-12-07",
+      "t": "SVT: Tre gripna misstänkta för terrorfinansiering",
+      "u": "https://www.svt.se/nyheter/inrikes/tre-gripna-misstankta-for-terrorfinansiering"
+    },
+    {
+      "d": "2026-12-07",
+      "t": "TT (Sweden Herald): Three arrested for suspected terrorist financing",
+      "u": "https://swedenherald.com/article/three-arrested-for-suspected-terrorist-financing"
+    }
+  ],
+  "summary": "Säpon mukaan kolme ihmistä otettiin lauantaina kahdessa erillisessä operaatiossa Keski-Ruotsissa kiinni epäiltynä islamistisen terrorismin rahoittamisesta. Yksi on sittemmin vapautettu, mutta häntä epäillään edelleen.",
+  "thread": null,
+  "title": "Säpo: kolme otettu kiinni epäiltynä islamistisen terrorismin rahoittamisesta",
+  "week": 50
+}

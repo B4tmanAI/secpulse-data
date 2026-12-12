@@ -1,0 +1,29 @@
+{
+  "attribution": "Venäjä",
+  "category": "painostus",
+  "claimant": "Seurantapalvelut ja tutkijat",
+  "confidence": "epaily",
+  "countries": [
+    "FI"
+  ],
+  "date": "2026-10-18",
+  "finland": true,
+  "origin": "viikkokatsaus",
+  "published": "2026-10-19",
+  "sources": [
+    {
+      "d": "2026-10-19",
+      "t": "STT/Maaseudun Tulevaisuus: Venäjän sotilassatelliitti kävi lähellä",
+      "u": "https://www.maaseuduntulevaisuus.fi/uutiset/fbd198aa-0d19-4a70-8d5c-dfbed52e05f4"
+    },
+    {
+      "d": "2026-10-20",
+      "t": "Al Jazeera: Is Russia stalking satellites?",
+      "u": "https://www.aljazeera.com/news/2026/10/20/is-russia-stalking-satellites-which-help-ukraine-from-space"
+    }
+  ],
+  "summary": "Kosmos 2612 ajautui Iceye-X36:n viereen 17.–18.10. Etäisyysarviot: 26 m (Orbital Radar), alle 100 m (prof. Praks), noin 500 m (LeoLabs). Viranomaislausuntoja ei raportoitu.",
+  "thread": null,
+  "title": "Venäjän sotilassatelliitti lähestyi Iceyen tutkasatelliittia",
+  "week": 43
+}

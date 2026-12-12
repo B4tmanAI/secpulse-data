@@ -1,0 +1,29 @@
+{
+  "attribution": "Venäjä",
+  "category": "painostus",
+  "claimant": "BND, BfV ja MAD",
+  "confidence": "viranomainen",
+  "countries": [
+    "DE"
+  ],
+  "date": "2026-10-05",
+  "finland": false,
+  "origin": "viikkokatsaus",
+  "published": "2026-10-05",
+  "sources": [
+    {
+      "d": "2026-10-05",
+      "t": "Bundestag hib: Nachrichtendienste sehen Russland als gefährlichsten Gegner",
+      "u": "https://www.bundestag.de/presse/hib/kurzmeldungen-1222500"
+    },
+    {
+      "d": "2026-10-05",
+      "t": "ORF: Schattenkrieg – BND-Chef warnt drastisch vor Russland",
+      "u": "https://orf.at/stories/3444139/"
+    }
+  ],
+  "summary": "BND:n, BfV:n ja MAD:n johtajat liittopäivien kuulemisessa; BfV:n mukaan Venäjä on valmis sabotaaseihin ja jopa surmaamisoperaatioihin.",
+  "thread": null,
+  "title": "Saksan tiedustelupalvelut: Venäjä vaarallisin vastustaja",
+  "week": 41
+}

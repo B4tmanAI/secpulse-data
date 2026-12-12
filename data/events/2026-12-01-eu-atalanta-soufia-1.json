@@ -1,0 +1,29 @@
+{
+  "attribution": "Venäjä",
+  "category": "painostus",
+  "claimant": "EUNAVFOR Atalanta; EU:n korkea edustaja Kaja Kallas",
+  "confidence": "viranomainen",
+  "countries": [
+    "EU"
+  ],
+  "date": "2026-12-01",
+  "finland": false,
+  "origin": "viikkokatsaus",
+  "published": "2026-12-01",
+  "sources": [
+    {
+      "d": "2026-12-02",
+      "t": "EUNAVFOR Atalanta: Flag verification boarding conducted by Operation Atalanta forces",
+      "u": "https://eunavfor.eu/news/flag-verification-boarding-conducted-operation-atalanta-forces"
+    },
+    {
+      "d": "2026-12-01",
+      "t": "Kyiv Independent: EU naval operation boards Arabian Sea Russian shadow fleet ship for first time",
+      "u": "https://kyivindependent.com/eu-naval-operation-boards-russian-shadow-fleet-ship-in-arabian-sea-for-first-time/"
+    }
+  ],
+  "summary": "EU:n merioperaatio Atalanta nousi 1.12. Arabianmerellä tankkeri Soufia 1:een, jonka epäiltiin liittyvän Venäjän varjolaivastoon ja joka on EU:n pakotelistalla. Tarkastus vahvisti aluksen liputtomaksi; operaation mukaan kyseessä oli sen ensimmäinen lipputarkastus. Kallas kirjoitti X:ssä EU:n kiristävän verkkoa Moskovan varjolaivaston ympärillä.",
+  "thread": null,
+  "title": "EU:n Atalanta-operaatio tarkasti liputtomaksi todetun varjolaivastotankkerin",
+  "week": 49
+}

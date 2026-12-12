@@ -1,0 +1,29 @@
+{
+  "attribution": "ei nimetty",
+  "category": "sabotaasi",
+  "claimant": "Puolan turvallisuuspalvelujen tiedottaja; sisäministeri",
+  "confidence": "epaily",
+  "countries": [
+    "PL"
+  ],
+  "date": "2026-10-11",
+  "finland": false,
+  "origin": "viikkokatsaus",
+  "published": "2026-10-11",
+  "sources": [
+    {
+      "d": "2026-10-11",
+      "t": "Notes from Poland: alleged assassination plot against PM Tusk",
+      "u": "https://notesfrompoland.com/2026/10/11/polish-security-services-report-alleged-assassination-plot-against-pm-tusk/"
+    },
+    {
+      "d": "2026-10-11",
+      "t": "Farmer.pl (PAP): Możliwy zamach na Tuska",
+      "u": "https://www.farmer.pl/fakty/mozliwy-zamach-na-tuska-i-kosiniaka-kamysza-zatrzymano-mezczyzne,185086.html"
+    }
+  ],
+  "summary": "Turvallisuuspalvelujen tiedottaja piti uhkaa todennäköisenä, mies pidätettiin. Ulkomaista kytköstä ei raportoitu.",
+  "thread": "tusk-isku",
+  "title": "Puola: epäilty murhasuunnitelma pääministeri Tuskia vastaan",
+  "week": 41
+}

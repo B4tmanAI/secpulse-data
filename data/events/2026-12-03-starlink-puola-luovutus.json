@@ -1,0 +1,30 @@
+{
+  "attribution": "Venäjä",
+  "category": "sabotaasi",
+  "claimant": "Stuttgartin yleinen syyttäjä (RMF24:n mukaan)",
+  "confidence": "viranomainen",
+  "countries": [
+    "PL",
+    "DE"
+  ],
+  "date": "2026-12-03",
+  "finland": false,
+  "origin": "viikkokatsaus",
+  "published": "2026-12-03",
+  "sources": [
+    {
+      "d": "2026-12-03",
+      "t": "RMF24: Podpalenie stacji Starlink. Turcy zostali wydani Polsce",
+      "u": "https://www.rmf24.pl/fakty/polska/news-podpalenie-stacji-starlink-turcy-zostali-wydani-polsce,nIdn,1028905"
+    },
+    {
+      "d": "2026-12-04",
+      "t": "TVP Info: Dwaj obywatele Turcji podejrzani o udział w podpaleniu stacji Starlink przekazani Polsce z Niemiec",
+      "u": "https://www.tvp.info/96869018/dwaj-obywatele-turcji-podejrzani-o-udzial-w-podpaleniu-infrastruktury-stacji-lacznosci-satelitarnej-starlink-w-woli-krobowskiej-przekazani-polsce-z-niemiec"
+    }
+  ],
+  "summary": "Stuttgartin yleisen syyttäjän mukaan (RMF24:n uutisoimana) Saksa luovutti Puolaan kaksi miestä, joita epäillään 22.–23.9. tehdystä tuhopoltosta Starlink-maa-asemalla Wola Krobowskassa; heidät oli pidätetty Nürtingenissä 12.10. Saksalaissyyttäjien mukaan teko tehtiin Venäjän tiedustelupalvelujen toimeksiannosta. Puolalaismedian kuvaukset miesten kansalaisuudesta vaihtelevat (Turkin kansalaisia / saksalaisia turkkilaistaustaisia); Der Spiegelin mukaan he voivat liittyä Dalton-jengiin, mikä on lehden oma tieto.",
+  "thread": "starlink",
+  "title": "Saksa luovutti kaksi Starlink-aseman tuhopoltosta epäiltyä Puolaan",
+  "week": 49
+}

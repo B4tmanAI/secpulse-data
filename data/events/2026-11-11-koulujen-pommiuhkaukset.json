@@ -1,0 +1,25 @@
+{
+  "attribution": "ei nimetty",
+  "category": "sabotaasi",
+  "claimant": "Italian ja Ison-Britannian viranomaiset",
+  "confidence": "epaily",
+  "countries": [
+    "IT",
+    "GB"
+  ],
+  "date": "2026-11-11",
+  "finland": false,
+  "origin": "viikkokatsaus",
+  "published": "2026-11-11",
+  "sources": [
+    {
+      "d": "2026-11-11",
+      "t": "Al Jazeera/Reuters: Schools across Italy evacuated",
+      "u": "https://www.aljazeera.com/amp/news/2026/11/11/at-least-300-italian-schools-evacuated-after-email-bomb-alerts"
+    }
+  ],
+  "summary": "Viranomaiset pitävät uhkauksia perättöminä; tekijää ei ole nimetty.",
+  "thread": "pommiuhkaukset",
+  "title": "Pommiuhkauksia noin 6 300 italialaiskouluun sekä Skotlantiin ja Pohjois-Irlantiin",
+  "week": 46
+}

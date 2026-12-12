@@ -1,0 +1,29 @@
+{
+  "attribution": "ei nimetty",
+  "category": "sabotaasi",
+  "claimant": "Jerseyn poliisi",
+  "confidence": "epaily",
+  "countries": [
+    "GB"
+  ],
+  "date": "2026-10-30",
+  "finland": false,
+  "origin": "viikkokatsaus",
+  "published": "2026-11-01",
+  "sources": [
+    {
+      "d": "2026-11-01",
+      "t": "ITV News: Jersey airspace closed for second night",
+      "u": "https://www.itv.com/news/channel/2026-10-31/flights-diverted-for-second-night-after-drone-sighting"
+    },
+    {
+      "d": "2026-11-01",
+      "t": "Dronewatch Europe: Alleged drone sightings at Jersey Airport",
+      "u": "https://www.dronewatch.eu/alleged-drone-sightings-cause-two-nights-of-disruption-at-jersey-airport/"
+    }
+  ],
+  "summary": "Poliisi tutkii; ei ole varmaa, oliko kyse drooneista.",
+  "thread": null,
+  "title": "Droonihavainnot häiritsivät Jerseyn lentoasemaa kahtena yönä",
+  "week": 44
+}

@@ -1,0 +1,29 @@
+{
+  "attribution": "Venäjä",
+  "category": "painostus",
+  "claimant": "Bundeswehr (tiedottaja WDR:lle)",
+  "confidence": "viranomainen",
+  "countries": [
+    "DE"
+  ],
+  "date": "2026-10-21",
+  "finland": false,
+  "origin": "viikkokatsaus",
+  "published": "2026-10-21",
+  "sources": [
+    {
+      "d": "2026-10-21",
+      "t": "Defense News: German military raises sabotage threat level",
+      "u": "https://www.defensenews.com/global/europe/2026/10/21/german-military-raises-sabotage-threat-level-amid-warning-of-russian-attacks-report/"
+    },
+    {
+      "d": "2026-10-22",
+      "t": "suv.report: Bundeswehr stuft Sabotagegefahr als erheblich ein",
+      "u": "https://suv.report/bundeswehr-stuft-russische-sabotagegefahr-als-erheblich-ein/"
+    }
+  ],
+  "summary": "WDR:n ja SZ:n mukaan uhka toiseksi korkeimmalla tasolla (erheblich); operatiivisen johtoportaan tiedottaja vahvisti uhan merkittäväksi.",
+  "thread": null,
+  "title": "Bundeswehr nosti Venäjän sabotaasiuhan arviota",
+  "week": 43
+}

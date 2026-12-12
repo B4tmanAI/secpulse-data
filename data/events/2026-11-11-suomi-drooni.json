@@ -1,0 +1,29 @@
+{
+  "attribution": "ei nimetty",
+  "category": "painostus",
+  "claimant": "Puolustusministeriö",
+  "confidence": "epaily",
+  "countries": [
+    "FI"
+  ],
+  "date": "2026-11-11",
+  "finland": true,
+  "origin": "viikkokatsaus",
+  "published": "2026-11-11",
+  "sources": [
+    {
+      "d": "2026-11-11",
+      "t": "Puolustusministeriö: Epäilty alueloukkaus itäisellä Suomenlahdella",
+      "u": "https://defmin.fi/-/epailty-alueloukkaus-itaisella-suomenlahdella"
+    },
+    {
+      "d": "2026-11-11",
+      "t": "Yle: Epäily: Drooni loukkasi Suomen ilmatilaa",
+      "u": "https://yle.fi/a/74-20256350"
+    }
+  ],
+  "summary": "Noin viiden minuutin ajan kahden jälkeen aamuyöllä; Rajavartiolaitos tutkii. Tyyppiä tai alkuperää ei kerrottu.",
+  "thread": "suomenlahti-droonit",
+  "title": "Drooni loukkasi epäillysti Suomen ilmatilaa itäisellä Suomenlahdella",
+  "week": 46
+}

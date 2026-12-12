@@ -1,0 +1,29 @@
+{
+  "attribution": "Venäjä",
+  "category": "painostus",
+  "claimant": "PST (Norjan suojelupoliisi), valtiollisten uhkien osaston päällikkö Inger Haugland",
+  "confidence": "viranomainen",
+  "countries": [
+    "NO"
+  ],
+  "date": "2026-12-11",
+  "finland": false,
+  "origin": "paivittainen",
+  "published": "2026-12-11",
+  "sources": [
+    {
+      "d": "2026-12-11",
+      "t": "PST: PST oppretter ny kontrasabotasjeenhet",
+      "u": "https://www.pst.no/pst-oppretter-ny-kontrasabotasjeenhet/"
+    },
+    {
+      "d": "2026-12-11",
+      "t": "Yle: Venäjän ja Norjan ulkoministerit keskustelivat Norjan sabotaasivaroituksen jälkeen",
+      "u": "https://yle.fi/a/74-20262023"
+    }
+  ],
+  "summary": "PST perustaa Osloon sabotaasin torjuntayksikön ja varoittaa, että Norjassa on varauduttava Venäjän tiedustelu- ja turvallisuuspalvelujen sabotaasiin; PST tietää Venäjän yrittäneen värvätä norjalaisia sabotaasitehtäviin, eikä sabotaasitekoja ole toistaiseksi raportoitu. Todennäköisiä kohteita ovat Ukraina-tukeen tai sotamateriaaliin liittyvä omaisuus, henkilöstö ja logistiikka sekä siviilirakenteet. Yle kertoo, että Venäjän ja Norjan ulkoministerit puhuivat puhelimessa 11.12. Norjan pyynnöstä; puhelun sisältöä Yle ei kerro.",
+  "thread": null,
+  "title": "PST perusti sabotaasinvastaisen yksikön ja varoitti Venäjän sabotaasista Norjassa",
+  "week": 50
+}

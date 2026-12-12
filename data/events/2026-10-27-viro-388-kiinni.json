@@ -1,0 +1,24 @@
+{
+  "attribution": "ei nimetty",
+  "category": "maahantulo",
+  "claimant": "Viron PPA",
+  "confidence": "viranomainen",
+  "countries": [
+    "EE"
+  ],
+  "date": "2026-10-27",
+  "finland": false,
+  "origin": "viikkokatsaus",
+  "published": "2026-10-27",
+  "sources": [
+    {
+      "d": "2026-10-27",
+      "t": "ERR: Almost 400 migrants detained in Estonia since July",
+      "u": "https://news.err.ee/1610178397/almost-400-migrants-detained-in-estonia-since-july"
+    }
+  ],
+  "summary": "148 palautettu Latviaan, 15:tä epäillään järjestäjiksi.",
+  "thread": "viron-raja",
+  "title": "Viro: 388 Valko-Venäjän kautta tullutta kiinni heinäkuun jälkeen",
+  "week": 44
+}

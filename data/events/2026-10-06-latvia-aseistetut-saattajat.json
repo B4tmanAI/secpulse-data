@@ -1,0 +1,34 @@
+{
+  "attribution": "ei nimetty",
+  "category": "maahantulo",
+  "claimant": "Latvian puolustusvoimat; rajavartiolaitos",
+  "confidence": "viranomainen",
+  "countries": [
+    "LV"
+  ],
+  "date": "2026-10-06",
+  "finland": false,
+  "origin": "viikkokatsaus",
+  "published": "2026-10-07",
+  "sources": [
+    {
+      "d": "2026-10-07",
+      "t": "LSM: Migrant group pushed aggressively across Latvian border",
+      "u": "https://eng.lsm.lv/article/society/defence/07.10.2026-nbs-migrant-group-pushed-aggressively-across-latvian-border-this-week.a666481/"
+    },
+    {
+      "d": "2026-10-10",
+      "t": "LRT: Latvia faces new reality after armed incident",
+      "u": "https://www.lrt.lt/en/news-in-english/19/3077169/latvia-faces-new-reality-after-armed-incident-on-belarus-border"
+    },
+    {
+      "d": "2026-10-07",
+      "t": "Valsts robežsardze: Operācija Vilkatis turpinās",
+      "u": "https://www.rs.gov.lv/lv/jaunums/operaciju-vilkatis-latvijas-austrumu-pierobeza-turpinas-lidz-31-decembrim"
+    }
+  ],
+  "summary": "Naamioidut saattajat yrittivät työntää ainakin 20 siirtolaista Valko-Venäjältä ja uhkasivat sotilaita. Rajavartiolaitoksen päällikön mukaan saattajat voivat olla rikollisia eivätkä valtion toimijoita.",
+  "thread": "latvian-raja",
+  "title": "Aseistetut saattajat työnsivät siirtolaisia Latviaan",
+  "week": 41
+}

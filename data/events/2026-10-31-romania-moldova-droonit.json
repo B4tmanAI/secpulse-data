@@ -1,0 +1,24 @@
+{
+  "attribution": "ei nimetty",
+  "category": "painostus",
+  "claimant": "Romanian puolustusministeriö",
+  "confidence": "viranomainen",
+  "countries": [
+    "RO"
+  ],
+  "date": "2026-10-31",
+  "finland": false,
+  "origin": "viikkokatsaus",
+  "published": "2026-10-31",
+  "sources": [
+    {
+      "d": "2026-10-31",
+      "t": "Radio România Actualități: Alerta aeriană a încetat",
+      "u": "https://romania-actualitati.ro/stiri/romania/actualizare-mapn-alerta-aeriana-pentru-cele-sase-judete-a-incetat-id236669.html"
+    }
+  ],
+  "summary": "F-16-koneet nousivat ja kuudessa läänissä annettiin hälytys; alkuperää ei kerrottu.",
+  "thread": null,
+  "title": "Kaksi droonia Romanian ilmatilaan Moldovan suunnalta",
+  "week": 44
+}

@@ -1,0 +1,24 @@
+{
+  "attribution": "Venäjä",
+  "category": "painostus",
+  "claimant": "PST",
+  "confidence": "viranomainen",
+  "countries": [
+    "NO"
+  ],
+  "date": "2026-12-03",
+  "finland": false,
+  "origin": "viikkokatsaus",
+  "published": "2026-12-03",
+  "sources": [
+    {
+      "d": "2026-12-03",
+      "t": "PST: Personer på reise i Russland kan bli utsatt for russisk etterretning",
+      "u": "https://www.pst.no/personer-pa-reise-i-russland-kan-bli-utsatt-for-russisk-etterretning/"
+    }
+  ],
+  "summary": "PST asetti Storskogin raja-asemalle varoituksen, jonka mukaan Venäjälle matkustavat voivat saada Venäjän tiedustelu- ja turvallisuuspalvelujen ei-toivottua huomiota. PST:n mukaan palvelut voivat painostaa Venäjään sidoksissa olevia tekemään tehtäviä tai raportoimaan maanpakolaisyhteisöistä.",
+  "thread": null,
+  "title": "PST varoittaa: Venäjälle matkustavat voivat joutua tiedustelun kohteeksi",
+  "week": 49
+}

@@ -1,0 +1,36 @@
+{
+  "attribution": "ei nimetty",
+  "category": "maahantulo",
+  "claimant": "Euroopan ihmisoikeustuomioistuin",
+  "confidence": "oikeus",
+  "countries": [
+    "PL",
+    "LT",
+    "LV"
+  ],
+  "date": "2026-11-24",
+  "finland": false,
+  "origin": "viikkokatsaus",
+  "published": "2026-11-24",
+  "sources": [
+    {
+      "d": "2026-11-24",
+      "t": "EIT: A.R. and Others v. Poland, H.M.M. and Others v. Latvia and C.O.C.G. and Others v. Lithuania",
+      "u": "https://www.echr.coe.int/w/a.r.-and-others-v.-poland-h.m.m.-and-others-v.-latvia-and-c.o.c.g.-and-others-v.-lithuania-1"
+    },
+    {
+      "d": "2026-11-24",
+      "t": "EIT: Questions and Answers on the rulings (pushback cases)",
+      "u": "https://www.echr.coe.int/documents/d/echr/press-q-a-pushback-cases-eng"
+    },
+    {
+      "d": "2026-11-24",
+      "t": "Notes from Poland: Poland, Lithuania and Latvia violated rights of migrants sent back to Belarus, finds European court",
+      "u": "https://notesfrompoland.com/2026/11/24/poland-lithuania-and-latvia-violated-rights-of-migrants-sent-back-to-belarus-finds-european-court/"
+    }
+  ],
+  "summary": "EIT:n suuri jaosto linjasi 24.11., että siirtolaisten palauttaminen maahan, joka välineellistää maahantuloa, ei sellaisenaan riko 3 artiklaa, mutta erityisen haavoittuvat on tunnistettava. Puola (yksi hakija, jolla oli voimassa väliaikainen määräys) ja Latvia (lapsihakijat ja heidän omaisensa) tuomittiin yksimielisesti; Liettuan osalta palautuksissa rikkomusta ei todettu äänin 11–6. Notes from Polandin mukaan Latvian leirin olosuhteet rikkoivat oikeuksia ja Liettua rikkoi osan kuubalaisten oikeuksia, kun heille ei kerrottu pidätyksen syytä; tätä en voinut vahvistaa EIT:n omilta sivuilta.",
+  "thread": null,
+  "title": "Ihmisoikeustuomioistuin: Puola ja Latvia rikkoivat oikeuksia palauttaessaan siirtolaisia Valko-Venäjälle, Liettua ei palautusten osalta",
+  "week": 48
+}

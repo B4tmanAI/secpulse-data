@@ -1,0 +1,24 @@
+{
+  "attribution": "ei nimetty",
+  "category": "informaatio",
+  "claimant": "Latvian turvallisuuspalvelu VDD",
+  "confidence": "viranomainen",
+  "countries": [
+    "LV"
+  ],
+  "date": "2026-10-05",
+  "finland": false,
+  "origin": "viikkokatsaus",
+  "published": "2026-10-05",
+  "sources": [
+    {
+      "d": "2026-10-05",
+      "t": "VDD: 15. Saeimas vēlēšanas aizvadītas mierīgi",
+      "u": "https://vdd.gov.lv/aktualitates/jaunumi/vdd-vertejuma-15-saeimas-velesanas-kopuma-aizvaditas-mierigi"
+    }
+  ],
+  "summary": "Latvian turvallisuuspalvelu ei havainnut vieraiden valtioiden järjestelmällisiä yrityksiä vaikuttaa 3.10. vaaleihin.",
+  "thread": null,
+  "title": "VDD: ei järjestelmällistä vaalivaikuttamista Latvian vaaleissa",
+  "week": 41
+}

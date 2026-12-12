@@ -1,0 +1,24 @@
+{
+  "attribution": "Venäjä",
+  "category": "informaatio",
+  "claimant": "Liettuan yleinen syyttäjä",
+  "confidence": "viranomainen",
+  "countries": [
+    "LT"
+  ],
+  "date": "2026-11-25",
+  "finland": false,
+  "origin": "paivittainen",
+  "published": "2026-11-25",
+  "sources": [
+    {
+      "d": "2026-11-26",
+      "t": "LRT: Who are the five Lithuanians suspected of working for Russian state media?",
+      "u": "https://www.lrt.lt/en/news-in-english/19/3126174/who-are-the-five-lithuanians-suspected-of-working-for-russian-state-media"
+    }
+  ],
+  "summary": "Liettuan yleinen syyttäjä ilmoitti 25.11., että viisi henkilöä on pidätetty epäiltynä rahalliseen korvaukseen perustuvasta yhteistyöstä Venäjän valtiomedian kanssa, Kremlin propagandan levittämisestä ja tietojen keräämisestä vihamieliselle valtiolle. Epäilyt koskevat rikoslain 118 artiklaa; yli kymmenessä kotietsinnässä oli mukana VSD, eikä syyllisyyttä ole osoitettu.",
+  "thread": null,
+  "title": "Liettua pidätti viisi epäiltyä yhteistyöstä Venäjän valtiomedian kanssa",
+  "week": 48
+}

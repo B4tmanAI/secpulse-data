@@ -1,0 +1,44 @@
+{
+  "items": {
+    "baltia-droonit": {
+      "name": "Droonit Baltiassa"
+    },
+    "brasov": {
+      "name": "Brașovin sabotaasiverkosto"
+    },
+    "hanning": {
+      "name": "Hanningin vakoilututkinta"
+    },
+    "kaliningrad-vaitteet": {
+      "name": "Venäjän Kaliningrad-väitteet"
+    },
+    "kylmalaitteet": {
+      "name": "Kylmälaiteiskut"
+    },
+    "latvian-raja": {
+      "name": "Latvian itäraja"
+    },
+    "mustameri": {
+      "name": "Mustameren drooni-iskut"
+    },
+    "pommiuhkaukset": {
+      "name": "Pommiuhkaukset"
+    },
+    "proxy-break": {
+      "name": "Proxy Break -operaatio"
+    },
+    "starlink": {
+      "name": "Starlink-iskut"
+    },
+    "suomenlahti-droonit": {
+      "name": "Droonit Suomenlahdella"
+    },
+    "tusk-isku": {
+      "name": "Iskusuunnitelma Tuskia vastaan"
+    },
+    "viron-raja": {
+      "name": "Viro ja Venäjän raja"
+    }
+  },
+  "note": "Jatkuvien aiheiden tunnisteet ja suomenkieliset nimet. Päivittäinen ajo lisää uudet aiheet tänne. Sivu näyttää aiheen harmaana, kun uusin tapahtuma on yli 30 päivää vanha, ja piilottaa sen yli 60 päivän jälkeen."
+}

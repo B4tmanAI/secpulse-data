@@ -1,0 +1,31 @@
+{
+  "coverage": {
+    "abw": "luettu",
+    "bfv": "ei_tietoa",
+    "certpl": "luettu",
+    "certse": "luettu",
+    "fe": "ei_tietoa",
+    "fm": "luettu",
+    "gba": "luettu",
+    "kapo": "ei_pvm",
+    "mil": "luettu",
+    "ncsc": "luettu",
+    "pet": "ei_tietoa",
+    "pm": "luettu",
+    "pst": "luettu",
+    "pv": "ei_tietoa",
+    "raja": "luettu",
+    "sapo": "ei_pvm",
+    "supo": "luettu",
+    "vdd": "luettu",
+    "vsd": "ei_tietoa"
+  },
+  "coverageNote": "Puolustusvoimia, VSD:tä, PETiä, FE:tä ja BfV:tä ei tarkistettu erikseen, ja KAPO ja Säpo katettiin vain haulla, joten niiden viikon tiedotteet voivat puuttua. Rajavartiolaitoksen ja puolustusministeriön yksittäiset tiedotesivut eivät aukeaa (client_error), joten 21.11. tapaukset varmistettiin Ylen, AFP:n ja Al Jazeeran kautta; haut Baltiasta, Saksasta ja Pohjoismaista eivät tuottaneet lisättäviä, kahdella lähteellä varmistettuja tapahtumia.",
+  "end": "2026-11-22",
+  "finlandNotes": [],
+  "picture": "Viikon painopiste oli Suomenlahdella ja Puolan–Baltian suunnalla: Sparta II -rahtialukseen osui 21.11. drooni-isku, jonka tekijäksi Puolustusvoimat arvioi Yle:n ja Al Jazeeran mukaan todennäköisesti Ukrainan (Ukraina ei ole vahvistanut), ja alus ajautui Suomen aluevesille, jonne venäläishelikopterin epäiltiin lisäksi loukanneen ilmatilaa. Puolaan putosi 20.11. Venäjän Ukrainan-iskujen aikana kolme esinettä, joista puolustusministerin mukaan yksi oli risteilyohjus, ja Viro päätti sulkea maantieylityspaikat Venäjän rajalla 1.12. alkaen vedoten Venäjän vihamieliseen toimintaan. Lisäksi EU asetti pakotteita 30 henkilölle ja kahdelle taholle Venäjän informaatio- ja kybertoiminnasta, Puolan ABW pidätti kolme uusnatsiliikkeeseen kytkettyä nuorta (valtiollista toimijaa ei mainittu) ja Bulgaria kertoi viisi vuotta jatkuneesta kybervakoilusta, jonka tekijöitä ei nimetty.",
+  "start": "2026-11-16",
+  "verifiedAt": "2026-11-23T07:05:56+02:00",
+  "week": 47,
+  "year": 2026
+}

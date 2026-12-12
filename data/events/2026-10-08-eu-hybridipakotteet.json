@@ -1,0 +1,24 @@
+{
+  "attribution": "Venäjä",
+  "category": "painostus",
+  "claimant": "EU:n neuvosto",
+  "confidence": "viranomainen",
+  "countries": [
+    "EU"
+  ],
+  "date": "2026-10-08",
+  "finland": false,
+  "origin": "viikkokatsaus",
+  "published": "2026-10-08",
+  "sources": [
+    {
+      "d": "2026-10-08",
+      "t": "EU:n neuvosto: Council prolongs restrictive measures",
+      "u": "https://www.consilium.europa.eu/en/press/press-releases/2026/10/08/russia-s-hybrid-activities-council-prolongs-restrictive-measures-until-october-2027/"
+    }
+  ],
+  "summary": "Pakotteet jatkuvat lokakuuhun 2027 ilman uusia listauksia.",
+  "thread": null,
+  "title": "EU jatkoi Venäjän hybriditoimintaan liittyviä pakotteita",
+  "week": 41
+}

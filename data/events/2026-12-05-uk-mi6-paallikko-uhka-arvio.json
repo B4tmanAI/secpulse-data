@@ -1,0 +1,29 @@
+{
+  "attribution": "Venäjä",
+  "category": "painostus",
+  "claimant": "Blaise Metreweli, Britannian tiedustelupalvelun SIS (MI6) päällikkö",
+  "confidence": "viranomainen",
+  "countries": [
+    "GB"
+  ],
+  "date": "2026-12-05",
+  "finland": false,
+  "origin": "viikkokatsaus",
+  "published": "2026-12-05",
+  "sources": [
+    {
+      "d": "2026-12-05",
+      "t": "GOV.UK: Speech by Blaise Metreweli, Chief of SIS, 5 December 2026",
+      "u": "https://www.gov.uk/government/speeches/speech-by-blaise-metreweli-chief-of-sis-5-december-2026"
+    },
+    {
+      "d": "2026-12-05",
+      "t": "BBC (AOL), Frank Gardner: MI6 chief accuses Russia of sabotage, assassinations and cyber attacks",
+      "u": "https://www.aol.com/articles/mi6-chief-accuses-russia-sabotage-125746000.html"
+    }
+  ],
+  "summary": "SIS:n (MI6) päällikkö Blaise Metreweli sanoi 5.12. Doha Forumissa pitämässään puheessa, että Venäjä on holtittomasti laajentanut toimiaan Euroopassa (sabotaasi, murhayritykset, vakoilu, kyberiskut) ja että kognitiivisen sodankäynnin ja disinformaation lisääntymiseen on varauduttava. Hänen mukaansa Iranin sijaisverkostojen fyysiset ja kyberiskut Euroopassa, joista hän varoitti edellisvuonna, ovat toteutuneet.",
+  "thread": null,
+  "title": "MI6:n päällikkö: Venäjä on kiihdyttänyt sabotaaseja, murhayrityksiä ja kyberiskuja Euroopassa",
+  "week": 49
+}

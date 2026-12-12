@@ -1,0 +1,32 @@
+{
+  "coverage": {
+    "abw": "luettu",
+    "bfv": "estetty",
+    "fe": "ei_pvm",
+    "kapo": "ei_pvm",
+    "pet": "estetty",
+    "pst": "estetty",
+    "pv": "estetty",
+    "raja": "estetty",
+    "sapo": "ei_pvm",
+    "supo": "estetty",
+    "vdd": "ei_pvm",
+    "vsd": "estetty"
+  },
+  "coverageNote": "Päivätyt tiedotteet saatiin vain ABW:ltä. Supo, Rajavartiolaitos, Puolustusvoimat ja VSD estivät haun, PET ja PST antoivat client errorin, BfV kielsi automaattisen haun. Välineellistetystä maahantulosta ei löytynyt vahvistettuja kohtia.",
+  "end": "2026-11-15",
+  "finlandNotes": [
+    {
+      "kind": "oma",
+      "text": "Ranskan attribuutio koskee vain lokakuun aaltoa, joten marraskuun alun kylmälaiteiskujen tekijä myös Suomen osalta on julkisesti avoin."
+    },
+    {
+      "kind": "oma",
+      "text": "Viron rajasulun jälkeen alueella on vähemmän avoimia maarajanylityksiä Venäjälle; Viron mukaan Suomelle on tiedotettu."
+    }
+  ],
+  "picture": "KAPO kytki GRU:n tuhopolttoyritykseen drooninvalmistaja Threod Systemsiä vastaan, ja Viro sulkee rajan Venäjälle 1.12. alkaen. Baltiassa ja Suomenlahdella levoton droonien yö 10.–11.11. Ranska nimesi lokakuun kylmälaiteiskujen tekijäksi Iranin IRGC:n; marraskuun aalto on yhä attribuoimatta.",
+  "start": "2026-11-09",
+  "week": 46,
+  "year": 2026
+}

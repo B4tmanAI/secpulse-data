@@ -1,0 +1,29 @@
+{
+  "attribution": "ei nimetty",
+  "category": "sabotaasi",
+  "claimant": "Bundesgerichtshof",
+  "confidence": "oikeus",
+  "countries": [
+    "DE"
+  ],
+  "date": "2026-11-25",
+  "finland": false,
+  "origin": "paivittainen",
+  "published": "2026-11-27",
+  "sources": [
+    {
+      "d": "2026-11-27",
+      "t": "dpa (Tagesspiegel): Bundesgerichtshof: Ex-BND-Chef Hanning bleibt in U-Haft",
+      "u": "https://www.tagesspiegel.de/politik/dpa-bundesgerichtshof-ex-bnd-chef-hanning-bleibt-in-u-haft-16334685.html"
+    },
+    {
+      "d": "2026-11-27",
+      "t": "Berliner Zeitung (AFP/dpa): Früherer BND-Chef Hanning bleibt in U-Haft",
+      "u": "https://www.berliner-zeitung.de/article/bundesgerichtshof-frueherer-bnd-chef-hanning-bleibt-in-u-haft-10642581"
+    }
+  ],
+  "summary": "Saksan liittovaltion ylin tuomioistuin hylkäsi 25.11. vakoilusta epäillyn August Hanningin valituksen vangitsemisesta. Ratkaisu tuli julki 27.11.",
+  "thread": "hanning",
+  "title": "BGH: BND:n entinen johtaja Hanning pysyy tutkintavankeudessa",
+  "week": 48
+}

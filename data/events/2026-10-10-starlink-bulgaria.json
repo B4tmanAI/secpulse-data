@@ -1,0 +1,29 @@
+{
+  "attribution": "ei nimetty",
+  "category": "sabotaasi",
+  "claimant": "Bulgarian syyttäjä",
+  "confidence": "epaily",
+  "countries": [
+    "BG"
+  ],
+  "date": "2026-10-10",
+  "finland": false,
+  "origin": "viikkokatsaus",
+  "published": "2026-10-14",
+  "sources": [
+    {
+      "d": "2026-10-14",
+      "t": "AFP/Arab News: Bulgaria probing report that Starlink antennas set on fire",
+      "u": "https://www.arabnews.pk/world/bulgaria-probing-report-that-starlink-antennas-set-on-fire-3004117"
+    },
+    {
+      "d": "2026-10-14",
+      "t": "Berliner Zeitung: Starlink-Brandanschlag Bulgarien Polen",
+      "u": "https://www.berliner-zeitung.de/article/starlink-brandanschlag-bulgarien-polen-sabotage-10495274"
+    }
+  ],
+  "summary": "Syyttäjä tutkii; poltettujen antennien määrä vaihtelee lähteittäin 9:stä 11:een.",
+  "thread": "starlink",
+  "title": "Starlink-antenneja poltettiin Sofian lähellä",
+  "week": 42
+}

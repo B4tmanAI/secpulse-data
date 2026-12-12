@@ -1,0 +1,32 @@
+{
+  "coverage": {
+    "abw": "luettu",
+    "bfv": "luettu",
+    "fe": "luettu",
+    "kapo": "ei_pvm",
+    "pet": "estetty",
+    "pst": "luettu",
+    "pv": "luettu",
+    "raja": "estetty",
+    "sapo": "ei_pvm",
+    "supo": "estetty",
+    "vdd": "ei_pvm",
+    "vsd": "ei_pvm"
+  },
+  "coverageNote": "Supon, Rajavartiolaitoksen ja PET:n sivut antoivat client errorin; KAPO ilman päivämääriä, VDD:n ja VSD:n sivut ilman sisältöä, Säpon sivu tyhjä. Informaatiovaikuttamisesta ei löytynyt vahvistettuja kohtia.",
+  "end": "2026-11-08",
+  "finlandNotes": [
+    {
+      "kind": "lahde",
+      "text": "Supon entisen päällikön Pelttarin ja kuuden muun oikeudenkäynti alkoi 6.11.; syytteet koskevat salassa pidettävien tietojen paljastamista, ei vieraan valtion hyväksi toimimista. Kaikki kiistävät."
+    },
+    {
+      "kind": "oma",
+      "text": "Koska kylmälaiteiskujen ja pommiuhkausten tekijää ei tunneta, niitä ei voi vielä luokitella valtiolliseksi vaikuttamiseksi."
+    }
+  ],
+  "picture": "Laajat häirintäaallot ilman tunnistettua tekijää: kylmälaiteiskut ainakin 11 maassa ja pommiuhkaukset kymmeniin lentoihin, myös Suomessa. Puola, Liettua ja Viro kertoivat tiedusteluun liittyvistä pidätyksistä ja karkotuksista.",
+  "start": "2026-11-02",
+  "week": 45,
+  "year": 2026
+}

@@ -1,0 +1,29 @@
+{
+  "attribution": "Venäjä",
+  "category": "sabotaasi",
+  "claimant": "PET (Tanskan turvallisuus- ja tiedustelupalvelu)",
+  "confidence": "viranomainen",
+  "countries": [
+    "DK"
+  ],
+  "date": "2026-11-20",
+  "finland": false,
+  "origin": "paivittainen",
+  "published": "2026-11-20",
+  "sources": [
+    {
+      "d": "2026-11-20",
+      "t": "PET: Rusland udnytter danske kriminelle miljøer til likvideringsforsøg på dansk grund",
+      "u": "https://pet.dk/pet/nyhedsliste/rusland-udnytter-danske-kriminelle-miljoeer-til-likvideringsforsoeg-paa-dansk-grund/2026/11/20"
+    },
+    {
+      "d": "2026-11-20",
+      "t": "Kristeligt Dagblad (Ritzau): PET: Ledende LTF-medlemmer var med i russisk attentatforsøg",
+      "u": "https://www.kristeligt-dagblad.dk/pet-ledende-ltf-medlemmer-var-med-i-russisk-attentatforsoeg"
+    }
+  ],
+  "summary": "PET kertoi 20.11. estäneensä 25.9. ukrainalais-amerikkalaiseen räppäriin kohdistuneen surmayrityksen. PET:n päällikkö arvioi, että venäläiset tiedustelupalvelut suunnittelivat sen ja että kiellettyyn Loyal to Familia -jengiin kytkeytyviä jäseniä oli mukana; kaksi miestä on vangittu murhayrityksestä ja ulkovallan tiedustelun avustamisesta, eikä syyllisyyttä ole ratkaistu.",
+  "thread": null,
+  "title": "PET: Venäjän tiedustelu suunnitteli surmayritystä Tanskassa",
+  "week": 47
+}

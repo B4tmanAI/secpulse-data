@@ -1,0 +1,29 @@
+{
+  "attribution": "ei nimetty",
+  "category": "painostus",
+  "claimant": "Ruotsin poliisi",
+  "confidence": "epaily",
+  "countries": [
+    "SE"
+  ],
+  "date": "2026-10-31",
+  "finland": false,
+  "origin": "viikkokatsaus",
+  "published": "2026-10-31",
+  "sources": [
+    {
+      "d": "2026-10-31",
+      "t": "SVT: Polisen bordade fartyg utanför Gotland",
+      "u": "https://www.svt.se/nyheter/inrikes/polisen-har-kontrollerat-fartyg-utanfor-gotland"
+    },
+    {
+      "d": "2026-11-01",
+      "t": "Euromaidan Press: the ship Sweden boarded off Gotland",
+      "u": "https://euromaidanpress.com/2026/11/01/over-80-meters-long-a-dry-cargo-hold-and-an-owner-investigated-over-russian-drone-operations-the-ship-sweden-boarded-off-gotland/"
+    }
+  ],
+  "summary": "Poliisin mukaan rutiininomainen rajatarkastus ilman huomautettavaa. Nimettömien lähteiden väite omistajan yhteydestä droonihälytyksiin on vahvistamaton.",
+  "thread": null,
+  "title": "Ruotsin poliisi nousi rahtialukselle Gotlannin edustalla",
+  "week": 44
+}

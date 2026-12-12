@@ -1,0 +1,24 @@
+{
+  "attribution": "Venäjä",
+  "category": "sabotaasi",
+  "claimant": "Tanskan turvallisuuspalvelu PET",
+  "confidence": "viranomainen",
+  "countries": [
+    "DK"
+  ],
+  "date": "2026-10-29",
+  "finland": false,
+  "origin": "viikkokatsaus",
+  "published": "2026-10-29",
+  "sources": [
+    {
+      "d": "2026-10-29",
+      "t": "PET: PET advarer på ukrainsk",
+      "u": "https://pet.dk/pet/nyhedsliste/pet-advarer-paa-ukrainsk-om-risikoen-for-at-blive-udnyttet-af-russiske-efterretningstjenester/2026/10/29"
+    }
+  ],
+  "summary": "Venäjä suunnittelee sabotaasia Tanskassa ja voi käyttää ukrainalaispakolaisia, jopa heidän tietämättään.",
+  "thread": null,
+  "title": "PET varoitti ukrainaksi venäläisestä värväyksestä",
+  "week": 44
+}

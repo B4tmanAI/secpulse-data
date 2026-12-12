@@ -1,0 +1,32 @@
+{
+  "coverage": {
+    "abw": "estetty",
+    "bfv": "estetty",
+    "fe": "ei_tietoa",
+    "kapo": "ei_pvm",
+    "pet": "estetty",
+    "pst": "luettu",
+    "pv": "estetty",
+    "raja": "estetty",
+    "sapo": "luettu",
+    "supo": "estetty",
+    "vdd": "ei_pvm",
+    "vsd": "ei_pvm"
+  },
+  "coverageNote": "Supon, Rajavartiolaitoksen, Puolustusvoimien, PET:n, BfV:n ja ABW:n sivut eivät auenneet; KAPOlta, VSD:ltä ja VDD:ltä ei löytynyt päivättyjä viikon tiedotteita. Reuters, BBC, CNN ja France24 eivät auenneet.",
+  "end": "2026-10-18",
+  "finlandNotes": [
+    {
+      "kind": "lahde",
+      "text": "Puolustusvoimat rajoitti 16.10. liikennettä itäisellä Suomenlahdella varotoimena; yhtään droonia ei tullut Suomen ilmatilaan."
+    },
+    {
+      "kind": "oma",
+      "text": "Kolmessa maassa kuukauden sisällä toteutuneet tai yritetyt Starlink-iskut viittaavat siihen, että satelliittiviestinnän maa-asemat ovat erityinen sabotaasikohde."
+    }
+  ],
+  "picture": "Starlink-maa-asemiin kohdistuneiden tuhopolttojen sarja eteni: Puolan syyskuun tapauksesta pidätyksiä Saksassa, uudet tapaukset Bulgariassa ja Liettuassa. Mustallamerellä drooni-iskut jatkuivat, ja Bulgaria pyysi Natolta apua.",
+  "start": "2026-10-12",
+  "week": 42,
+  "year": 2026
+}

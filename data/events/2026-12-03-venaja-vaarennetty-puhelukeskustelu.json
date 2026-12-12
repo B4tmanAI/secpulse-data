@@ -1,0 +1,35 @@
+{
+  "attribution": "Venäjä",
+  "category": "informaatio",
+  "claimant": "Britannian pääministerin kanslia ja Ranskan presidentinkanslia",
+  "confidence": "poliittinen",
+  "countries": [
+    "GB",
+    "FR"
+  ],
+  "date": "2026-12-03",
+  "finland": false,
+  "origin": "viikkokatsaus",
+  "published": "2026-12-03",
+  "sources": [
+    {
+      "d": "2026-12-04",
+      "t": "GOV.UK: A joint statement from Downing Street and the Élysée Palace",
+      "u": "https://www.gov.uk/government/news/a-joint-statement-from-downing-street-and-the-elysee-palace-4-december-2026"
+    },
+    {
+      "d": "2026-12-03",
+      "t": "Reuters (Yahoo): Russia summons UK and French ambassadors over alleged Burnham-Macron call",
+      "u": "https://www.yahoo.com/news/articles/russia-summons-uk-french-ambassadors-164657857.html"
+    },
+    {
+      "d": "2026-12-03",
+      "t": "dpa (Yahoo): Moscow summons British and French ambassadors",
+      "u": "https://www.yahoo.com/news/world/articles/moscow-summons-british-french-ambassadors-221830661.html"
+    }
+  ],
+  "summary": "Nimettömänä Mediumiin japaniksi ilmestynyt väitetty Macronin ja Burnhamin puhelulitterointi levisi Reutersin mukaan laajasti Venäjän valtiomediassa; Kreml sanoo sen olevan aito, ja Venäjä kutsui 3.12. Britannian ja Ranskan suurlähettiläät puhutteluun. Britannian pääministerin kanslia ja Élysée ovat kiistäneet puhelun olemassaolon ja kutsuvat asiaa karkeaksi disinformaatioyritykseksi; Élysée-virkamies kutsui sitä karkeaksi väärennökseksi. Reuters ei voinut varmistaa litteroinnin alkuperää.",
+  "thread": "kaliningrad-vaitteet",
+  "title": "Venäjä levittää Macronin ja Burnhamin väitettyä puhelua – Britannia ja Ranska: väärennös",
+  "week": 49
+}

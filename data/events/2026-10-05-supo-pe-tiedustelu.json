@@ -1,0 +1,24 @@
+{
+  "attribution": "Venäjä",
+  "category": "painostus",
+  "claimant": "Pääesikunnan tiedustelupäällikkö Turunen ja Supon päällikkö Martelius",
+  "confidence": "viranomainen",
+  "countries": [
+    "FI"
+  ],
+  "date": "2026-10-05",
+  "finland": true,
+  "origin": "viikkokatsaus",
+  "published": "2026-10-05",
+  "sources": [
+    {
+      "d": "2026-10-05",
+      "t": "Yle: Venäjän tiedustelu Suomea kohtaan kiihtynyt",
+      "u": "https://yle.fi/a/74-20249930"
+    }
+  ],
+  "summary": "Tiedustelu on kiihtynyt etenkin verkossa sekä varuskuntien ja Nato-harjoitusten lähellä; sotilaallista uhkaa ei pidetä nyt todennäköisenä. Supon mukaan pienet puolustusteknologiayritykset ovat erityisen haavoittuvia.",
+  "thread": null,
+  "title": "Supo ja sotilastiedustelu: Venäjän tiedustelu Suomea kohtaan kiihtynyt",
+  "week": 41
+}

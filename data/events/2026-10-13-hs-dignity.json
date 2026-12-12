@@ -1,0 +1,29 @@
+{
+  "attribution": "ei nimetty",
+  "category": "painostus",
+  "claimant": "Bulgarian pääministeri Radev",
+  "confidence": "poliittinen",
+  "countries": [
+    "BG"
+  ],
+  "date": "2026-10-13",
+  "finland": false,
+  "origin": "viikkokatsaus",
+  "published": "2026-10-13",
+  "sources": [
+    {
+      "d": "2026-10-13",
+      "t": "i24NEWS: Drones sink cargo ship off Bulgaria's coast",
+      "u": "https://www.i24news.tv/en/news/international/europe/artc-drones-sink-cargo-ship-off-bulgaria-s-coast-11-sailors-missing-as-sofia-summons-russian-ambassador"
+    },
+    {
+      "d": "2026-10-13",
+      "t": "Stars and Stripes: drooni-iskut Bulgarian edustalla",
+      "u": "https://www.stripes.com/theaters/europe/2026-10-13/bulgaria-black-sea-drones-russia-23138593.html"
+    }
+  ],
+  "summary": "11 kadoksissa, toiseen alukseen osui kolme droonia. Radevin mukaan selvää näyttöä tekijästä ei ole, mutta lopputulos hyödyttää Venäjää; Venäjän suurlähettiläs kutsuttiin puhutteluun.",
+  "thread": "mustameri",
+  "title": "Rahtialus HS Dignity upposi drooni-iskussa Bulgarian edustalla",
+  "week": 42
+}

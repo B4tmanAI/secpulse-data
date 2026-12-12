@@ -1,0 +1,24 @@
+{
+  "attribution": "Venäjä",
+  "category": "painostus",
+  "claimant": "VSD:n päällikkö Remigijus Bridikis",
+  "confidence": "viranomainen",
+  "countries": [
+    "LT"
+  ],
+  "date": "2026-11-30",
+  "finland": false,
+  "origin": "viikkokatsaus",
+  "published": "2026-11-30",
+  "sources": [
+    {
+      "d": "2026-11-30",
+      "t": "LRT (BNS): Lithuanian intelligence chief warns defence businesses remain targets of Russia",
+      "u": "https://www.lrt.lt/en/news-in-english/19/3130218/lithuanian-intelligence-chief-warns-defence-businesses-remain-targets-of-russia"
+    }
+  ],
+  "summary": "VSD:n päällikkö Remigijus Bridikis varoitti Verslo žinios -podcastissa, että puolustus- ja turvallisuusalalle tulevat yritykset ovat Venäjän ja muiden vihamielisten valtioiden kohteita, jotka yrittävät mustata ja häiritä niitä ja luoda alalle epäsuotuisan tietoympäristön. Hän kehotti yrityksiä suunnittelemaan turvallisuuden alusta alkaen.",
+  "thread": null,
+  "title": "Liettuan VSD:n päällikkö: puolustusalan yritykset ovat Venäjän kohteita",
+  "week": 49
+}

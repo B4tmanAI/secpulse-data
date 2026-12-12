@@ -1,0 +1,35 @@
+{
+  "attribution": "Venäjä",
+  "category": "sabotaasi",
+  "claimant": "KAPOn pääjohtaja Palloson; valtakunnansyyttäjä Asi",
+  "confidence": "viranomainen",
+  "countries": [
+    "EE",
+    "LV"
+  ],
+  "date": "2026-11-14",
+  "finland": false,
+  "origin": "viikkokatsaus",
+  "published": "2026-11-15",
+  "sources": [
+    {
+      "d": "2026-11-15",
+      "t": "VDD: VDD provides support to KAPO in preventing sabotage in Estonia",
+      "u": "https://vdd.gov.lv/en/news/press-releases/vdd-provided-support-to-kapo-in-preventing-sabotage-in-estonia"
+    },
+    {
+      "d": "2026-11-15",
+      "t": "ERR News: 8 detained after GRU-linked arson at Threod Systems",
+      "u": "https://news.err.ee/1610196722/8-detained-after-gru-linked-arson-at-estonian-drone-company-threod-systems"
+    },
+    {
+      "d": "2026-11-15",
+      "t": "dpa/Yahoo News: Estonia to close Russia borders",
+      "u": "https://www.yahoo.com/news/world/articles/estonia-close-russia-borders-over-163331380.html"
+    }
+  ],
+  "summary": "Viimsissä 14.11. klo 3.06; kahdeksan Latviassa asuvaa pidätettiin. KAPOn pääjohtajan mukaan GRU koordinoi iskun. Viro sulkee kaikki Venäjän-rajanylityspaikat 1.12. alkaen.",
+  "thread": "viron-raja",
+  "title": "GRU:n koordinoima tuhopolttoyritys drooninvalmistaja Threod Systemsiä vastaan",
+  "week": 46
+}

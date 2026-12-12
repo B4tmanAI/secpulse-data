@@ -1,0 +1,29 @@
+{
+  "attribution": "Venäjä",
+  "category": "sabotaasi",
+  "claimant": "ABW ja syyttäjä",
+  "confidence": "oikeus",
+  "countries": [
+    "PL"
+  ],
+  "date": "2026-11-05",
+  "finland": false,
+  "origin": "viikkokatsaus",
+  "published": "2026-11-05",
+  "sources": [
+    {
+      "d": "2026-11-05",
+      "t": "ABW: Sześć osób zatrzymanych, cztery w areszcie",
+      "u": "https://www.abw.gov.pl/pl/aktualnosci/2850,ABW-uderza-w-grupe-dzialajaca-na-rzecz-rosyjskiego-wywiadu-Szesc-osob-zatrzymany.html"
+    },
+    {
+      "d": "2026-11-05",
+      "t": "Notes from Poland: Six detained on suspicion of exporting components",
+      "u": "https://notesfrompoland.com/2026/11/05/six-detained-in-poland-on-suspicion-of-exporting-military-components-to-russia/"
+    }
+  ],
+  "summary": "Neljälle, joista yksi Venäjän kansalainen, nostettiin vakoilusyyte Venäjän tiedustelun hyväksi.",
+  "thread": null,
+  "title": "ABW pidätti kuusi epäiltynä sotilaskomponenttien toimittamisesta Venäjälle",
+  "week": 45
+}

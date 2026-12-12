@@ -1,0 +1,24 @@
+{
+  "attribution": "Venäjä",
+  "category": "painostus",
+  "claimant": "Ruotsin hallitus",
+  "confidence": "poliittinen",
+  "countries": [
+    "SE"
+  ],
+  "date": "2026-11-05",
+  "finland": false,
+  "origin": "viikkokatsaus",
+  "published": "2026-11-05",
+  "sources": [
+    {
+      "d": "2026-11-05",
+      "t": "Ruotsin hallitus: Återinförd gränskontroll vid inre gräns",
+      "u": "https://www.regeringen.se/pressmeddelanden/2026/11/aterinford-granskontroll-vid-inre-grans/"
+    }
+  ],
+  "summary": "Perusteluina Venäjän hyökkäyssodan turvallisuustilanne ja hybridiuhat; kesto kuusi kuukautta.",
+  "thread": null,
+  "title": "Ruotsi palauttaa sisärajavalvonnan 12.11. alkaen",
+  "week": 45
+}

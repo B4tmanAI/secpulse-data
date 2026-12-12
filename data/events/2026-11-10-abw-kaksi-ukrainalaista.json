@@ -1,0 +1,29 @@
+{
+  "attribution": "Venäjä",
+  "category": "sabotaasi",
+  "claimant": "ABW ja syyttäjä",
+  "confidence": "oikeus",
+  "countries": [
+    "PL"
+  ],
+  "date": "2026-11-03",
+  "finland": false,
+  "origin": "viikkokatsaus",
+  "published": "2026-11-10",
+  "sources": [
+    {
+      "d": "2026-11-10",
+      "t": "ABW: zatrzymała dwóch podejrzanych o szpiegostwo i dywersję",
+      "u": "https://www.abw.gov.pl/pl/aktualnosci/2851,ABW-zatrzymala-dwoch-podejrzanych-o-szpiegostwo-i-dywersje-na-rzecz-Rosji.html"
+    },
+    {
+      "d": "2026-11-10",
+      "t": "Notes from Poland: Two Ukrainians charged with spying and sabotage",
+      "u": "https://notesfrompoland.com/2026/11/10/two-ukrainians-charged-with-spying-and-sabotage-for-russia-in-poland/"
+    }
+  ],
+  "summary": "Tiedustelivat kriittistä ja sotilaallista infrastruktuuria ja polttivat autoja, joihin oli vaihdettu ukrainalaisen armeijan kaltaiset kilvet.",
+  "thread": null,
+  "title": "ABW: kaksi ukrainalaista epäiltynä vakoilusta ja sabotaasista Venäjälle",
+  "week": 46
+}

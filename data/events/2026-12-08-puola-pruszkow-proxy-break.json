@@ -1,0 +1,29 @@
+{
+  "attribution": "ei nimetty",
+  "category": "sabotaasi",
+  "claimant": "Puolan poliisi (Komenda Stołeczna Policji)",
+  "confidence": "viranomainen",
+  "countries": [
+    "PL"
+  ],
+  "date": "2026-12-08",
+  "finland": false,
+  "origin": "paivittainen",
+  "published": "2026-12-10",
+  "sources": [
+    {
+      "d": "2026-12-10",
+      "t": "Policja.pl: Kolejny zatrzymany w operacji specjalnej „Proxy Break”",
+      "u": "https://policja.pl/pol/aktualnosci/284953,Kolejny-zatrzymany-w-operacji-specjalnej-Proxy-Break.html"
+    },
+    {
+      "d": "2026-12-10",
+      "t": "Notes from Poland: Poland detains Ukrainian teen in operation targeting Russian spy network in EU and Ukraine",
+      "u": "https://notesfrompoland.com/2026/12/10/poland-detains-ukrainian-teen-in-operation-targeting-russian-spy-network-in-eu-and-ukraine/"
+    }
+  ],
+  "summary": "Varsovan poliisi otti 8.12. Pruszkówin piirikunnassa kiinni 17-vuotiaan Ukrainan kansalaisen, jota epäillään tiedustelusta Puolassa sekä sabotaasi- ja terroritekojen valmistelusta; hänet luovutettiin rajavartiostolle karkotettavaksi. Poliisin mukaan kyse on kansainvälisen Proxy Break -operaation toisesta kiinniotosta Puolassa, ja toimet koskevat kaikkiaan kymmentä Ukrainan kansalaista; poliisin tiedote ei nimeä taustavaltiota.",
+  "thread": "proxy-break",
+  "title": "Puola: 17-vuotias ukrainalainen otettiin kiinni Proxy Break -operaatiossa ja karkotetaan",
+  "week": 50
+}

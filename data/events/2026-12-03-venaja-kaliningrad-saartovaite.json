@@ -1,0 +1,25 @@
+{
+  "attribution": "Venäjä",
+  "category": "informaatio",
+  "claimant": "Liettuan kansallinen kriisinhallintakeskus (NKVC)",
+  "confidence": "viranomainen",
+  "countries": [
+    "LT",
+    "GB"
+  ],
+  "date": "2026-12-03",
+  "finland": false,
+  "origin": "viikkokatsaus",
+  "published": "2026-12-03",
+  "sources": [
+    {
+      "d": "2026-12-04",
+      "t": "LRT: Lithuania calms fears as Russia accuses Europe of plotting Kaliningrad ‘blockade’",
+      "u": "https://www.lrt.lt/en/news-in-english/19/3134260/lithuania-calms-fears-as-russia-accuses-europe-of-plotting-kaliningrad-blockade"
+    }
+  ],
+  "summary": "Venäjän puolustusministeriö väitti 3.12., että eurooppalaisjohtajat suunnittelevat Kaliningradin horjuttamista ja eristämistä alkuvuoteen 2027 mennessä ukrainalaisilla ilma- ja merikulkudrooneilla, ja kytki väitteet MI6:een; LRT:n mukaan väitteet perustuvat väärennökseksi sanottuun litterointiin (ks. toinen tapahtuma). Liettuan kansallisen kriisinhallintakeskuksen mukaan uhka Liettualle ja Itämeren alueelle ei ole kasvanut ja väitteet ovat osa Venäjän informaatio- ja psykologista painostusta. Kreml (Peskov) syytti eurooppalaisia ydinsodan suunnittelusta.",
+  "thread": "kaliningrad-vaitteet",
+  "title": "Venäjä väittää Euroopan suunnittelevan Kaliningradin saartoa – Liettua: informaatiopainostusta",
+  "week": 49
+}

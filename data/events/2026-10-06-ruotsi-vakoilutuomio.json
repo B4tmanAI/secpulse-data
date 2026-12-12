@@ -1,0 +1,24 @@
+{
+  "attribution": "Venäjä",
+  "category": "sabotaasi",
+  "claimant": "Ruotsin hovioikeus; Säpo",
+  "confidence": "oikeus",
+  "countries": [
+    "SE"
+  ],
+  "date": "2026-10-06",
+  "finland": false,
+  "origin": "viikkokatsaus",
+  "published": "2026-10-06",
+  "sources": [
+    {
+      "d": "2026-10-06",
+      "t": "Säpo (Via TT): Döms för försök till spioneri",
+      "u": "https://via.tt.se/pressmeddelande/4581568/doms-for-forsok-till-spioneri?lang=sv"
+    }
+  ],
+  "summary": "Puolustusvoimien entinen työntekijä matkusti Moskovaan tarjoamaan salaista tietoa.",
+  "thread": null,
+  "title": "Ruotsin hovioikeus pysytti tuomion vakoilun yrityksestä",
+  "week": 41
+}

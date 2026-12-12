@@ -1,0 +1,24 @@
+{
+  "attribution": "Venäjä",
+  "category": "informaatio",
+  "claimant": "Viron suojelupoliisi KAPO",
+  "confidence": "viranomainen",
+  "countries": [
+    "EE"
+  ],
+  "date": "2026-12-08",
+  "finland": false,
+  "origin": "paivittainen",
+  "published": "2026-12-08",
+  "sources": [
+    {
+      "d": "2026-12-08",
+      "t": "ERR News: KAPO: Russia wants to intimidate Estonian society with Threod Systems info op",
+      "u": "https://news.err.ee/1610219134/kapo-russia-wants-to-intimidate-estonian-society-with-threod-systems-info-op"
+    }
+  ],
+  "summary": "GCAW1984-niminen ryhmä ilmoitti virolaismedialle olleensa Threod Systemsiin kohdistuneiden iskujen takana ja uhkasi jatkaa, ellei yhtiö lopeta toimintaansa. KAPOn mukaan ryhmä on kytköksissä Venäjän erikoispalveluihin ja yrittää pelotella ja jakaa Viron yhteiskuntaa; KAPO ei pidä uhkausta todellisena.",
+  "thread": "viron-raja",
+  "title": "KAPO: Threod-iskuyrityksiä käytetään Venäjän informaatio-operaatiossa",
+  "week": 50
+}

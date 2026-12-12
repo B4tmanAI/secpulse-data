@@ -1,0 +1,30 @@
+{
+  "attribution": "ei nimetty",
+  "category": "informaatio",
+  "claimant": "Asiantuntija Jānis Sārts (Nato StratCom COE)",
+  "confidence": "epaily",
+  "countries": [
+    "LV",
+    "BY"
+  ],
+  "date": "2026-10-12",
+  "finland": false,
+  "origin": "viikkokatsaus",
+  "published": "2026-10-12",
+  "sources": [
+    {
+      "d": "2026-10-12",
+      "t": "LSM: 'Black Russian' sabotage group is probably a front",
+      "u": "https://eng.lsm.lv/article/society/defence/12.10.2026-black-russian-sabotage-group-is-probably-a-front-experts-suggest.a667255/"
+    },
+    {
+      "d": "2026-10-13",
+      "t": "The Moscow Times: Lukashenko Denies Belarus Breached Latvian Border",
+      "u": "https://www.themoscowtimes.com/2026/10/13/lukashenko-denies-belarus-breached-latvian-border-as-experts-claim-intelligence-operation-a93964"
+    }
+  ],
+  "summary": "Naton StratCom-keskuksen johtaja arvioi videon turvallisuuspalvelujen informaatio-operaatioksi (asiantuntija-arvio). Lukašenka kiisti.",
+  "thread": "latvian-raja",
+  "title": "\"Mustat venäläiset\" otti vastuun Latvian rajaloukkauksesta",
+  "week": 42
+}

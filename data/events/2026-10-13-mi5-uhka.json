@@ -1,0 +1,24 @@
+{
+  "attribution": "Venäjä",
+  "category": "painostus",
+  "claimant": "MI5:n johtaja McCallum",
+  "confidence": "viranomainen",
+  "countries": [
+    "GB"
+  ],
+  "date": "2026-10-13",
+  "finland": false,
+  "origin": "viikkokatsaus",
+  "published": "2026-10-13",
+  "sources": [
+    {
+      "d": "2026-10-13",
+      "t": "Euronews: Russia remains aggressor number one, MI5 warns",
+      "u": "https://www.euronews.com/2026/10/13/russia-remains-aggressor-number-one-uks-mi5-spy-agency-chief-warns-in-threat-update"
+    }
+  ],
+  "summary": "Vuosittaisen uhkakatsauksen mukaan Kreml maksaa nyt rikollisille tekojen toteuttamisesta.",
+  "thread": null,
+  "title": "MI5: Venäjä on hyökkääjä numero yksi",
+  "week": 42
+}

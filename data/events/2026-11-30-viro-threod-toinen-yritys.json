@@ -1,0 +1,24 @@
+{
+  "attribution": "ei nimetty",
+  "category": "sabotaasi",
+  "claimant": "KAPO ja Viron valtionsyyttäjä",
+  "confidence": "viranomainen",
+  "countries": [
+    "EE"
+  ],
+  "date": "2026-11-30",
+  "finland": false,
+  "origin": "viikkokatsaus",
+  "published": "2026-12-02",
+  "sources": [
+    {
+      "d": "2026-12-02",
+      "t": "ERR News: Another attack attempt targets Estonia's Threod Systems",
+      "u": "https://news.err.ee/1610212873/another-attack-attempt-targets-estonia-s-threod-systems"
+    }
+  ],
+  "summary": "Tuntematon yritti rikkoa drooninvalmistajan ikkunan yöllä, mutta vartija esti teon; vahinkoja ei syntynyt. KAPO tutkii, eikä sen mukaan Venäjän osuutta voida vielä vahvistaa.",
+  "thread": "viron-raja",
+  "title": "Threod Systemsiä vastaan uusi iskuyritys Viimsissä",
+  "week": 49
+}

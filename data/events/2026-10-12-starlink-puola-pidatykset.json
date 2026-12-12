@@ -1,0 +1,30 @@
+{
+  "attribution": "Venäjä",
+  "category": "sabotaasi",
+  "claimant": "Puolan ministeri Siemoniak",
+  "confidence": "poliittinen",
+  "countries": [
+    "PL",
+    "DE"
+  ],
+  "date": "2026-09-23",
+  "finland": false,
+  "origin": "viikkokatsaus",
+  "published": "2026-10-12",
+  "sources": [
+    {
+      "d": "2026-10-13",
+      "t": "Notes from Poland: Germany detains Turks suspected of sabotaging Starlink station",
+      "u": "https://notesfrompoland.com/2026/10/13/germany-detains-turks-suspected-of-sabotaging-starlink-station-in-poland-on-behalf-of-russia/"
+    },
+    {
+      "d": "2026-10-13",
+      "t": "ZDFheute: Nach Brand in Starlink-Station zwei Männer festgenommen",
+      "u": "https://www.zdfheute.de/politik/ausland/starlink-brand-polen-nuertingen-festnahmen-sabotage-100.html"
+    }
+  ],
+  "summary": "Wola Krobowskan maa-aseman tuhopoltto 23.9.; Saksassa pidätettiin kaksi Turkin kansalaista (lähteiden mukaan 2–4). Ministeri Siemoniakilla ei ole epäilystä Venäjän tiedustelun osuudesta.",
+  "thread": "starlink",
+  "title": "Starlink-aseman tuhopolttoon epäiltyjä pidätettiin Saksassa",
+  "week": 42
+}

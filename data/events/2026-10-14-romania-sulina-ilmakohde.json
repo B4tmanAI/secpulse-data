@@ -1,0 +1,24 @@
+{
+  "attribution": "ei nimetty",
+  "category": "painostus",
+  "claimant": "Romanian puolustusministeriö",
+  "confidence": "viranomainen",
+  "countries": [
+    "RO"
+  ],
+  "date": "2026-10-14",
+  "finland": false,
+  "origin": "viikkokatsaus",
+  "published": "2026-10-14",
+  "sources": [
+    {
+      "d": "2026-10-14",
+      "t": "AGERPRES: Drone enters national airspace near Sulina",
+      "u": "https://agerpres.ro/english/2026/10/14/mapn-drone-enters-national-airspace-near-sulina-two-f-16-aicraft-scrambled--1602830"
+    }
+  ],
+  "summary": "Kohde ammuttiin alas Ukrainan ilmatilassa; kaksi F-16:ta hälytettiin.",
+  "thread": "mustameri",
+  "title": "Ilmakohde kävi Romanian ilmatilassa Sulinan lähellä",
+  "week": 42
+}

@@ -1,0 +1,10 @@
+# Repo on julkinen: vain tietokanta, sivu ja rutiinin oikeudet päätyvät tänne.
+/*
+!/.gitignore
+!/.gitattributes
+!/README.md
+!/data/
+!/docs/
+!/.claude/
+/.claude/*
+!/.claude/settings.json

@@ -1,0 +1,32 @@
+{
+  "coverage": {
+    "abw": "ei_tietoa",
+    "bfv": "ei_tietoa",
+    "fe": "ei_tietoa",
+    "kapo": "estetty",
+    "pet": "ei_tietoa",
+    "pst": "ei_tietoa",
+    "pv": "estetty",
+    "raja": "estetty",
+    "sapo": "estetty",
+    "supo": "estetty",
+    "vdd": "luettu",
+    "vsd": "ei_tietoa"
+  },
+  "coverageNote": "Edellistä katsausta ei ollut (kansio luotiin). Supon, Rajavartiolaitoksen, Puolustusvoimien, KAPOn ja Säpon sivut eivät auenneet; Reuters oli estetty.",
+  "end": "2026-10-11",
+  "finlandNotes": [
+    {
+      "kind": "lahde",
+      "text": "Supo: pienet puolustusalaan kytkeytyvät teknologiayritykset ovat erityisen haavoittuvia; ainakin yhteen on kohdistunut todennetusti lisääntynyttä tiedustelua."
+    },
+    {
+      "kind": "oma",
+      "text": "Latvian tapaus viittaa siihen, että maahantulon välineellistämisen menetelmät voivat koventua myös muualla EU:n itärajalla."
+    }
+  ],
+  "picture": "Suomen ja Saksan turvallisuus- ja tiedusteluviranomaiset kertoivat samalla viikolla Venäjän tiedustelu- ja sabotaasitoiminnan kiihtyneen ja kohdistuvan yhä enemmän puolustusteollisuuteen. Mustallamerellä droonit upottivat kauppa-aluksia, eikä tekijää nimetty. Latvian rajalla nähtiin aseistettujen saattajien johtama maahantuloyritys.",
+  "start": "2026-10-05",
+  "week": 41,
+  "year": 2026
+}

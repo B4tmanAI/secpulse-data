@@ -1,0 +1,29 @@
+{
+  "attribution": "Venäjä",
+  "category": "sabotaasi",
+  "claimant": "Romanian tiedustelupalvelu SRI",
+  "confidence": "viranomainen",
+  "countries": [
+    "RO"
+  ],
+  "date": "2026-09-14",
+  "finland": false,
+  "origin": "viikkokatsaus",
+  "published": "2026-10-26",
+  "sources": [
+    {
+      "d": "2026-10-27",
+      "t": "AP/News4JAX: Romanian president calls alleged Russian sabotage plot a grave violation",
+      "u": "https://www.news4jax.com/news/world/2026/10/27/romanian-president-calls-alleged-russian-sabotage-plot-a-grave-violation-of-nato-members-security/"
+    },
+    {
+      "d": "2026-10-28",
+      "t": "Notes from Poland: Poland detains Ukrainian accused of arson attack in Romania",
+      "u": "https://notesfrompoland.com/2026/10/28/poland-detains-ukrainian-accused-of-arson-attack-in-romania-on-behalf-of-russia/"
+    }
+  ],
+  "summary": "14.9. asetehtaan lähellä syttynyt palo; Romania kutsui Venäjän suurlähettilään puhutteluun. Venäjän lähetystö kiistää.",
+  "thread": "brasov",
+  "title": "SRI: Brașovin tulipalo oli Venäjältä koordinoitua sabotaasia",
+  "week": 44
+}

@@ -1,0 +1,24 @@
+{
+  "attribution": "Venäjä",
+  "category": "sabotaasi",
+  "claimant": "Saksan liittovaltion syyttäjä",
+  "confidence": "oikeus",
+  "countries": [
+    "DE"
+  ],
+  "date": "2026-10-22",
+  "finland": false,
+  "origin": "viikkokatsaus",
+  "published": "2026-10-22",
+  "sources": [
+    {
+      "d": "2026-10-22",
+      "t": "Generalbundesanwalt: Festnahme wegen geheimdienstlicher Agententätigkeit",
+      "u": "https://www.generalbundesanwalt.de/SharedDocs/Pressemitteilungen/DE/2026/Pressemitteilung-vom-22-10-2026.html?nn=478184"
+    }
+  ],
+  "summary": "Epäillään tietojen keräämisestä panssariajoneuvojen, ammusten ja räjähteiden tuotannosta sekä Naton itäsivustan kohteista.",
+  "thread": null,
+  "title": "Ukrainalainen pidätettiin Brandenburgissa epäiltynä vakoilusta Venäjälle",
+  "week": 43
+}

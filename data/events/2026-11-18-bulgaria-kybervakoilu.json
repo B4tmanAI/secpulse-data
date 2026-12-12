@@ -1,0 +1,29 @@
+{
+  "attribution": "ei nimetty",
+  "category": "kyber",
+  "claimant": "Bulgarian digitalisaatioministeri Ivan Vasilev",
+  "confidence": "poliittinen",
+  "countries": [
+    "BG"
+  ],
+  "date": "2026-11-18",
+  "finland": false,
+  "origin": "viikkokatsaus",
+  "published": "2026-11-18",
+  "sources": [
+    {
+      "d": "2026-11-18",
+      "t": "BTA: Bulgaria Disrupts Five-Year Cyberespionage Operation That Affected State Administration Networks",
+      "u": "https://www.bta.bg/en/news/bulgaria/1249365-bulgaria-disrupts-five-year-cyberespionage-operation-that-affected-state-administration-networks"
+    },
+    {
+      "d": "2026-11-18",
+      "t": "LRT (BNS): Bulgarijoje išaiškinta didelio masto kibernetinio šnipinėjimo operacija",
+      "u": "https://www.lrt.lt/naujienos/pasaulyje/6/3118474/bulgarijoje-isaiskinta-didelio-masto-kibernetinio-snipinejimo-operacija"
+    }
+  ],
+  "summary": "Kansainväliset hakkeriryhmät olivat ministeri Vasilevin mukaan päässeet hallinnon asiakirjanvaihtojärjestelmiin vuodesta 2021 ja ladanneet ainakin 130 Gt asiakirjoja (yli 62 miljoonaa sivua). Asia on siirretty syyttäjälle; maata tai ryhmää ei nimetty.",
+  "thread": null,
+  "title": "Bulgaria paljasti viisi vuotta jatkuneen kybervakoilun valtionhallinnon verkoissa",
+  "week": 47
+}

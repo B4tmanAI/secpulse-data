@@ -1,0 +1,30 @@
+{
+  "attribution": "Venäjä",
+  "category": "sabotaasi",
+  "claimant": "Liettuan poliisi ja syyttäjä; pääministeri",
+  "confidence": "poliittinen",
+  "countries": [
+    "LT",
+    "DE"
+  ],
+  "date": "2026-10-18",
+  "finland": false,
+  "origin": "viikkokatsaus",
+  "published": "2026-10-29",
+  "sources": [
+    {
+      "d": "2026-10-29",
+      "t": "LRT/BNS: Two German citizens arrested over Starlink arson attempt",
+      "u": "https://www.lrt.lt/en/news-in-english/19/3097187/two-german-citizens-arrested-over-suspected-starlink-equipment-arson-attempt-in-vilnius"
+    },
+    {
+      "d": "2026-10-30",
+      "t": "The Insider: Lithuanian police connect Starlink arson attacks",
+      "u": "https://theins.press/en/news/298977"
+    }
+  ],
+  "summary": "Liettuan poliisi kytkee miehet Bulgarian ja Puolan iskuihin. Pääministeri syyttää Venäjää; tutkijat selvittävät yhteyttä yhä.",
+  "thread": "starlink",
+  "title": "Vilnan Starlink-tuhopolttoyritykseen epäillyt pidätettiin Saksassa",
+  "week": 44
+}

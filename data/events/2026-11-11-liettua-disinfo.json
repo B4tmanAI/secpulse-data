@@ -1,0 +1,24 @@
+{
+  "attribution": "ei nimetty",
+  "category": "informaatio",
+  "claimant": "Liettuan kriisikeskuksen johtaja Vitkauskas",
+  "confidence": "viranomainen",
+  "countries": [
+    "LT"
+  ],
+  "date": "2026-11-11",
+  "finland": false,
+  "origin": "viikkokatsaus",
+  "published": "2026-11-11",
+  "sources": [
+    {
+      "d": "2026-11-11",
+      "t": "Euronews: A restless and difficult night in the Baltics",
+      "u": "https://www.euronews.com/2026/11/11/a-restless-and-difficult-night-in-the-baltics-as-nato-fighter-jets-fail-to-shoot-down-dron"
+    }
+  ],
+  "summary": "Kriisikeskuksen johtaja kutsui verkossa levinnyttä väitettä valheeksi.",
+  "thread": "baltia-droonit",
+  "title": "Liettua tyrmäsi väitteen ukrainalaisdroonien läpikulusta",
+  "week": 46
+}

@@ -1,0 +1,24 @@
+{
+  "attribution": "ei nimetty",
+  "category": "maahantulo",
+  "claimant": "Latvian puolustusministeri Melnis",
+  "confidence": "poliittinen",
+  "countries": [
+    "LV"
+  ],
+  "date": "2026-10-20",
+  "finland": false,
+  "origin": "viikkokatsaus",
+  "published": "2026-10-21",
+  "sources": [
+    {
+      "d": "2026-10-21",
+      "t": "LSM: Border reinforcement continues in Latvia",
+      "u": "https://eng.lsm.lv/article/society/defence/21.10.2026-border-reinforcement-continues-in-latvia.a668463/"
+    }
+  ],
+  "summary": "Noin 27 km panssariesteitä ja anturointia; puolustusministerin mukaan maahantulopaine ei ole hellittänyt.",
+  "thread": "latvian-raja",
+  "title": "Latvia osoitti 11,8 M€ itärajan linnoittamiseen",
+  "week": 43
+}

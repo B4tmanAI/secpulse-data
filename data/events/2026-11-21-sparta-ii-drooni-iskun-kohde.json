@@ -1,0 +1,40 @@
+{
+  "attribution": "Ukraina",
+  "category": "painostus",
+  "claimant": "Puolustusvoimat (tekijäarvio, Yle ja Al Jazeera); puolustusministeriö (isku ja sijainti); pääministeri Orpo; Leningradin alueen kuvernööri Drozdenko (tilanne hallinnassa, AFP)",
+  "confidence": "viranomainen",
+  "countries": [
+    "FI",
+    "RU"
+  ],
+  "date": "2026-11-21",
+  "finland": true,
+  "origin": "viikkokatsaus",
+  "published": "2026-11-21",
+  "sources": [
+    {
+      "d": "2026-11-22",
+      "t": "Yle: Venäläisaluksen hinaaminen Venäjän aluevesille alkoi",
+      "u": "https://yle.fi/a/74-20258284"
+    },
+    {
+      "d": "2026-11-22",
+      "t": "Yle: Näin venäläisen Sparta II -aluksen matka eteni ja päättyi Suomenlahdella",
+      "u": "https://yle.fi/a/74-20258293"
+    },
+    {
+      "d": "2026-11-21",
+      "t": "AFP (Yahoo): Russian cargo ship hit by drone in Baltic, Finland says",
+      "u": "https://www.yahoo.com/news/world/articles/russian-cargo-ship-hit-drone-154642990.html"
+    },
+    {
+      "d": "2026-11-22",
+      "t": "Al Jazeera: Russian cargo ship leaves Finland's territorial waters after drone attack",
+      "u": "https://www.aljazeera.com/news/2026/11/22/russian-cargo-ship-still-on-fire-off-finland-after-drone-attack"
+    }
+  ],
+  "summary": "Drooni-isku osui 21.11. Venäjän puolustushallinnon logistiikkaa palvelevan Oboronlogistikan omistamaan Sparta II -alukseen Suursaaren länsipuolella kansainvälisellä vesialueella, ja ohjauskyvytön alus ajautui Suomen aluevesille Loviisan edustalle; 16 hengen miehistö evakuoitiin Rajavartiolaitoksen johdolla ja hinaus Venäjälle alkoi 22.11. Yle ja Al Jazeera kertovat Puolustusvoimien arvioivan tekijän todennäköisesti Ukrainaksi, mitä Ukraina ei ole vahvistanut; AFP:n mukaan puolustusministeriö ei ensitiedotteessaan nimennyt tekijää, ja pääministeri Orpo liitti tapauksen Venäjän sotaan ja sanoi Ukrainalla olevan oikeus puolustautua.",
+  "thread": "suomenlahti-droonit",
+  "title": "Drooni-isku venäläiseen rahtialukseen Sparta II Suomenlahdella – Puolustusvoimien arvion mukaan tekijä todennäköisesti Ukraina, alus ajautui Suomen aluevesille",
+  "week": 47
+}

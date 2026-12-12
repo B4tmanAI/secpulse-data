@@ -1,0 +1,30 @@
+{
+  "attribution": "Ukraina",
+  "category": "painostus",
+  "claimant": "Liettuan viranomaiset; pääministeri Sinkevičius",
+  "confidence": "viranomainen",
+  "countries": [
+    "LT",
+    "PL"
+  ],
+  "date": "2026-10-18",
+  "finland": false,
+  "origin": "viikkokatsaus",
+  "published": "2026-10-20",
+  "sources": [
+    {
+      "d": "2026-10-20",
+      "t": "LRT: Lithuania seeks NATO talks on shooting down drones",
+      "u": "https://www.lrt.lt/en/news-in-english/19/3088084/lithuania-seeks-nato-talks-on-shooting-down-drones-without-visual-confirmation"
+    },
+    {
+      "d": "2026-10-21",
+      "t": "LRT: Polish, Lithuanian team investigates drone explosion",
+      "u": "https://www.lrt.lt/en/news-in-english/19/3089120/polish-lithuanian-team-investigates-drone-explosion-in-lithuania-nauseda-says"
+    }
+  ],
+  "summary": "Drooni kantoi räjähteitä; Ukraina pyysi anteeksi ja arvioi Venäjän elektronisen sodankäynnin harhauttaneen sen. Liettua pyysi Natolta neuvotteluja alasampumissäännöistä.",
+  "thread": "baltia-droonit",
+  "title": "Liettuaan pudonnut drooni oli ukrainalainen",
+  "week": 43
+}

@@ -1,0 +1,24 @@
+{
+  "attribution": "ei nimetty",
+  "category": "painostus",
+  "claimant": "Puolustusvoimat",
+  "confidence": "viranomainen",
+  "countries": [
+    "FI"
+  ],
+  "date": "2026-10-16",
+  "finland": true,
+  "origin": "viikkokatsaus",
+  "published": "2026-10-16",
+  "sources": [
+    {
+      "d": "2026-10-16",
+      "t": "Yle: Puolustusvoimat rajoitti ilmailua ja merialuetta",
+      "u": "https://yle.fi/a/74-20251743"
+    }
+  ],
+  "summary": "Varotoimi mahdollisten droonien torjumiseksi klo 05.42–09.00; yhtään droonia ei tullut Suomen ilmatilaan.",
+  "thread": "suomenlahti-droonit",
+  "title": "Puolustusvoimat rajoitti liikennettä itäisellä Suomenlahdella",
+  "week": 42
+}

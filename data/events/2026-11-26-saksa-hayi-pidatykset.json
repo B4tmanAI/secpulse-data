@@ -1,0 +1,24 @@
+{
+  "attribution": "ei nimetty",
+  "category": "sabotaasi",
+  "claimant": "Generalbundesanwalt (liittovaltion syyttäjänvirasto)",
+  "confidence": "oikeus",
+  "countries": [
+    "DE"
+  ],
+  "date": "2026-11-26",
+  "finland": false,
+  "origin": "viikkokatsaus",
+  "published": "2026-11-26",
+  "sources": [
+    {
+      "d": "2026-11-26",
+      "t": "Generalbundesanwalt: Festnahme von zwei mutmaßlichen Mitgliedern einer pro-iranischen terroristischen Vereinigung",
+      "u": "https://www.generalbundesanwalt.de/SharedDocs/Pressemitteilungen/DE/2026/Pressemitteilung-vom-26-11-2026-2.html"
+    }
+  ],
+  "summary": "Liittovaltion syyttäjänvirasto kertoo BKA:n pidättäneen 26.11. Heidelbergissa ja Kölnissä kaksi Irakin kansalaista, joita epäillään kotimaisen terroristijärjestön jäsenyydestä; pidätysmääräykset annettiin 18.11. ja tapaus lähti BfV:n tiedoista, kotietsintöjä tehtiin 17 kohteessa. Syyttäjän mukaan Iranin sodan jälkeen syntynyt HAYI-ryhmä on väitetysti vastuussa iskusarjasta yhdysvaltalaisiin, israelilaisiin ja juutalaisiin kohteisiin Euroopassa maaliskuusta 2026, ja epäillyt perustivat sen kanssa erillisen ryhmän valmistelemaan pommi-iskuja; tiedotteessa ei väitetä Iranin valtion ohjanneen ryhmää.",
+  "thread": null,
+  "title": "Saksa pidätti kaksi irakilaista pro-iranilaisen terroristiryhmän HAYI:n epäiltyinä jäseninä",
+  "week": 48
+}

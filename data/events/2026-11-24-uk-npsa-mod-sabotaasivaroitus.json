@@ -1,0 +1,29 @@
+{
+  "attribution": "Venäjä",
+  "category": "painostus",
+  "claimant": "NPSA ja Britannian puolustusministeriö",
+  "confidence": "viranomainen",
+  "countries": [
+    "GB"
+  ],
+  "date": "2026-11-24",
+  "finland": false,
+  "origin": "viikkokatsaus",
+  "published": "2026-11-24",
+  "sources": [
+    {
+      "d": "2026-11-24",
+      "t": "GOV.UK (Cabinet Office, MoD, NPSA): CEOs from sensitive sectors receive briefings on Russia threats",
+      "u": "https://www.gov.uk/government/news/ceos-from-sensitive-sectors-receive-briefings-on-russia-threats"
+    },
+    {
+      "d": "2026-11-24",
+      "t": "Euronews: UK warns defence suppliers to Ukraine over Russian sabotage",
+      "u": "https://www.euronews.com/2026/11/24/uk-warns-defence-suppliers-to-ukraine-over-russian-sabotage"
+    }
+  ],
+  "summary": "Britannian hallitus (Cabinet Office, puolustusministeriö, NPSA) kertoi 24.11., että Venäjän valtio ja sen sijaistoimijat kohdistavat vihamielistä toimintaa Ukrainan asevoimia tukeviin brittiyrityksiin (kyberhyökkäykset, sabotaasi, disinformaatio), ja kutsui kriittisen infrastruktuurin ja puolustusalan toimitusjohtajat suljettuihin tiedotustilaisuuksiin 24.–25.11. Euronewsin mukaan NPSA:n ja puolustusministeriön varoituksessa mainitaan sabotaasiyritysten lisääntyminen eurooppalaisia puolustuskohteita vastaan, tyypillisesti yksinkertaisin keinoin kuten tuhopoltoin.",
+  "thread": null,
+  "title": "Britannian NPSA ja puolustusministeriö varoittavat Ukrainaa tukevia yrityksiä Venäjän sabotaasista",
+  "week": 48
+}

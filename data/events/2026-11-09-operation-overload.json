@@ -1,0 +1,24 @@
+{
+  "attribution": "Venäjä",
+  "category": "informaatio",
+  "claimant": "EU:n ulkosuhdehallinnon sisäinen arvio (Reuters)",
+  "confidence": "viranomainen",
+  "countries": [
+    "FR"
+  ],
+  "date": "2026-11-09",
+  "finland": false,
+  "origin": "viikkokatsaus",
+  "published": "2026-11-09",
+  "sources": [
+    {
+      "d": "2026-11-09",
+      "t": "Reuters/Al-Monitor: Covert Russian network exploited French riots",
+      "u": "https://www.al-monitor.com/originals/2026/11/exclusive-covert-russian-network-exploited-french-riots-social-media-eu-report"
+    }
+  ],
+  "summary": "Venäläinen verkosto levitti väärennettyjä mediavideoita. Arvio ei löytänyt näyttöä siitä, että Venäjä olisi lietsonut mellakoita; Reuters ei voinut varmentaa raporttia.",
+  "thread": null,
+  "title": "EU-arvio: Operation Overload hyödynsi Ranskan mellakoita",
+  "week": 46
+}

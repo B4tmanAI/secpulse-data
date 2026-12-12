@@ -1,0 +1,24 @@
+{
+  "attribution": "ei nimetty",
+  "category": "informaatio",
+  "claimant": "Ministeri Siemoniak",
+  "confidence": "epaily",
+  "countries": [
+    "PL"
+  ],
+  "date": "2026-10-10",
+  "finland": false,
+  "origin": "viikkokatsaus",
+  "published": "2026-10-10",
+  "sources": [
+    {
+      "d": "2026-10-10",
+      "t": "Wirtualna Polska: Rosja za falą alarmów w szkołach?",
+      "u": "https://wiadomosci.wp.pl/rosja-za-fala-alarmow-w-szkolach-sluzby-badaja-tropy-7338551287986624a"
+    }
+  ],
+  "summary": "Erikoispalveluja koordinoiva ministeri Siemoniak korosti, ettei näyttöä vielä ole.",
+  "thread": "pommiuhkaukset",
+  "title": "Puola selvittää Venäjän osuutta koulujen uhkausaallossa",
+  "week": 41
+}

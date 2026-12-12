@@ -1,0 +1,30 @@
+{
+  "attribution": "Venäjä",
+  "category": "sabotaasi",
+  "claimant": "Ukrainan turvallisuuspalvelu SBU",
+  "confidence": "viranomainen",
+  "countries": [
+    "UA",
+    "PL"
+  ],
+  "date": "2026-12-04",
+  "finland": false,
+  "origin": "viikkokatsaus",
+  "published": "2026-12-04",
+  "sources": [
+    {
+      "d": "2026-12-04",
+      "t": "Rzeczpospolita: SBU i polskie służby rozbiły rosyjską siatkę dywersyjną",
+      "u": "https://www.rp.pl/konflikty-zbrojne/art45588441-sbu-ukrainskie-i-polskie-sluzby-rozbily-rosyjska-siatke-dywersyjna"
+    },
+    {
+      "d": "2026-12-04",
+      "t": "RMF24: Tak działała siatka rosyjskich sabotażystów „Podziemie/Sicz”",
+      "u": "https://www.rmf24.pl/fakty/swiat/news-trzy-tysiace-dolarow-za-atak-w-polsce-tak-dzialala-siatka-ro,nIdn,1028976"
+    }
+  ],
+  "summary": "Ukrainan SBU kertoi 4.12. Ukrainan poliisin ja Puolan lainvalvontaviranomaisten kanssa tehdystä operaatiosta (”Proxy Break”, ensimmäinen vaihe), jossa paljastettiin SBU:n mukaan FSB:n, SVR:n ja GRU:n ohjaama verkosto Ukrainassa ja EU-maissa, muun muassa Baltiassa. SBU:n mukaan Ukrainassa tunnistettiin 42 jäsentä, ja värvätyt valmistelivat räjähde- ja polttoiskuja sekä myrkytyksiä, joiden kohteina olivat erityisesti Ukrainan sotilaat. Tiedot perustuvat SBU:n ilmoitukseen.",
+  "thread": "proxy-break",
+  "title": "SBU: Venäjän sabotaasiverkosto paljastettu Ukrainan ja Puolan yhteisoperaatiossa",
+  "week": 49
+}

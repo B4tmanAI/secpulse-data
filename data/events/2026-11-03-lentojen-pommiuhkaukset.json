@@ -1,0 +1,36 @@
+{
+  "attribution": "ei nimetty",
+  "category": "sabotaasi",
+  "claimant": "Lentoyhtiöt ja viranomaiset",
+  "confidence": "epaily",
+  "countries": [
+    "FI",
+    "IT",
+    "EU"
+  ],
+  "date": "2026-11-03",
+  "finland": true,
+  "origin": "viikkokatsaus",
+  "published": "2026-11-05",
+  "sources": [
+    {
+      "d": "2026-11-05",
+      "t": "AP/ABC7: Multiple flights diverted because of bomb threats",
+      "u": "https://abc7news.com/story/multiple-flights-europe-diverted-because-bomb-threats-earlier-hoaxes/20017408/"
+    },
+    {
+      "d": "2026-11-05",
+      "t": "Reuters/AFP/Khaleej Times: New wave of bomb hoaxes hits 27 flights",
+      "u": "https://www.khaleejtimes.com/europe/european-flights-bomb-threats-diversion-emergency-landing-november-5"
+    },
+    {
+      "d": "2026-11-06",
+      "t": "Al Jazeera: Hoax or bomb threats?",
+      "u": "https://aljazeera.com/news/2026/11/6/hoax-or-bomb-threats-what-we-know-about-flight-disruptions-across-europe"
+    }
+  ],
+  "summary": "3.11. ainakin 7 ja 5.11. ainakin 27 lentoa, myös Finnairin vuoroja; yksi saatettiin hävittäjin Roomaan. Räjähteitä ei löytynyt, kukaan maa ei syyttänyt ketään.",
+  "thread": "pommiuhkaukset",
+  "title": "Pommiuhkaukset häiritsivät kymmeniä lentoja Euroopassa",
+  "week": 45
+}

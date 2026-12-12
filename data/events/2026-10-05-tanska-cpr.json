@@ -1,0 +1,24 @@
+{
+  "attribution": "ei nimetty",
+  "category": "kyber",
+  "claimant": "CPR",
+  "confidence": "epaily",
+  "countries": [
+    "DK"
+  ],
+  "date": "2026-10-05",
+  "finland": false,
+  "origin": "viikkokatsaus",
+  "published": "2026-10-05",
+  "sources": [
+    {
+      "d": "2026-10-05",
+      "t": "CPR: Omfattende uautoriseret adgang til CPR-oplysninger",
+      "u": "https://www.cpr.dk/cpr-nyt/nyhedsarkiv/2026/okt/omfattende-uautoriseret-adgang-til-borgeres-cpr-oplysninger"
+    }
+  ],
+  "summary": "Ulkopuolinen taho käytti väärin yksityisen yrityksen käyttöoikeutta. Tekijää ei ole tunnistettu, valtiollista toimijaa ei epäillä.",
+  "thread": null,
+  "title": "Tanskan väestörekisteristä noin 8,8 miljoonan tiedot",
+  "week": 41
+}

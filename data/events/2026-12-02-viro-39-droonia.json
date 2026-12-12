@@ -1,0 +1,24 @@
+{
+  "attribution": "ei nimetty",
+  "category": "painostus",
+  "claimant": "Martin Herem, Viron puolustusministeri",
+  "confidence": "poliittinen",
+  "countries": [
+    "EE"
+  ],
+  "date": "2026-12-02",
+  "finland": false,
+  "origin": "viikkokatsaus",
+  "published": "2026-12-02",
+  "sources": [
+    {
+      "d": "2026-12-02",
+      "t": "ERR News: Over 30 Ukrainian drones breached Estonia's airspace in 2026",
+      "u": "https://news.err.ee/1610212750/over-30-ukrainian-drones-breached-estonia-s-airspace-in-2026"
+    }
+  ],
+  "summary": "Viron puolustusministeri Martin Herem kertoi, että ukrainalaisdroonia on tullut Viron ilmatilaan yhteensä 39 kertaa 12 päivänä vuonna 2026 ja kuusi on pudonnut Viron maaperälle. Hänen mukaansa droonit tulevat Venäjällä oleviin kohteisiin suunnatuilta lennoilta tahattomasti; Ukraina on kertonut, ettei ohjaa niitä tahallaan Viron kautta, eikä toisin voi todistaa. Syiksi hän mainitsi inhimillisen tai teknisen virheen tai Venäjän ilmatorjunnan (sähköinen tai kineettinen).",
+  "thread": "baltia-droonit",
+  "title": "Viro: 39 ukrainalaisdroonia ylitti ilmatilan tänä vuonna",
+  "week": 49
+}

@@ -1,0 +1,29 @@
+{
+  "attribution": "Venäjä",
+  "category": "sabotaasi",
+  "claimant": "Klaipėdan alueoikeus (Klaipėdos apygardos teismas)",
+  "confidence": "oikeus",
+  "countries": [
+    "LT"
+  ],
+  "date": "2026-12-01",
+  "finland": false,
+  "origin": "viikkokatsaus",
+  "published": "2026-12-01",
+  "sources": [
+    {
+      "d": "2026-12-01",
+      "t": "LRT/BNS: Russian FSB officer sentenced in absentia to seven years in Lithuania for espionage",
+      "u": "https://www.lrt.lt/en/news-in-english/19/3131224/russian-fsb-officer-sentenced-in-absentia-to-seven-years-in-lithuania-for-espionage"
+    },
+    {
+      "d": "2026-12-01",
+      "t": "LRT/BNS: Teismas Rusijos FSB pareigūną už akių dėl šnipinėjimo nuteisė 7 metams kalėjimo",
+      "u": "https://www.lrt.lt/naujienos/lietuvoje/2/3131194/teismas-rusijos-fsb-pareiguna-uz-akiu-del-snipinejimo-nuteise-7-metams-kalejimo"
+    }
+  ],
+  "summary": "Klaipėdan alueoikeus tuomitsi (LRT:n mukaan tiistaina 1.12.) FSB:n Kaliningradin yksikön upseerin Piotr Chaginin vakoilusta seitsemäksi vuodeksi vankeuteen hänen poissa ollessaan; hän oli värvännyt Liettuan kansalaisia tiedonhankintaan Venäjälle ja on LRT:n mukaan Venäjällä.",
+  "thread": null,
+  "title": "Liettua tuomitsi FSB:n upseerin poissaolevana seitsemäksi vuodeksi vakoilusta",
+  "week": 49
+}

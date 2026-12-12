@@ -1,0 +1,24 @@
+{
+  "attribution": "ei nimetty",
+  "category": "sabotaasi",
+  "claimant": "Puolan syyttäjä",
+  "confidence": "oikeus",
+  "countries": [
+    "PL"
+  ],
+  "date": "2026-10-13",
+  "finland": false,
+  "origin": "viikkokatsaus",
+  "published": "2026-10-13",
+  "sources": [
+    {
+      "d": "2026-10-13",
+      "t": "Notes from Poland: Man charged with plotting attack on Polish PM",
+      "u": "https://notesfrompoland.com/?p=105477"
+    }
+  ],
+  "summary": "66-vuotias mies kiistää. Ulkomaista kytköstä ei raportoitu.",
+  "thread": "tusk-isku",
+  "title": "Syyte räjähdeiskun suunnittelusta Tuskia ja hallitusta vastaan",
+  "week": 42
+}

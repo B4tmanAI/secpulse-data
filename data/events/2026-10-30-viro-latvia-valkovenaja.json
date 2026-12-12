@@ -1,0 +1,25 @@
+{
+  "attribution": "Valko-Venäjä",
+  "category": "maahantulo",
+  "claimant": "Viron ja Latvian sisäministerit",
+  "confidence": "poliittinen",
+  "countries": [
+    "EE",
+    "LV"
+  ],
+  "date": "2026-10-30",
+  "finland": false,
+  "origin": "viikkokatsaus",
+  "published": "2026-10-31",
+  "sources": [
+    {
+      "d": "2026-10-31",
+      "t": "ERR: Border guards could be given additional powers",
+      "u": "https://news.err.ee/1610182270/estonian-border-guards-could-be-given-additional-powers-to-stop-migrants"
+    }
+  ],
+  "summary": "Viron Taro ehdotti rajanylityspaikkojen tilapäistä sulkemista; Latvia on jo muuttanut lakiaan.",
+  "thread": "viron-raja",
+  "title": "Viron ja Latvian sisäministerit: Valko-Venäjän hallinto järjestää laitonta maahantuloa",
+  "week": 44
+}

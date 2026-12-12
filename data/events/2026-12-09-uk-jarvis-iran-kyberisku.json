@@ -1,0 +1,29 @@
+{
+  "attribution": "Iran",
+  "category": "kyber",
+  "claimant": "Britannian turvallisuusministeri Dan Jarvis",
+  "confidence": "poliittinen",
+  "countries": [
+    "GB"
+  ],
+  "date": "2026-12-09",
+  "finland": false,
+  "origin": "paivittainen",
+  "published": "2026-12-09",
+  "sources": [
+    {
+      "d": "2026-12-09",
+      "t": "Al Jazeera: Iran 'highly likely' behind cyberattack hitting industrial devices, UK says",
+      "u": "https://www.aljazeera.com/news/2026/12/9/iran-highly-likely-behind-cyberattack-hitting-industrial-devices-uk-says"
+    },
+    {
+      "d": "2026-12-09",
+      "t": "ITV News: UK to show 'actions have consequences' by boosting cyber attack capability",
+      "u": "https://www.itv.com/news/2026-12-09/uk-to-show-actions-have-consequences-by-boosting-cyber-attack-capability"
+    }
+  ],
+  "summary": "Turvallisuusministeri Jarvis kertoi 9.12. kansallisen kybertoimintasuunnitelman julkistamisen yhteydessä, että iranilaiset valtiolliset toimijat ovat hänen mukaansa todennäköisesti (\"highly likely\") tehneet heinäkuussa maailmanlaajuisen kyberiskun teollisuuslaitteita vastaan, ja iskun seurauksena eräs brittiyritys häiriintyi. Yritystä, laitteita tai häiriön laajuutta ei kerrottu. Suunnitelmaan liittyy 2,5 mrd punnan investointi neljässä vuodessa, ja Jarvis ilmoitti Britannian vahvistavan hyökkäyskykyään.",
+  "thread": null,
+  "title": "Britannia: Iran todennäköisesti heinäkuun teollisuuslaitteisiin kohdistuneen kyberiskun takana",
+  "week": 50
+}

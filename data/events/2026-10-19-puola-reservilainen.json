@@ -1,0 +1,29 @@
+{
+  "attribution": "ei nimetty",
+  "category": "sabotaasi",
+  "claimant": "Puolan sotilaspoliisi; Gliwicen syyttäjä",
+  "confidence": "viranomainen",
+  "countries": [
+    "PL"
+  ],
+  "date": "2026-10-16",
+  "finland": false,
+  "origin": "viikkokatsaus",
+  "published": "2026-10-19",
+  "sources": [
+    {
+      "d": "2026-10-20",
+      "t": "Notes from Poland: Poland detains reservist on suspicion of espionage",
+      "u": "https://notesfrompoland.com/2026/10/20/poland-detains-polish-ukrainian-military-reservist-on-suspicion-of-espionage/"
+    },
+    {
+      "d": "2026-10-23",
+      "t": "TVP World/Kyiv Post: Arson plot targeted Polish drone factory",
+      "u": "https://www.kyivpost.com/post/87936"
+    }
+  ],
+  "summary": "Sotilaspoliisin mukaan reserviläistä epäillään valmiudesta toimia vieraan tiedustelun hyväksi; Gliwicen syyttäjä tutkii yritystä värvätä tuhopolttaja droonitehtaaseen.",
+  "thread": null,
+  "title": "Puola: reserviläinen pidätetty, tuhopolttovärväystä tutkitaan",
+  "week": 43
+}

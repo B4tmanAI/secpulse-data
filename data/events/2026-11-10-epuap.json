@@ -1,0 +1,24 @@
+{
+  "attribution": "ei nimetty",
+  "category": "kyber",
+  "claimant": "Puolan digiministeri Gawkowski",
+  "confidence": "epaily",
+  "countries": [
+    "PL"
+  ],
+  "date": "2026-11-10",
+  "finland": false,
+  "origin": "viikkokatsaus",
+  "published": "2026-11-11",
+  "sources": [
+    {
+      "d": "2026-11-11",
+      "t": "The Record: Poland shuts down ePUAP following cyberattack",
+      "u": "https://therecord.media/poland-shuts-down-government-services-platform-cyberattack"
+    }
+  ],
+  "summary": "Havaittiin ja pysäytettiin; palvelu suljettiin varotoimena. Tekijää ei kerrottu, ABW selvittää.",
+  "thread": null,
+  "title": "Kyberhyökkäys Puolan ePUAP-asiointipalveluun",
+  "week": 46
+}

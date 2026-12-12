@@ -1,0 +1,256 @@
+{
+  "items": {
+    "abw": {
+      "lastChecked": "2026-12-12",
+      "lastStatus": "luettu",
+      "method": "feed",
+      "name": "ABW RSS",
+      "newestSeen": "2026-12-08",
+      "newestTitle": "Chciał szpiegować dla Rosji. ABW rozpoznała jego zamiary i udaremniła współpracę z wywiadem",
+      "url": "https://www.abw.gov.pl/dokumenty/rss/24-rss-748.rss"
+    },
+    "bfv": {
+      "lastChecked": "2026-12-12",
+      "lastStatus": "ei_pvm",
+      "method": "search",
+      "name": "BfV"
+    },
+    "certlv": {
+      "lastChecked": "2026-12-12",
+      "lastStatus": "luettu",
+      "method": "feed",
+      "name": "CERT.LV RSS",
+      "newestSeen": "2026-12-10",
+      "newestTitle": "Latvia and Canada strengthen cybersecurity cooperation: CERT.LV shares expertise at international forum in Ottawa",
+      "url": "https://www.cert.lv/en/feed/rss/news"
+    },
+    "certpl": {
+      "lastChecked": "2026-12-12",
+      "lastStatus": "luettu",
+      "method": "feed",
+      "name": "CERT Polska RSS",
+      "newestSeen": "2026-12-11",
+      "newestTitle": "Podatności w oprogramowaniu CAPEv2",
+      "url": "https://cert.pl/rss.xml"
+    },
+    "certse": {
+      "lastChecked": "2026-12-12",
+      "lastStatus": "luettu",
+      "method": "page",
+      "name": "CERT-SE",
+      "newestSeen": "2026-12-11",
+      "newestTitle": "BM26-004 Sårbarheter i Microsoft-produkter",
+      "url": "https://www.cert.se/"
+    },
+    "consilium": {
+      "lastChecked": "2026-12-12",
+      "lastStatus": "luettu",
+      "method": "feed",
+      "name": "EU:n neuvosto RSS",
+      "newestSeen": "2026-12-11",
+      "newestTitle": "Weekly schedule of President António Costa",
+      "url": "https://www.consilium.europa.eu/en/rss/pressreleases.ashx"
+    },
+    "ctp": {
+      "lastChecked": "2026-12-12",
+      "lastStatus": "ei_pvm",
+      "method": "search",
+      "name": "Counter Terrorism Policing"
+    },
+    "dowoper": {
+      "lastChecked": "2026-12-11",
+      "lastStatus": "ei_pvm",
+      "method": "search",
+      "name": "Puolan operatiivinen johto"
+    },
+    "europol": {
+      "lastChecked": "2026-12-12",
+      "lastStatus": "ei_pvm",
+      "method": "feed",
+      "name": "Europol RSS",
+      "url": "https://www.europol.europa.eu/rss.xml"
+    },
+    "euvsdisinfo": {
+      "lastChecked": "2026-12-12",
+      "lastStatus": "luettu",
+      "method": "feed",
+      "name": "EUvsDisinfo RSS",
+      "newestSeen": "2026-12-11",
+      "newestTitle": "Putin’s Direct Line: scripted questions, familiar false claims",
+      "url": "https://euvsdisinfo.eu/feed/"
+    },
+    "fe": {
+      "lastChecked": "2026-12-12",
+      "lastStatus": "ei_pvm",
+      "method": "search",
+      "name": "FE"
+    },
+    "fm": {
+      "lastChecked": "2026-12-12",
+      "lastStatus": "luettu",
+      "method": "page",
+      "name": "Försvarsmakten (Mynewsdesk)",
+      "newestSeen": "2026-12-11",
+      "newestTitle": "Nya specialistofficerare stärker Försvarsmaktens förmåga",
+      "url": "https://www.mynewsdesk.com/se/forsvarsmakten/pressreleases"
+    },
+    "govuk": {
+      "lastChecked": "2026-12-12",
+      "lastStatus": "ei_pvm",
+      "method": "search",
+      "name": "Britannian muut ministeriöt (gov.uk)"
+    },
+    "kamlt": {
+      "lastChecked": "2026-12-12",
+      "lastStatus": "ei_pvm",
+      "method": "search",
+      "name": "Liettuan puolustusministeriö"
+    },
+    "kapo": {
+      "lastChecked": "2026-12-12",
+      "lastStatus": "ei_pvm",
+      "method": "search",
+      "name": "KAPO"
+    },
+    "mi5": {
+      "lastChecked": "2026-12-12",
+      "lastStatus": "ei_pvm",
+      "method": "search",
+      "name": "MI5"
+    },
+    "mil": {
+      "lastChecked": "2026-12-12",
+      "lastStatus": "luettu",
+      "method": "feed",
+      "name": "Viron puolustusvoimat RSS",
+      "newestSeen": "2026-12-11",
+      "newestTitle": "Estonian Division-led multinational exercise Pikne 2026 concludes",
+      "url": "https://mil.ee/en/feed/"
+    },
+    "nato": {
+      "lastChecked": "2026-12-12",
+      "lastStatus": "ei_pvm",
+      "method": "search",
+      "name": "Nato ja Allied Air Command"
+    },
+    "ncsc": {
+      "lastChecked": "2026-12-12",
+      "lastStatus": "luettu",
+      "method": "feed",
+      "name": "Kyberturvallisuuskeskus RSS",
+      "newestSeen": "2026-12-11",
+      "newestTitle": "Kyberturvallisuuskeskuksen viikkokatsaus – 50/2026",
+      "url": "https://www.kyberturvallisuuskeskus.fi/feed/rss/fi"
+    },
+    "ncscuk": {
+      "lastChecked": "2026-12-12",
+      "lastStatus": "luettu",
+      "method": "feed",
+      "name": "NCSC UK RSS",
+      "newestSeen": "2026-12-09",
+      "newestTitle": "Active exploitation of vulnerability affecting Microsoft .NET Framework ASP.NET",
+      "url": "https://www.ncsc.gov.uk/api/1/services/v1/all-rss-feed.xml"
+    },
+    "nksc": {
+      "lastChecked": "2026-12-12",
+      "lastStatus": "ei_pvm",
+      "method": "search",
+      "name": "Liettuan NKSC"
+    },
+    "npsa": {
+      "lastChecked": "2026-12-12",
+      "lastStatus": "luettu",
+      "method": "feed",
+      "name": "NPSA (gov.uk Atom)",
+      "newestSeen": "2026-11-24",
+      "newestTitle": "CEOs from sensitive sectors receive briefings on Russia threats",
+      "staleSince": "2026-11-24",
+      "url": "https://www.gov.uk/search/news-and-communications.atom?organisations%5B%5D=national-protective-security-authority"
+    },
+    "pet": {
+      "lastChecked": "2026-12-12",
+      "lastStatus": "ei_pvm",
+      "method": "search",
+      "name": "PET"
+    },
+    "pm": {
+      "lastChecked": "2026-12-12",
+      "lastStatus": "luettu",
+      "method": "feed",
+      "name": "Puolustusministeriö RSS",
+      "newestSeen": "2026-12-11",
+      "newestTitle": "Puolustusministeri Häkkänen: Vapaaehtoinen maanpuolustustyö on arvokas osa Suomen turvallisuutta",
+      "url": "https://defmin.fi/ajankohtaista/staattiset-rss-syotteet/-/asset_publisher/4HRl1Rg5msuS/rss"
+    },
+    "pst": {
+      "lastChecked": "2026-12-12",
+      "lastStatus": "luettu",
+      "method": "feed",
+      "name": "PST RSS",
+      "newestSeen": "2026-12-11",
+      "newestTitle": "PST oppretter ny kontrasabotasjeenhet",
+      "url": "https://www.pst.no/feed/"
+    },
+    "pv": {
+      "lastChecked": "2026-12-12",
+      "lastStatus": "ei_pvm",
+      "method": "search",
+      "name": "Puolustusvoimat"
+    },
+    "raja": {
+      "lastChecked": "2026-12-12",
+      "lastStatus": "luettu",
+      "method": "feed",
+      "name": "Rajavartiolaitos RSS",
+      "newestSeen": "2026-12-10",
+      "newestTitle": "Rajavartiolaitos on paljastanut poikkeuksellisen laajan kansalaisuusvilpin Suomessa",
+      "url": "https://raja.fi/uutiset-ja-tiedotteet/-/asset_publisher/aCK7LggrYevU/rss"
+    },
+    "ria": {
+      "lastChecked": "2026-12-12",
+      "lastStatus": "ei_pvm",
+      "method": "search",
+      "name": "Viron RIA/CERT-EE"
+    },
+    "sapo": {
+      "lastChecked": "2026-12-12",
+      "lastStatus": "ei_pvm",
+      "method": "search",
+      "name": "Säpo"
+    },
+    "supo": {
+      "lastChecked": "2026-12-12",
+      "lastStatus": "luettu",
+      "method": "feed",
+      "name": "Supo RSS",
+      "newestSeen": "2026-11-30",
+      "newestTitle": "Tutkijat pääsevät tutustumaan Tiitisen listaan",
+      "url": "https://supo.fi/uutiset/-/asset_publisher/yQeKxbecV9k4/rss"
+    },
+    "ukmod": {
+      "lastChecked": "2026-12-12",
+      "lastStatus": "luettu",
+      "method": "feed",
+      "name": "Britannian puolustusministeriö (gov.uk Atom)",
+      "newestSeen": "2026-12-11",
+      "newestTitle": "£3.85 billion deal to back 1,200 jobs and keep RAF Typhoons ready to fly, fight and defend the UK",
+      "url": "https://www.gov.uk/search/news-and-communications.atom?organisations%5B%5D=ministry-of-defence"
+    },
+    "vdd": {
+      "lastChecked": "2026-12-12",
+      "lastStatus": "luettu",
+      "method": "page",
+      "name": "VDD tiedotteet",
+      "newestSeen": "2026-12-09",
+      "newestTitle": "VDD seeks criminal prosecution against two persons for espionage on behalf of Russia’s GRU",
+      "url": "https://vdd.gov.lv/en/en/news/press-releases"
+    },
+    "vsd": {
+      "lastChecked": "2026-12-12",
+      "lastStatus": "ei_pvm",
+      "method": "search",
+      "name": "VSD"
+    }
+  },
+  "note": "Päivittäinen ajo päivittää joka aamu. newestSeen = uusimman nähdyn kohteen julkaisupäivä. staleSince = päivä, josta lähtien uusin kohde ei ole muuttunut. Syyttäjiä ei seurata (päätös 25.11.2026). Uutislähteet ovat keräimessä, mutta niitä ei kirjata tähän."
+}

@@ -1,0 +1,29 @@
+{
+  "attribution": "Venäjä-mielinen ryhmä",
+  "category": "kyber",
+  "claimant": "Italian ulkoministeriön lähteet",
+  "confidence": "epaily",
+  "countries": [
+    "IT"
+  ],
+  "date": "2026-10-08",
+  "finland": false,
+  "origin": "viikkokatsaus",
+  "published": "2026-10-08",
+  "sources": [
+    {
+      "d": "2026-10-08",
+      "t": "Euronews: NoName targets Italian Foreign Ministry website",
+      "u": "https://www.euronews.com/2026/10/08/pro-russian-hacker-group-noname-targets-italian-foreign-ministry-website"
+    },
+    {
+      "d": "2026-10-08",
+      "t": "AGI: hacker russi colpiscono Farnesina",
+      "u": "https://www.agi.it/estero/news/2026-10-08/farnesina-hacker-attacchi-informatici-39444310/"
+    }
+  ],
+  "summary": "Hyökkäys torjuttiin; ministeriön lähteet yhdistivät sen venäläismieliseen NoName057(16)-ryhmään.",
+  "thread": null,
+  "title": "Palvelunestohyökkäys Italian ulkoministeriön sivuille",
+  "week": 41
+}

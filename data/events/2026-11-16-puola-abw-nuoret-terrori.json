@@ -1,0 +1,34 @@
+{
+  "attribution": "ei nimetty",
+  "category": "sabotaasi",
+  "claimant": "Erikoispalveluja koordinoiva ministeri Tomasz Siemoniak; Gdańskin aluesyyttäjänvirasto",
+  "confidence": "viranomainen",
+  "countries": [
+    "PL"
+  ],
+  "date": "2026-11-16",
+  "finland": false,
+  "origin": "viikkokatsaus",
+  "published": "2026-11-16",
+  "sources": [
+    {
+      "d": "2026-11-17",
+      "t": "ABW: Działania ABW wobec młodych neonazistów",
+      "u": "https://www.abw.gov.pl/pl/aktualnosci/2853,Dzialania-ABW-wobec-mlodych-neonazistow.html"
+    },
+    {
+      "d": "2026-11-16",
+      "t": "Reuters (Yahoo): Poland detains three teenagers suspected of preparing terrorist attack",
+      "u": "https://www.yahoo.com/news/world/articles/poland-detains-three-teenagers-suspected-093451589.html"
+    },
+    {
+      "d": "2026-11-16",
+      "t": "Polsat News: ABW ujęła trzech nastolatków",
+      "u": "https://www.polsatnews.pl/wiadomosc/2026-11-16/abw-ujela-trzech-nastolatkow-dazyli-do-przestepstw-o-charakterze-terrorystycznym/"
+    }
+  ],
+  "summary": "Puolan ABW pidätti 16- ja kaksi 17-vuotiasta, joilla ministeri Siemoniakin mukaan on yhteyksiä kansainväliseen uusnatsiliikkeeseen ja jotka olivat jo ryhtyneet toimiin terroririkosten tekemiseksi; pidätykset tehtiin 23.9. ja 4.11., ja Gdańskin aluesyyttäjänvirasto on nostanut syytteet. Valtiollista toimijaa ei ole mainittu.",
+  "thread": null,
+  "title": "ABW pidätti kolme nuorta epäiltynä terrori-iskun valmistelusta",
+  "week": 47
+}

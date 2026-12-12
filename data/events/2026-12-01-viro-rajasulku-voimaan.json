@@ -1,0 +1,29 @@
+{
+  "attribution": "ei nimetty",
+  "category": "maahantulo",
+  "claimant": "Viron poliisi- ja rajavartiolaitos (PPA); ulkoministeri Tsahkna",
+  "confidence": "viranomainen",
+  "countries": [
+    "EE"
+  ],
+  "date": "2026-12-01",
+  "finland": false,
+  "origin": "viikkokatsaus",
+  "published": "2026-11-30",
+  "sources": [
+    {
+      "d": "2026-11-30",
+      "t": "Politsei- ja Piirivalveamet (PPA): Estonia closed land border crossing points with Russia",
+      "u": "https://www.politsei.ee/en/news/estonia-closed-land-border-crossing-points-with-russia-13981"
+    },
+    {
+      "d": "2026-12-01",
+      "t": "ERR News: Estonia closes land border crossing points with Russia",
+      "u": "https://news.err.ee/1610211952/estonia-closes-land-border-crossing-points-with-russia"
+    }
+  ],
+  "summary": "Viro sulki Narvan, Koidulan, Luhamaan ja Saatsen rajanylityspaikat Venäjän rajalla 30.11. klo 19; täysi maantierajan sulku ilman henkilö- tai ajoneuvoliikennettä on voimassa 1.12. alkaen. PPA:n mukaan tilanne arvioidaan uudelleen kuuden kuukauden kuluttua (ERR: sulku on voimassa vähintään kuusi kuukautta). PPA perustelee sulkua hybridiuhilla ja rajaprovokaatioilla; ERR:n mukaan päätös seurasi toista iskuyritystä virolaiseen puolustusyritykseen. Kumpikaan lähde ei nimeä Venäjää iskujen tekijäksi.",
+  "thread": "viron-raja",
+  "title": "Viro sulki maantieylityspaikat Venäjän rajalla",
+  "week": 49
+}

@@ -1,0 +1,24 @@
+{
+  "attribution": "ei nimetty",
+  "category": "painostus",
+  "claimant": "Bulgarian puolustusministeri",
+  "confidence": "viranomainen",
+  "countries": [
+    "BG"
+  ],
+  "date": "2026-10-16",
+  "finland": false,
+  "origin": "viikkokatsaus",
+  "published": "2026-10-16",
+  "sources": [
+    {
+      "d": "2026-10-16",
+      "t": "Reuters/Baird Maritime: Bulgaria asks NATO for jets",
+      "u": "https://www.bairdmaritime.com/security/bulgaria-asks-nato-for-jets-and-drone-defences-after-black-sea-strikes"
+    }
+  ],
+  "summary": "Puolustusministerin mukaan pyyntö on virallinen; suurlähettiläät käsittelevät sen.",
+  "thread": "mustameri",
+  "title": "Bulgaria pyysi Natolta hävittäjiä ja droonintorjuntaa",
+  "week": 42
+}

@@ -1,0 +1,30 @@
+{
+  "attribution": "Venäjä",
+  "category": "sabotaasi",
+  "claimant": "Lontoon poliisi (Counter Terrorism Policing)",
+  "confidence": "viranomainen",
+  "countries": [
+    "GB",
+    "US"
+  ],
+  "date": "2026-11-10",
+  "finland": false,
+  "origin": "paivittainen",
+  "published": "2026-11-10",
+  "sources": [
+    {
+      "d": "2026-11-10",
+      "t": "Metropolitan Police: Member of US army arrested as part of Counter Terrorism Policing investigation",
+      "u": "https://news.met.police.uk/news/member-of-us-army-arrested-as-part-of-counter-terrorism-policing-investigation-514875"
+    },
+    {
+      "d": "2026-11-17",
+      "t": "Metropolitan Police: US soldier arrested in National Security investigation taken into custody by US Military",
+      "u": "https://news.met.police.uk/news/update-us-soldier-arrested-in-national-security-investigation-taken-into-custody-by-us-military-515112"
+    }
+  ],
+  "summary": "Lontoon poliisi pidätti 10.11. Gloucesterin lähellä 41-vuotiaan Yhdysvaltain armeijan jäsenen kansallisen turvallisuuden lain nojalla (ulkomaisen tiedustelupalvelun avustaminen, suojatun tiedon hankkiminen tai luovuttaminen); poliisin mukaan epäilyt liittyvät Venäjään. Poliisin 17.11. tiedotteen mukaan epäilty luovutettiin Yhdysvaltain armeijan huostaan kansainvälisten käytäntöjen mukaisesti.",
+  "thread": null,
+  "title": "Britannia: yhdysvaltalaissotilas pidätettiin Venäjään liittyvästä vakoiluepäilystä",
+  "week": 46
+}
