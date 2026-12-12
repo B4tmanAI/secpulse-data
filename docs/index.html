@@ -1,26 +1,28 @@
 <!doctype html><html lang="fi"><head><meta charset="utf-8"><meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'unsafe-inline'; style-src 'unsafe-inline'; connect-src 'self'; img-src 'self' data:; font-src 'self'; base-uri 'none'; form-action 'none'"><meta name="referrer" content="no-referrer"><title>Euroopan tilannekuva · SecPulse</title><meta name="description" content="Euroopan turvallisuustilanteen OSINT-seuranta: vakoilu, sabotaasi, painostus, maahantulo, informaatio ja kyber."><meta name=viewport content="width=device-width,initial-scale=1,viewport-fit=cover"><style>:root{color-scheme:light;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}html{scroll-padding-top:env(safe-area-inset-top,0px)}body{margin:0;padding:0;font:14px -apple-system,BlinkMacSystemFont,sans-serif;background:#fff;color:#000}img{max-width:100%}[hidden]:not([hidden=until-found i]){display:none!important}</style></head><body>
+<script>try{const t=localStorage.getItem("tk-theme");if(t==="light"||t==="dark")document.documentElement.dataset.theme=t}catch(e){}</script>
 <style>
-/* Layout: tilannehuoneen pöytä — yläpalkki, tilanneluvut, kartta+trendit rinnakkain, tapahtumaloki, ketjut, Suomi ja kattavuus. */
+/* Layout: yläpalkki, pysyvä välilehtipalkki, yleiskuva (tilanne, uusimmat, kartta+trendi), tapahtumaloki viikoittain, ketjut, Suomi ja lähteet. */
 :root{
-  --bg:#eef1f3; --panel:#fbfcfc; --ink:#152029; --muted:#5b6a75; --line:#d3dade; --soft:#e3e8eb;
+  --bg:#eef1f3; --panel:#fbfcfc; --ink:#152029; --muted:#5b6a75; --line:#d3dade; --edge:#dfe4e7; --soft:#e6eaed;
   --accent:#1d5a7e; --accent-ink:#ffffff;
   --c-painostus:#b5452c; --c-sabotaasi:#7a3fa0; --c-maahantulo:#a8790d; --c-informaatio:#2c7a73; --c-kyber:#2f5fb3;
   --k-oikeus:#1e6b45; --k-viranomainen:#1d5a7e; --k-poliittinen:#9a6a00; --k-epaily:#77818a;
   --heat0:#e3e8eb; --heat1:#c7d7e2; --heat2:#8fb2c9; --heat3:#4f84a6; --heat4:#1d5a7e;
   --fi:#0b4f9c;
-  --f-display:"Archivo","Arial Narrow",system-ui,sans-serif;
-  --f-body:"IBM Plex Sans",system-ui,-apple-system,"Segoe UI",sans-serif;
-  --f-mono:"IBM Plex Mono",ui-monospace,"SFMono-Regular",Menlo,monospace;
+  --f-body:system-ui,-apple-system,"Segoe UI",Roboto,"Helvetica Neue",Arial,sans-serif;
+  --f-display:var(--f-body);
+  --f-mono:ui-monospace,"Cascadia Mono","SF Mono",Menlo,Consolas,monospace;
+  --radius:10px;
 }
 @media (prefers-color-scheme: dark){:root:not([data-theme="light"]){
-  --bg:#0b0d10; --panel:#13161a; --ink:#e8eaed; --muted:#9aa3ad; --line:#252a31; --soft:#1b1f24;
+  --bg:#0b0d10; --panel:#13161a; --ink:#e8eaed; --muted:#9aa3ad; --line:#252a31; --edge:#1d2127; --soft:#1b1f24;
   --accent:#6fb3db; --accent-ink:#0b1318;
   --c-painostus:#e47a5f; --c-sabotaasi:#b98ce0; --c-maahantulo:#e0b24a; --c-informaatio:#5cc2b8; --c-kyber:#7ea6ec;
   --k-oikeus:#5bc48c; --k-viranomainen:#6fb3db; --k-poliittinen:#e0b24a; --k-epaily:#93a3ad;
   --heat0:#1b1f24; --heat1:#203d50; --heat2:#2b5b78; --heat3:#3f84ad; --heat4:#6fb3db;
   --fi:#7fb2f0; color-scheme:dark}}
 :root[data-theme="dark"]{
-  --bg:#0b0d10; --panel:#13161a; --ink:#e8eaed; --muted:#9aa3ad; --line:#252a31; --soft:#1b1f24;
+  --bg:#0b0d10; --panel:#13161a; --ink:#e8eaed; --muted:#9aa3ad; --line:#252a31; --edge:#1d2127; --soft:#1b1f24;
   --accent:#6fb3db; --accent-ink:#0b1318;
   --c-painostus:#e47a5f; --c-sabotaasi:#b98ce0; --c-maahantulo:#e0b24a; --c-informaatio:#5cc2b8; --c-kyber:#7ea6ec;
   --k-oikeus:#5bc48c; --k-viranomainen:#6fb3db; --k-poliittinen:#e0b24a; --k-epaily:#93a3ad;
@@ -31,83 +33,135 @@ html{scrollbar-gutter:stable}
 body{background:var(--bg);color:var(--ink);font-family:var(--f-body);font-size:14px;line-height:1.5;
   padding-left:max(16px,env(safe-area-inset-left,0px));padding-right:max(16px,env(safe-area-inset-right,0px));padding-block:20px 48px}
 .wrap{max-width:1240px;margin:0 auto;display:grid;gap:20px}
-h1,h2,h3{font-family:var(--f-display);margin:0;text-wrap:balance;letter-spacing:-.01em}
-h1{font-size:clamp(22px,3.2vw,30px);font-weight:800}
-h2{font-size:17px;font-weight:700}
-.eyebrow{font-family:var(--f-mono);font-size:11px;letter-spacing:.08em;text-transform:uppercase;color:var(--muted)}
+h1,h2,h3{font-family:var(--f-display);margin:0;text-wrap:balance;letter-spacing:-.015em}
+h1{font-size:clamp(22px,3vw,28px);font-weight:750}
+h2{font-size:16px;font-weight:650}
+.eyebrow{font-size:11px;font-weight:600;letter-spacing:.07em;text-transform:uppercase;color:var(--muted)}
 .mono{font-family:var(--f-mono);font-variant-numeric:tabular-nums}
 .muted{color:var(--muted)}
 a{color:var(--accent)}
-a:focus-visible,button:focus-visible,select:focus-visible,input:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
-header.top{display:flex;flex-wrap:wrap;gap:12px 24px;align-items:flex-end;justify-content:space-between;border-bottom:2px solid var(--ink);padding-bottom:12px}
-.status{display:flex;gap:10px;align-items:center;font-size:12px;color:var(--muted)}
-.fresh{display:flex;flex-wrap:wrap;gap:4px 24px;padding:8px 0;font-size:13px;border-bottom:1px solid var(--line)}
-.fresh b{font-weight:600}.fresh .late{color:var(--c-maahantulo);font-weight:600}
+a:focus-visible,button:focus-visible,select:focus-visible,input:focus-visible,summary:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
+/* header */
+header.top{display:flex;flex-wrap:wrap;gap:12px 24px;align-items:center;justify-content:space-between}
+.status{display:flex;gap:8px;align-items:center}
+.stat-chip{display:inline-flex;gap:8px;align-items:center;font-size:12px;color:var(--muted);background:var(--panel);border:1px solid var(--edge);border-radius:999px;padding:5px 12px;cursor:default}
+.stat-chip .late{color:var(--c-maahantulo);font-weight:600}
+.icon-btn{font:inherit;font-size:15px;line-height:1;width:32px;height:32px;display:grid;place-items:center;border-radius:999px;border:1px solid var(--edge);background:var(--panel);color:var(--ink);cursor:pointer;font-variant-emoji:text}
+.icon-btn:hover{border-color:var(--line)}
 .dot{width:8px;height:8px;border-radius:50%;background:var(--k-epaily);flex:none}
 .dot.live{background:var(--k-oikeus)} .dot.warn{background:var(--c-maahantulo)}
-.panel{background:var(--panel);border:1px solid var(--line);border-radius:6px;padding:16px;min-width:0}
-.panel>header{display:flex;flex-wrap:wrap;gap:8px;align-items:baseline;justify-content:space-between;margin-bottom:12px}
+/* tabs */
+.tabs{display:flex;gap:2px;overflow-x:auto;position:sticky;top:0;z-index:5;border-bottom:1px solid var(--line);scrollbar-width:none;
+  background:color-mix(in srgb,var(--bg) 85%,transparent);-webkit-backdrop-filter:blur(10px);backdrop-filter:blur(10px)}
+.tabs::-webkit-scrollbar{display:none}
+.tab{font:inherit;font-size:14px;font-weight:500;white-space:nowrap;background:none;border:none;border-bottom:2px solid transparent;margin-bottom:-1px;color:var(--muted);padding:12px 14px 10px;cursor:pointer;display:inline-flex;gap:6px;align-items:center;transition:color .15s}
+.tab:hover{color:var(--ink)}
+.tab[aria-selected="true"]{color:var(--ink);border-bottom-color:var(--accent);font-weight:600}
+.tab .n{font-family:var(--f-mono);font-size:11px;font-weight:500;color:var(--muted);background:var(--soft);border-radius:999px;padding:0 7px;line-height:18px}
+.tab .n:empty{display:none}
+.tab[aria-selected="true"] .n{color:var(--ink)}
+.tabpanel{display:grid;gap:20px;min-width:0}
+.tabpanel[hidden]{display:none}
+/* panels */
+.panel{background:var(--panel);border:1px solid var(--edge);border-radius:var(--radius);padding:18px 20px;min-width:0;scroll-margin-top:calc(var(--tabs-h,48px) + 12px)}
+.panel>header{display:flex;flex-wrap:wrap;gap:8px;align-items:baseline;justify-content:space-between;margin-bottom:14px}
 /* summary */
 .summary{display:grid;grid-template-columns:minmax(0,1.6fr) minmax(0,1fr);gap:20px}
 @media (max-width:820px){.summary{grid-template-columns:1fr}}
-.picture p{margin:6px 0 0;max-width:68ch;font-size:15px}
-.kpis{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:1px;background:var(--line);border:1px solid var(--line);border-radius:6px;overflow:hidden}
-.kpi{background:var(--panel);padding:12px 14px;display:grid;gap:2px}
-.kpi b{font-family:var(--f-display);font-size:28px;font-weight:800;font-variant-numeric:tabular-nums;line-height:1.1}
+.picture h2{margin-top:4px}
+.picture p{margin:8px 0 0;max-width:68ch;font-size:15px}
+.kpis{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}
+.kpi{background:var(--panel);border:1px solid var(--edge);border-radius:var(--radius);padding:14px 16px;display:grid;gap:2px;align-content:start}
+.kpi b{font-size:28px;font-weight:750;font-variant-numeric:tabular-nums;line-height:1.1;letter-spacing:-.02em}
 .kpi span{font-size:12px;color:var(--muted)}
-.delta{font-family:var(--f-mono);font-size:12px}
+.delta{font-family:var(--f-mono);font-size:11px;color:var(--muted)}
+/* latest */
+.latest{list-style:none;margin:0;padding:0;display:grid}
+.latest li{border-top:1px solid var(--edge)}
+.latest li:first-child{border-top:none}
+.latest button{font:inherit;color:inherit;background:none;border:none;text-align:left;cursor:pointer;display:grid;grid-template-columns:52px 8px minmax(0,1fr) auto;gap:12px;align-items:baseline;width:100%;padding:9px 8px;border-radius:6px}
+.latest button:hover{background:var(--soft)}
+.latest .d{font-family:var(--f-mono);font-size:12px;color:var(--muted);font-variant-numeric:tabular-nums}
+.latest .c{width:8px;height:8px;border-radius:50%;background:var(--c);align-self:center}
+.latest .t{font-weight:500;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.latest .x{font-size:12px;color:var(--muted);white-space:nowrap}
+.latest .x .u{color:var(--c-maahantulo)}
+@media (max-width:560px){.latest .t{white-space:normal}.latest .x{display:none}.latest button{grid-template-columns:44px 8px minmax(0,1fr)}}
 /* controls */
+@media (min-width:821px){.filters{position:sticky;top:calc(var(--tabs-h,48px) + 6px);z-index:4;box-shadow:0 8px 18px -14px rgba(0,0,0,.55)}}
 .controls{display:flex;flex-wrap:wrap;gap:10px 16px;align-items:center}
 .controls label.sel{display:flex;gap:6px;align-items:center;font-size:12px;color:var(--muted)}
-select,input[type=search]{font:inherit;color:var(--ink);background:var(--panel);border:1px solid var(--line);border-radius:4px;padding:6px 8px}
-input[type=search]{min-width:0;width:220px;max-width:100%}
+select,input[type=search]{font:inherit;color:var(--ink);background:var(--panel);border:1px solid var(--line);border-radius:8px;padding:6px 10px}
+input[type=search]{min-width:0;width:240px;max-width:100%}
 .chips{display:flex;flex-wrap:wrap;gap:6px}
-.chip{font:inherit;font-size:12px;border:1px solid var(--line);background:var(--panel);color:var(--ink);border-radius:999px;padding:4px 10px;cursor:pointer;display:inline-flex;gap:6px;align-items:center}
+.chip{font:inherit;font-size:12px;border:1px solid var(--edge);background:var(--panel);color:var(--ink);border-radius:999px;padding:4px 11px;cursor:pointer;display:inline-flex;gap:6px;align-items:center;transition:background .15s,border-color .15s,color .15s}
+.chip:hover:not(:disabled){border-color:var(--muted)}
 .chip[aria-pressed="true"]{background:var(--ink);color:var(--bg);border-color:var(--ink)}
 .chip:disabled{opacity:.4;cursor:default}
-.chip i{width:8px;height:8px;border-radius:2px;display:inline-block}
-.reset{font:inherit;font-size:12px;background:none;border:none;color:var(--accent);cursor:pointer;text-decoration:underline;padding:0}
+.chip i{width:8px;height:8px;border-radius:50%;display:inline-block}
+.reset{font:inherit;font-size:12px;background:none;border:none;color:var(--accent);cursor:pointer;text-decoration:underline;text-underline-offset:2px;padding:0}
+@media (max-width:640px){
+  .controls{flex-direction:column;align-items:stretch}
+  .controls .chips{flex-wrap:nowrap;overflow-x:auto;scrollbar-width:none;padding-bottom:2px}
+  .controls .chips::-webkit-scrollbar{display:none}
+  .controls .chip{flex:none}
+  .controls input[type=search]{width:100%}
+  .controls .reset{align-self:flex-start}}
 /* grid */
 .two{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.25fr);gap:20px}
 @media (max-width:900px){.two{grid-template-columns:1fr}}
 /* tile map */
-.tiles{display:grid;grid-template-columns:repeat(7,minmax(0,1fr));gap:4px;max-width:440px}
-.tile{aspect-ratio:1;max-width:100%;border-radius:4px;border:1px solid transparent;background:var(--heat0);color:var(--ink);font:inherit;cursor:pointer;display:grid;place-items:center;align-content:center;gap:0;padding:0}
+.tiles{display:grid;grid-template-columns:repeat(7,minmax(0,1fr));gap:5px;max-width:440px}
+.tile{aspect-ratio:1;max-width:100%;border-radius:6px;border:1px solid transparent;background:var(--heat0);color:var(--ink);font:inherit;cursor:pointer;display:grid;place-items:center;align-content:center;gap:0;padding:0;transition:transform .12s ease,filter .12s ease}
+.tile:not(:disabled):hover{filter:brightness(1.15);transform:translateY(-1px)}
 .tile .cc{font-family:var(--f-mono);font-size:11px;font-weight:500}
-.tile .n{font-family:var(--f-display);font-size:15px;font-weight:800;font-variant-numeric:tabular-nums}
+.tile .n{font-size:15px;font-weight:750;font-variant-numeric:tabular-nums}
 .tile.h3,.tile.h4{color:var(--accent-ink)}
 .tile[aria-pressed="true"]{border-color:var(--ink);box-shadow:0 0 0 2px var(--ink) inset}
 .tile.fi{outline:2px solid var(--fi);outline-offset:-2px}
-.tile.empty{cursor:default}
+.tile.empty{background:transparent;border:1px dashed var(--line);color:var(--muted);opacity:.6;cursor:default}
 .legend{display:flex;flex-wrap:wrap;gap:6px 14px;font-size:12px;color:var(--muted);margin-top:10px;align-items:center}
 .ramp{display:inline-flex;gap:2px}.ramp i{width:14px;height:10px;border-radius:2px;display:block}
 .others{font-size:12px;color:var(--muted);margin-top:6px}
 /* charts */
 svg text{fill:var(--muted);font-family:var(--f-mono);font-size:10px}
 .chart-note{font-size:12px;color:var(--muted);margin:6px 0 0}
-.attr{display:grid;gap:6px;margin-top:14px}
+.attr{display:grid;gap:6px;margin-top:16px}
 .attr-row{display:grid;grid-template-columns:120px minmax(0,1fr) 34px;gap:8px;align-items:center;font-size:12px}
-.bar{height:10px;background:var(--soft);border-radius:2px;overflow:hidden}
-.bar>i{display:block;height:100%;background:var(--accent)}
+.bar{height:8px;background:var(--soft);border-radius:999px;overflow:hidden}
+.bar>i{display:block;height:100%;background:var(--accent);border-radius:999px}
 /* events */
 .log{display:grid;gap:0}
-.ev{display:grid;grid-template-columns:96px minmax(0,1fr);gap:4px 16px;padding:14px 0;border-top:1px solid var(--line)}
+.wk-head{display:flex;flex-wrap:wrap;gap:4px 12px;align-items:baseline;padding:22px 0 8px;border-bottom:1px solid var(--line)}
+.wk-head:first-child{padding-top:0}
+.wk-head h3{font-size:15px;font-weight:650}
+.wk-head+.ev{border-top:none}
+.ev{display:grid;grid-template-columns:96px minmax(0,1fr);gap:4px 18px;padding:16px 0;border-top:1px solid var(--edge);border-radius:6px}
 .ev:first-child{border-top:none}
-@media (max-width:560px){.ev{grid-template-columns:1fr}}
+.ev.flash{animation:flash 1.8s ease-out}
+@keyframes flash{from{background:color-mix(in srgb,var(--accent) 16%,transparent)}to{background:transparent}}
+@media (max-width:560px){.ev{grid-template-columns:1fr}.ev .when{display:flex;gap:10px}}
 .ev .when{font-family:var(--f-mono);font-size:12px;color:var(--muted);display:grid;gap:2px;align-content:start}
-.ev h3{font-family:var(--f-body);font-size:15px;font-weight:600;letter-spacing:0}
-.ev p{margin:4px 0 0;max-width:75ch}
-.meta{display:flex;flex-wrap:wrap;gap:6px;align-items:center;margin-top:6px}
-.pill{font-size:11px;border-radius:3px;padding:2px 7px;border:1px solid currentColor;white-space:nowrap}
-.cat{border-left:3px solid var(--c);padding-left:12px}
+.ev h3{font-family:var(--f-body);font-size:15px;font-weight:600;letter-spacing:-.005em}
+.ev p{margin:6px 0 0;max-width:75ch}
+.meta{display:flex;flex-wrap:wrap;gap:4px 12px;align-items:center;margin-top:6px;font-size:12px}
+.catdot{display:inline-flex;gap:6px;align-items:center;font-weight:600}
+.catdot::before{content:"";width:8px;height:8px;border-radius:50%;background:var(--c)}
+.pill{font-size:11px;font-weight:600;border-radius:999px;padding:2px 9px;white-space:nowrap;background:color-mix(in srgb,currentColor 14%,transparent)}
+.who{color:var(--muted)}
+.cat{border-left:2px solid var(--c);padding-left:14px}
 .cc-tag{font-family:var(--f-mono);font-size:11px;color:var(--muted)}
 .fi-tag{font-size:11px;color:var(--fi);font-weight:600}
-.claim{font-size:12px;color:var(--muted);margin-top:4px}
+.claim{font-size:12px;color:var(--muted);margin-top:6px}
+.srcs-d{margin-top:6px;font-size:12px}
+.srcs-d>summary{cursor:pointer;color:var(--muted);width:max-content}
+.srcs-d>summary:hover{color:var(--ink)}
 .srcs{margin:6px 0 0;padding:0;list-style:none;display:grid;gap:2px;font-size:12px}
 .srcs a{overflow-wrap:anywhere}
 .daily{font-size:11px;color:var(--c-maahantulo);font-weight:600}
 .empty-state{padding:24px 0;color:var(--muted)}
-.more{font:inherit;border:1px solid var(--line);background:var(--panel);color:var(--ink);border-radius:4px;padding:6px 12px;cursor:pointer;margin-top:10px}
+.more{font:inherit;font-size:13px;border:1px solid var(--line);background:var(--panel);color:var(--ink);border-radius:999px;padding:8px 18px;cursor:pointer;margin:16px auto 0;display:block}
+.more:hover{border-color:var(--muted)}
 /* threads */
 .threads{display:grid;grid-template-columns:repeat(auto-fill,minmax(280px,1fr));gap:16px}
 .thread.stale{opacity:.55;filter:grayscale(1)}
@@ -126,21 +180,17 @@ svg text{fill:var(--muted);font-family:var(--f-mono);font-size:10px}
 /* coverage */
 .scroll{overflow-x:auto}
 table.cov{border-collapse:collapse;font-size:12px;min-width:640px;width:100%}
-.cov th,.cov td{padding:6px 6px;text-align:center;border-bottom:1px solid var(--line)}
+.cov th,.cov td{padding:6px 6px;text-align:center;border-bottom:1px solid var(--edge)}
 .cov th{font-family:var(--f-mono);font-weight:500;color:var(--muted)}
 .cov th[scope=row]{text-align:left;font-family:var(--f-body);color:var(--ink);font-weight:500;white-space:nowrap}
-.cs{display:inline-block;width:14px;height:14px;border-radius:3px;vertical-align:middle}
+.cs{display:inline-block;width:14px;height:14px;border-radius:4px;vertical-align:middle}
 .cs.luettu{background:var(--k-oikeus)} .cs.ei_pvm{background:var(--c-maahantulo)} .cs.estetty{background:var(--c-painostus)} .cs.ei_tietoa{background:var(--soft);border:1px solid var(--line)}
-.caveat{font-size:13px;border-left:3px solid var(--c-maahantulo);padding:8px 12px;background:var(--soft);border-radius:0 4px 4px 0;max-width:80ch}
+.caveat{font-size:13px;border-left:3px solid var(--c-maahantulo);padding:8px 12px;background:var(--soft);border-radius:0 6px 6px 0;max-width:80ch}
 /* weekly report */
-.report>summary{cursor:pointer;list-style:none;display:flex;justify-content:space-between;align-items:baseline;gap:12px;flex-wrap:wrap}
-.report>summary::-webkit-details-marker{display:none}
-.report>summary h2::before{content:"▸ ";color:var(--muted)}
-.report[open]>summary h2::before{content:"▾ "}
 .rep-tools{display:flex;gap:10px;align-items:center;flex-wrap:wrap;margin:10px 0 4px}
 .rep-body{max-width:82ch;min-width:0}
 .rep-body .rep-title{font-size:17px;margin:14px 0 4px;text-wrap:balance}
-.rep-body h4{font-size:13px;margin:18px 0 6px;text-transform:uppercase;letter-spacing:.06em;color:var(--muted)}
+.rep-body h4{font-size:12px;margin:18px 0 6px;text-transform:uppercase;letter-spacing:.07em;color:var(--muted)}
 .rep-body p{margin:0;font-size:14px}
 .rep-body ul{margin:0;padding-left:18px}
 .rep-body li{margin:7px 0;font-size:14px}
@@ -148,16 +198,12 @@ table.cov{border-collapse:collapse;font-size:12px;min-width:640px;width:100%}
 .rep-body .k{font-size:11px;font-weight:600} .rep-body .k.lahde{color:var(--k-viranomainen)} .rep-body .k.oma{color:var(--k-poliittinen)}
 .rep-body ol.src{font-size:12px;padding-left:24px;margin:0}
 .rep-body ol.src li{margin:3px 0;overflow-wrap:anywhere}
-.rep-copy{width:100%;min-height:180px;margin-top:10px;font:12px/1.5 var(--f-mono);background:var(--panel);color:var(--ink);border:1px solid var(--line);border-radius:4px;padding:8px}
+.rep-copy{width:100%;min-height:180px;margin-top:10px;font:12px/1.5 var(--f-mono);background:var(--panel);color:var(--ink);border:1px solid var(--line);border-radius:8px;padding:8px}
 .rep-tools label.sel{display:flex;gap:6px;align-items:center;font-size:13px}
-.tabs{display:flex;gap:2px;overflow-x:auto;border-bottom:2px solid var(--line);margin-bottom:-4px;scrollbar-width:thin}
-.tab{font:inherit;font-size:14px;font-weight:500;white-space:nowrap;background:none;border:none;border-bottom:3px solid transparent;margin-bottom:-2px;color:var(--muted);padding:10px 16px;cursor:pointer}
-.tab:hover{color:var(--ink)}
-.tab[aria-selected="true"]{color:var(--ink);border-bottom-color:var(--accent);font-weight:600}
-.tabpanel{display:grid;gap:20px;min-width:0}
-.tabpanel[hidden]{display:none}
 footer{font-size:12px;color:var(--muted)}
-@media (prefers-reduced-motion:no-preference){.ev{animation:in .25s ease-out both}@keyframes in{from{opacity:.4}to{opacity:1}}}
+@media (max-width:560px){body{padding-block:14px 40px}.wrap,.tabpanel{gap:16px}.panel{padding:14px 16px}.kpis{gap:8px}}
+@media (prefers-reduced-motion:no-preference){.tabpanel:not([hidden]){animation:fade .2s ease-out}@keyframes fade{from{opacity:0;transform:translateY(4px)}to{opacity:1;transform:none}}}
+@media (prefers-reduced-motion:reduce){.ev.flash{animation:none;outline:2px solid var(--accent)}.tile,.chip,.tab{transition:none}}
 </style>
 
 <div class="wrap">
@@ -166,16 +212,15 @@ footer{font-size:12px;color:var(--muted)}
       <div class="eyebrow">Euroopan turvallisuuskatsaus · OSINT</div>
       <h1>Euroopan tilannekuva</h1>
     </div>
-    <div class="status" id="status"><span class="dot" id="statusDot"></span><span id="statusText">Ladataan tietoja…</span></div>
+    <div class="status"><span class="stat-chip" id="status" aria-live="polite"><span class="dot" id="statusDot"></span><span id="statusText">Ladataan tietoja…</span></span><button class="icon-btn" id="themeBtn" type="button"></button></div>
   </header>
-  <div class="fresh" id="fresh" aria-live="polite"></div>
 
   <nav class="tabs" role="tablist" aria-label="Näkymät">
     <button class="tab" role="tab" id="tabbtn-yleiskuva" data-tab="yleiskuva" aria-controls="tab-yleiskuva" type="button">Yleiskuva</button>
     <button class="tab" role="tab" id="tabbtn-viikkoraportti" data-tab="viikkoraportti" aria-controls="tab-viikkoraportti" type="button">Viikkoraportti</button>
-    <button class="tab" role="tab" id="tabbtn-tapahtumat" data-tab="tapahtumat" aria-controls="tab-tapahtumat" type="button">Tapahtumat</button>
-    <button class="tab" role="tab" id="tabbtn-aiheet" data-tab="aiheet" aria-controls="tab-aiheet" type="button">Jatkuvat aiheet</button>
-    <button class="tab" role="tab" id="tabbtn-suomi" data-tab="suomi" aria-controls="tab-suomi" type="button">Suomi</button>
+    <button class="tab" role="tab" id="tabbtn-tapahtumat" data-tab="tapahtumat" aria-controls="tab-tapahtumat" type="button">Tapahtumat<span class="n" id="tabn-tapahtumat"></span></button>
+    <button class="tab" role="tab" id="tabbtn-aiheet" data-tab="aiheet" aria-controls="tab-aiheet" type="button">Jatkuvat aiheet<span class="n" id="tabn-aiheet"></span></button>
+    <button class="tab" role="tab" id="tabbtn-suomi" data-tab="suomi" aria-controls="tab-suomi" type="button">Suomi<span class="n" id="tabn-suomi"></span></button>
     <button class="tab" role="tab" id="tabbtn-lahteet" data-tab="lahteet" aria-controls="tab-lahteet" type="button">Lähteet</button>
   </nav>
 
@@ -188,6 +233,11 @@ footer{font-size:12px;color:var(--muted)}
       <p id="pictureDoc"></p>
     </div>
     <div class="kpis" id="kpis" aria-live="polite"></div>
+  </section>
+
+  <section class="panel" aria-labelledby="latestH">
+    <header><h2 id="latestH">Uusimmat tapahtumat</h2><button class="reset" id="latestAll" type="button">Kaikki tapahtumat →</button></header>
+    <ol class="latest" id="latest"></ol>
   </section>
 
   <section class="two">
@@ -217,7 +267,7 @@ footer{font-size:12px;color:var(--muted)}
   </div>
 
   <div class="tabpanel" id="tab-tapahtumat" role="tabpanel" aria-labelledby="tabbtn-tapahtumat" hidden>
-  <section class="panel" aria-label="Suodattimet">
+  <section class="panel filters" id="filters" aria-label="Suodattimet">
     <div class="controls">
       <div class="chips" id="fCat" role="group" aria-label="Luokka"></div>
       <div class="chips" id="fConf" role="group" aria-label="Varmuustaso"></div>
@@ -281,8 +331,9 @@ const TILES=[["NO",3,0],["SE",4,0],["FI",5,0],["DK",3,1],["EE",5,1],["IE",0,2],[
 const CN={FI:"Suomi",SE:"Ruotsi",NO:"Norja",DK:"Tanska",EE:"Viro",LV:"Latvia",LT:"Liettua",PL:"Puola",DE:"Saksa",GB:"Iso-Britannia",IE:"Irlanti",NL:"Alankomaat",BE:"Belgia",LU:"Luxemburg",FR:"Ranska",IT:"Italia",RO:"Romania",BG:"Bulgaria",CZ:"Tšekki",SK:"Slovakia",AT:"Itävalta",HU:"Unkari",ES:"Espanja",EU:"EU / useita maita",BY:"Valko-Venäjä"};
 const THREADN={"kylmalaitteet":"Kylmälaiteiskut","starlink":"Starlink-iskut","pommiuhkaukset":"Pommiuhkaukset","mustameri":"Mustameren drooni-iskut","baltia-droonit":"Droonit Baltiassa","latvian-raja":"Latvian itäraja","viron-raja":"Viro ja Venäjän raja","brasov":"Brașovin sabotaasiverkosto","tusk-isku":"Iskusuunnitelma Tuskia vastaan","suomenlahti-droonit":"Droonit Suomenlahdella"};
 
-let events=[], weeks=[], status=null;
-const st={repWeek:"latest",cats:new Set(),confs:new Set(),text:"",country:null};
+let events=[], weeks=[], status=null, loadedOnce=false, activeThreads=0;
+const PAGE=25;
+const st={repWeek:"latest",cats:new Set(),confs:new Set(),text:"",country:null,logLimit:PAGE};
 function save(){}
 
 const $=id=>document.getElementById(id);
@@ -291,6 +342,9 @@ const fmt=d=>{if(!d)return"";const[y,m,dd]=d.slice(0,10).split("-");return `${+d
 const fmtShort=d=>{if(!d)return"";const[,m,dd]=d.slice(0,10).split("-");return `${+dd}.${+m}.`};
 function isoWeek(d){const t=new Date(d+"T12:00:00Z");const day=(t.getUTCDay()+6)%7;t.setUTCDate(t.getUTCDate()-day+3);const f=new Date(Date.UTC(t.getUTCFullYear(),0,4));return 1+Math.round(((t-f)/864e5-3+((f.getUTCDay()+6)%7))/7)}
 const wkOf=e=>e.week||isoWeek(e.published||e.date);
+/* vuosi+viikko lajittelua varten (vuodenvaihteen viikot oikeaan vuoteen) */
+const wkKey=e=>{const d=e.published||e.date||"";let y=+d.slice(0,4);const m=+d.slice(5,7),w=wkOf(e);if(w<=2&&m===12)y++;else if(w>=52&&m===1)y--;return y*100+w};
+const sortLog=a=>a.slice().sort((x,y)=>wkKey(y)-wkKey(x)||(y.date||"").localeCompare(x.date||"")||(y.published||"").localeCompare(x.published||""));
 
 function allWeeks(){const s=new Set(weeks.map(w=>w.week));events.forEach(e=>s.add(wkOf(e)));return[...s].sort((a,b)=>a-b)}
 function latestWeek(){const ws=allWeeks();return ws.length?ws[ws.length-1]:null}
@@ -339,7 +393,8 @@ function renderMap(){
   for(let r=0;r<6;r++)for(let c=0;c<7;c++){const t=TILES.find(x=>x[1]===c&&x[2]===r);
     if(!t){box.append(el("div",{"aria-hidden":"true"}));continue}
     const n=cnt[t[0]]||0;const lvl=n?Math.min(4,Math.max(1,Math.ceil(n/max*4))):0;
-    const b=el("button",{type:"button",class:`tile h${lvl}`+(t[0]==="FI"?" fi":"")+(n?"":" empty"),"aria-pressed":String(st.country===t[0]),"aria-label":`${CN[t[0]]||t[0]}: ${n} tapahtumaa`,title:`${CN[t[0]]||t[0]}: ${n}`,style:`background:var(--heat${lvl})`,onclick:()=>{if(!n&&st.country!==t[0])return;st.country=st.country===t[0]?null:t[0];render();if(st.country)goTab("tapahtumat")}},el("span",{class:"cc"},t[0]),n?el("span",{class:"n"},n):null);
+    const b=el("button",{type:"button",class:`tile h${lvl}`+(t[0]==="FI"?" fi":"")+(n?"":" empty"),"aria-pressed":String(st.country===t[0]),"aria-label":`${CN[t[0]]||t[0]}: ${n} tapahtumaa`,title:`${CN[t[0]]||t[0]}: ${n}`,style:lvl?`background:var(--heat${lvl})`:"",onclick:()=>{if(!n&&st.country!==t[0])return;st.country=st.country===t[0]?null:t[0];render();if(st.country)goTab("tapahtumat")}},el("span",{class:"cc"},t[0]),n?el("span",{class:"n"},n):null);
+    if(!n&&st.country!==t[0])b.disabled=true;
     box.append(b)}
   const oth=Object.entries(cnt).filter(([k])=>!TILES.some(t=>t[0]===k));
   $("others").innerHTML="";if(oth.length){$("others").append("Kartan ulkopuolella: ");oth.forEach(([k,n],i)=>{$("others").append(el("button",{class:"reset",type:"button",onclick:()=>{st.country=st.country===k?null:k;render();if(st.country)goTab("tapahtumat")}},`${CN[k]||k} ${n}`),i<oth.length-1?", ":"")})}
@@ -366,31 +421,48 @@ function renderTrend(){
   if(!rows.length)at.append(el("div",{class:"muted"},"Ei tapahtumia valinnoilla."));
 }
 
-function evCard(e){
-  return el("article",{class:"ev"},
-    el("div",{class:"when"},el("span",{},fmt(e.date)),e.published&&e.published!==e.date?el("span",{},"julk. "+fmtShort(e.published)):null,el("span",{},"vk "+wkOf(e))),
+function evCard(e,inLog=false){
+  return el("article",inLog?{class:"ev",id:"ev-"+e.id}:{class:"ev"},
+    el("div",{class:"when"},el("span",{},fmt(e.date)),e.published&&e.published!==e.date?el("span",{},"julk. "+fmtShort(e.published)):null,inLog?null:el("span",{},"vk "+wkOf(e))),
     el("div",{class:"cat",style:`--c:var(--c-${e.category})`},
       el("h3",{},e.title),
       el("div",{class:"meta"},
-        el("span",{class:"pill",style:`color:var(--c-${e.category})`},CATN[e.category]||e.category),
+        el("span",{class:"catdot"},CATN[e.category]||e.category),
         el("span",{class:"pill",style:`color:var(--k-${e.confidence})`},CONFN[e.confidence]||e.confidence),
-        el("span",{class:"pill",style:"color:var(--muted)"},"Tekijä: "+(e.attribution||"ei nimetty")),
+        el("span",{class:"who"},"Tekijä: "+(e.attribution||"ei nimetty")),
         el("span",{class:"cc-tag"},(e.countries||[]).join(" · ")),
         e.finland?el("span",{class:"fi-tag"},"Suomi"):null,
         e.origin==="paivittainen"?el("span",{class:"daily"},"Päivittäinen ajo, tarkistamatta"):null),
       el("p",{},e.summary),
       e.claimant?el("div",{class:"claim"},"Väitteen esittää: "+e.claimant):null,
-      (e.sources&&e.sources.length)?el("ul",{class:"srcs"},e.sources.map(s=>el("li",{},el("a",{href:s.u,target:"_blank",rel:"noopener"},s.t),s.d?el("span",{class:"muted"}," · "+fmt(s.d)):null))):null,
+      (e.sources&&e.sources.length)?el("details",{class:"srcs-d"},el("summary",{},`Lähteet (${e.sources.length})`),
+        el("ul",{class:"srcs"},e.sources.map(s=>el("li",{},el("a",{href:s.u,target:"_blank",rel:"noopener"},s.t),s.d?el("span",{class:"muted"}," · "+fmt(s.d)):null)))):null,
 ))}
 
+function weekHead(w,n){const wd=weeks.find(x=>x.week===w);
+  return el("div",{class:"wk-head"},el("h3",{},`Viikko ${w}`),wd&&wd.start?el("span",{class:"mono muted",style:"font-size:12px"},`${fmtShort(wd.start)}–${fmt(wd.end)}`):null,
+    el("span",{class:"eyebrow"},`${n} tapahtumaa`+(!wd||wd.partial?" · kesken":"")))}
 
-
+let logKey="";
+const filterKey=()=>JSON.stringify([[...st.cats].sort(),[...st.confs].sort(),st.text.trim().toLowerCase(),st.country]);
 function renderLog(){
-  const list=filtered().slice().sort((a,b)=>(b.date||"").localeCompare(a.date||"")||(b.published||"").localeCompare(a.published||""));
-  $("logCount").textContent=`${list.length} tapahtumaa`;
+  const list=sortLog(filtered());const k=filterKey();if(k!==logKey){logKey=k;st.logLimit=PAGE}
+  $("logCount").textContent=`${list.length} tapahtumaa`+(list.length>st.logLimit?` · näytetään ${st.logLimit}`:"");
   const log=$("log");log.innerHTML="";
   if(!list.length){log.append(el("div",{class:"empty-state"},events.length?"Ei tapahtumia näillä suodattimilla.":"Tietokanta on tyhjä. Päivittäinen ajo lisää tapahtumat tänne."));return}
-  list.forEach(e=>log.append(evCard(e)));
+  const per={};list.forEach(e=>{const q=wkKey(e);per[q]=(per[q]||0)+1});
+  let cur=null;list.slice(0,st.logLimit).forEach(e=>{const q=wkKey(e);if(q!==cur){cur=q;log.append(weekHead(wkOf(e),per[q]))}log.append(evCard(e,true))});
+  const rest=list.length-st.logLimit;
+  if(rest>0)log.append(el("button",{class:"more",type:"button",onclick:()=>{st.logLimit+=PAGE;renderLog()}},`Näytä lisää (${Math.min(PAGE,rest)}) · ${rest} jäljellä`));
+}
+
+function renderLatest(){
+  const box=$("latest");box.innerHTML="";const key=e=>(e.published||e.date||"");
+  const top=events.slice().sort((a,b)=>key(b).localeCompare(key(a))||(b.date||"").localeCompare(a.date||"")).slice(0,6);
+  if(!top.length){box.append(el("li",{class:"muted"},loadedOnce?"Ei tapahtumia.":"Ladataan…"));return}
+  top.forEach(e=>box.append(el("li",{},el("button",{type:"button",title:"Näytä tapahtuma Tapahtumat-välilehdellä",onclick:()=>jumpTo(e.id)},
+    el("span",{class:"d"},fmtShort(key(e))),el("span",{class:"c",style:`--c:var(--c-${e.category})`,title:CATN[e.category]||""}),el("span",{class:"t"},e.title),
+    el("span",{class:"x"},(e.countries||[]).join(" "),e.origin==="paivittainen"?el("span",{class:"u"}," · tarkistamatta"):null)))))
 }
 
 const THREAD_GREY=30,THREAD_HIDE=60;
@@ -404,6 +476,7 @@ function renderThreads(){
     const last=a[a.length-1],age=daysSince(last.published||last.date);
     if(age>THREAD_HIDE){hidden++;return}
     gs.push([k,a,age])});
+  activeThreads=gs.length;
   gs.sort((x,y)=>(x[2]>THREAD_GREY)-(y[2]>THREAD_GREY)||y[1].length-x[1].length);
   if(!gs.length)box.append(el("div",{class:"muted"},"Ei seurattavia jatkuvia aiheita."));
   gs.forEach(([k,a,age])=>{
@@ -466,19 +539,16 @@ function renderReport(){
 function renderConfLegend(){const b=$("confLegend");b.innerHTML="";CONF.forEach(([k,n])=>b.append(el("span",{class:"pill",style:`color:var(--k-${k})`},n)))}
 
 function renderFresh(){
-  const box=$("fresh");if(!box)return;box.innerHTML="";const s=status;
-  if(s&&s.lastUpdated){
-    const late=Date.now()-Date.parse(s.lastUpdated)>30*36e5;
-    box.append(el("span",{},"Päivitetty: ",el("b",{},fmt(s.lastUpdated)+" klo "+s.lastUpdated.slice(11,16)),late?el("span",{class:"late"}," · päivitys myöhässä"):null,s.lastRun?el("span",{class:"muted"}," · "+s.lastRun):null))}
-  else box.append(el("span",{class:"muted"},"Päivitysaikaa ei ole vielä kirjattu."));
-  if(events.length){
-    const key=e=>(e.published||e.date||"");
-    const top=events.slice().sort((a,b)=>key(b).localeCompare(key(a))||(b.date||"").localeCompare(a.date||""))[0];
-    const when=top.published&&top.published!==top.date?`julkaistu ${fmt(top.published)}, tapahtui ${fmt(top.date)}`:`${fmt(top.date)}`;
-    box.append(el("span",{},"Uusin tieto: ",el("b",{},when)," · "+top.title))}
+  if(!loadedOnce)return;const s=status;const n=`${events.length} tapahtumaa · ${weeks.length} viikkokatsausta`;
+  if(s&&s.lastUpdated){const late=Date.now()-Date.parse(s.lastUpdated)>30*36e5;
+    setStatus(late?"warn":"live",`Päivitetty ${fmtShort(s.lastUpdated)} klo ${s.lastUpdated.slice(11,16).replace(":",".")}`);
+    if(late)$("statusText").append(el("span",{class:"late"}," · päivitys myöhässä"));
+    $("status").title=[n,s.lastRun].filter(Boolean).join("\n")}
+  else{setStatus("live",n);$("status").title=""}
 }
-function render(){renderFresh();save();renderControls();renderSummary();renderReport();renderMap();renderTrend();renderLog();renderThreads();renderFinland();renderCoverage();
-  const s=status;$("foot").textContent=`Lähde: päivittäinen ajo ja maanantain viikkotarkistus (viikot 41–46 Drive-viikkokatsauksista).`+(s&&s.lastUpdated?` Viimeksi päivitetty ${fmt(s.lastUpdated)} klo ${s.lastUpdated.slice(11,16)}${s.lastRun?" ("+s.lastRun+")":""}.`:"")+" Vain henkilökohtaiseen käyttöön."}
+function renderTabCounts(){if(!loadedOnce)return;$("tabn-tapahtumat").textContent=events.length;$("tabn-suomi").textContent=events.filter(e=>e.finland).length;$("tabn-aiheet").textContent=activeThreads||""}
+function render(){renderFresh();save();renderControls();renderSummary();renderLatest();renderReport();renderMap();renderTrend();renderLog();renderThreads();renderFinland();renderCoverage();renderTabCounts();
+  const s=status;$("foot").textContent=`Lähde: päivittäinen ajo ja maanantain viikkotarkistus (viikot 41–46 Drive-viikkokatsauksista).`+(loadedOnce?` ${events.length} tapahtumaa, ${weeks.length} viikkokatsausta.`:"")+(s&&s.lastUpdated?` Viimeksi päivitetty ${fmt(s.lastUpdated)} klo ${s.lastUpdated.slice(11,16)}${s.lastRun?" ("+s.lastRun+")":""}.`:"")+" Vain henkilökohtaiseen käyttöön."}
 
 $("fWeek").addEventListener("change",e=>{st.repWeek=e.target.value;render()});
 let tq;$("fText").addEventListener("input",e=>{clearTimeout(tq);tq=setTimeout(()=>{st.text=e.target.value;render()},150)});
@@ -497,12 +567,34 @@ function goTab(t){if(location.hash.slice(1)===t)showTab(t);else location.hash=t;
 window.addEventListener("hashchange",()=>{const h=location.hash.slice(1);if(TABS.includes(h))showTab(h)});
 document.querySelectorAll(".tab").forEach(b=>{b.addEventListener("click",()=>goTab(b.dataset.tab));
   b.addEventListener("keydown",e=>{const i=TABS.indexOf(b.dataset.tab);let n=null;if(e.key==="ArrowRight")n=(i+1)%TABS.length;else if(e.key==="ArrowLeft")n=(i+TABS.length-1)%TABS.length;if(n!=null){e.preventDefault();goTab(TABS[n]);$("tabbtn-"+TABS[n]).focus()}})});
+function stickyH(){const f=$("filters");return document.querySelector(".tabs").offsetHeight+(getComputedStyle(f).position==="sticky"?f.offsetHeight+6:0)}
+function jumpTo(id){
+  st.cats.clear();st.confs.clear();st.text="";st.country=null;$("fText").value="";
+  const i=sortLog(events).findIndex(e=>e.id===id);
+  logKey=filterKey();st.logLimit=Math.max(PAGE,Math.ceil((i+1)/PAGE)*PAGE);
+  render();
+  if(location.hash.slice(1)!=="tapahtumat")history.pushState(null,"","#tapahtumat");
+  showTab("tapahtumat");
+  const c=$("ev-"+id);if(!c)return;
+  window.scrollTo({top:c.getBoundingClientRect().top+window.scrollY-stickyH()-12});
+  c.classList.remove("flash");void c.offsetWidth;c.classList.add("flash")}
+$("latestAll").addEventListener("click",()=>goTab("tapahtumat"));
+/* teema: tallennettu valinta tai järjestelmän asetus */
+const mqDark=matchMedia("(prefers-color-scheme: dark)");
+function effTheme(){return document.documentElement.dataset.theme||(mqDark.matches?"dark":"light")}
+function paintThemeBtn(){const d=effTheme()==="dark";const b=$("themeBtn");b.textContent=d?"\u2600\uFE0E":"\u263E";const l=d?"Vaihda vaaleaan teemaan":"Vaihda tummaan teemaan";b.setAttribute("aria-label",l);b.title=l}
+$("themeBtn").addEventListener("click",()=>{const n=effTheme()==="dark"?"light":"dark";const r=document.documentElement;
+  if(n===(mqDark.matches?"dark":"light")){delete r.dataset.theme;try{localStorage.removeItem("tk-theme")}catch(e){}}
+  else{r.dataset.theme=n;try{localStorage.setItem("tk-theme",n)}catch(e){}}
+  paintThemeBtn()});
+mqDark.addEventListener("change",paintThemeBtn);paintThemeBtn();
+/* pysyvän välilehtipalkin korkeus suodatinpalkkia ja vierityskohtia varten */
+{const tb=document.querySelector(".tabs");const f=()=>document.documentElement.style.setProperty("--tabs-h",tb.offsetHeight+"px");f();if(window.ResizeObserver)new ResizeObserver(f).observe(tb)}
 renderConfLegend();render();
 {let t=location.hash.slice(1);if(!TABS.includes(t)){t="yleiskuva";try{const v=localStorage.getItem("tk-tab");if(TABS.includes(v))t=v}catch(e){}}showTab(t)}
 
 /* ---- Data: data.json (Pi kokoaa sen tietokantarepon data/-kansiosta) ---- */
 const REFRESH_MS=10*60*1000;
-let loadedOnce=false;
 async function load(){
   try{
     const r=await fetch("data.json?t="+Date.now(),{cache:"no-store"});
@@ -514,7 +606,6 @@ async function load(){
     const it=d.meta&&d.meta.threads&&d.meta.threads.items;
     if(it)Object.entries(it).forEach(([k,v])=>{if(v&&typeof v.name==="string"&&v.name)THREADN[k]=v.name});
     loadedOnce=true;
-    setStatus("live",`${events.length} tapahtumaa · ${weeks.length} viikkokatsausta`);
     render();
   }catch(err){
     setStatus("warn",loadedOnce?"Päivitys epäonnistui. Näytetyt tiedot voivat olla vanhoja.":"Tietoja ei voitu ladata. Lataa sivu myöhemmin uudelleen.");
