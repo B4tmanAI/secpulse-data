@@ -8,7 +8,6 @@
       "WebFetch",
       "WebSearch",
       "Edit(./data/**)",
-      "Write(./data/**)",
       "Bash(date)",
       "Bash(date:*)"
     ],
