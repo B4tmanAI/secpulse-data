@@ -15,20 +15,21 @@
   --f-mono:"IBM Plex Mono",ui-monospace,"SFMono-Regular",Menlo,monospace;
 }
 @media (prefers-color-scheme: dark){:root:not([data-theme="light"]){
-  --bg:#161616; --panel:#1e1e1e; --ink:#ececec; --muted:#a6a6a6; --line:#2f2f2f; --soft:#272727;
+  --bg:#0b0d10; --panel:#13161a; --ink:#e8eaed; --muted:#9aa3ad; --line:#252a31; --soft:#1b1f24;
   --accent:#6fb3db; --accent-ink:#0b1318;
   --c-painostus:#e47a5f; --c-sabotaasi:#b98ce0; --c-maahantulo:#e0b24a; --c-informaatio:#5cc2b8; --c-kyber:#7ea6ec;
   --k-oikeus:#5bc48c; --k-viranomainen:#6fb3db; --k-poliittinen:#e0b24a; --k-epaily:#93a3ad;
-  --heat0:#272727; --heat1:#203d50; --heat2:#2b5b78; --heat3:#3f84ad; --heat4:#6fb3db;
+  --heat0:#1b1f24; --heat1:#203d50; --heat2:#2b5b78; --heat3:#3f84ad; --heat4:#6fb3db;
   --fi:#7fb2f0; color-scheme:dark}}
 :root[data-theme="dark"]{
-  --bg:#161616; --panel:#1e1e1e; --ink:#ececec; --muted:#a6a6a6; --line:#2f2f2f; --soft:#272727;
+  --bg:#0b0d10; --panel:#13161a; --ink:#e8eaed; --muted:#9aa3ad; --line:#252a31; --soft:#1b1f24;
   --accent:#6fb3db; --accent-ink:#0b1318;
   --c-painostus:#e47a5f; --c-sabotaasi:#b98ce0; --c-maahantulo:#e0b24a; --c-informaatio:#5cc2b8; --c-kyber:#7ea6ec;
   --k-oikeus:#5bc48c; --k-viranomainen:#6fb3db; --k-poliittinen:#e0b24a; --k-epaily:#93a3ad;
-  --heat0:#272727; --heat1:#203d50; --heat2:#2b5b78; --heat3:#3f84ad; --heat4:#6fb3db;
+  --heat0:#1b1f24; --heat1:#203d50; --heat2:#2b5b78; --heat3:#3f84ad; --heat4:#6fb3db;
   --fi:#7fb2f0; color-scheme:dark}
 *{box-sizing:border-box}
+html{scrollbar-gutter:stable}
 body{background:var(--bg);color:var(--ink);font-family:var(--f-body);font-size:14px;line-height:1.5;
   padding-left:max(16px,env(safe-area-inset-left,0px));padding-right:max(16px,env(safe-area-inset-right,0px));padding-block:20px 48px}
 .wrap{max-width:1240px;margin:0 auto;display:grid;gap:20px}
