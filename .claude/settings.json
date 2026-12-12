@@ -2,9 +2,8 @@
   "$schema": "https://json.schemastore.org/claude-code-settings.json",
   "permissions": {
     "allow": [
-      "Read",
-      "Glob",
-      "Grep",
+      "Read(./**)",
+      "Read(~/Apps/secpulse/secpulse-feed/**)",
       "WebFetch",
       "WebSearch",
       "Edit(./data/**)",
@@ -31,6 +30,8 @@
       "Task",
       "NotebookEdit"
     ],
-    "additionalDirectories": ["~/Apps/secpulse/secpulse-feed"]
+    "additionalDirectories": [
+      "~/Apps/secpulse/secpulse-feed"
+    ]
   }
 }
