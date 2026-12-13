@@ -26,7 +26,7 @@
     "vdd": "luettu",
     "vsd": "ei_pvm"
   },
-  "coverageNote": "Pi-keräimen data (7.12. klo 5.40) oli tuoretta ja viralliset syötteet luettiin sen kautta. KAPO, VSD, PET, FE, Säpo, BfV, Puolustusvoimat, Nato ja MI5 käytiin läpi hauilla ilman näkyviä päivämääriä (ei_pvm), joten niiden kattavuus perustuu uutislähteisiin; Europolin syötteessä ei ollut päivättyjä kohteita ja EUvsDisinfo-syöte ei ole päivittynyt 20.11. jälkeen.",
+  "coverageNote": "Viralliset viranomaislähteet tarkistettiin 7.12. KAPO, VSD, PET, FE, Säpo, BfV, Puolustusvoimat, Nato ja MI5 katettiin uutis- ja hakulähteiden kautta ilman näkyviä julkaisupäivämääriä (ei_pvm); Europolin tiedotelistassa ei ollut päivättyjä kohteita, eikä EUvsDisinfossa näkynyt uusia julkaisuja 20.11. jälkeen.",
   "end": "2026-12-06",
   "finlandNotes": [],
   "picture": "Viikon keskeisin kehitys oli Viron maarajan sulku Venäjälle 30.11.–1.12.: PPA perusteli sitä hybridiuhilla ja rajaprovokaatioilla, ja ERR:n mukaan päätös seurasi toista iskuyritystä Threod Systems -puolustusyritykseen (KAPO ei ole vahvistanut Venäjän osuutta). Venäjä levitti väitettyä Macronin ja Burnhamin puhelulitterointia ja Kaliningrad-väitteitä, jotka Britannia ja Ranska torjuivat disinformaationa ja Liettua informaatiopainostuksena. Varjolaivastoa vastaan edettiin (EU:n Atalanta-operaation ensimmäinen lipputarkastus, Pariisin ministerikokous) ja MI6:n päällikkö varoitti Venäjän laajentaneen sabotaasia, murhayrityksiä ja kyberiskuja Euroopassa; oikeusprosessit etenivät Latviassa, Liettuassa, Saksassa ja Puolassa.",

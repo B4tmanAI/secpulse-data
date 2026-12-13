@@ -252,5 +252,5 @@
       "name": "VSD"
     }
   },
-  "note": "Päivittäinen ajo päivittää joka aamu. newestSeen = uusimman nähdyn kohteen julkaisupäivä. staleSince = päivä, josta lähtien uusin kohde ei ole muuttunut. Syyttäjiä ei seurata (päätös 25.11.2026). Uutislähteet ovat keräimessä, mutta niitä ei kirjata tähän."
+  "note": "Päivittäinen ajo päivittää joka aamu. newestSeen = uusimman nähdyn kohteen julkaisupäivä. staleSince = päivä, josta lähtien uusin kohde ei ole muuttunut. Syyttäjiä ei seurata (päätös 25.11.2026). Uutislähteitä ei kirjata tähän tiedostoon."
 }

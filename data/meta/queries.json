@@ -79,7 +79,7 @@
       "q": "GNSS interference {kk}"
     }
   ],
-  "note": "Vakiohaut päivittäiselle ajolle. Lisää eiliseen päivämäärä tai kuukausi hakuun. allowed_domains: vain yksi verkkotunnus kerrallaan. 25.11.2026: haut, jotka Pi-keräimen syötteet kattavat (Yle, ERR, LRT, Notes from Poland, EU:n neuvosto, Europol, EUvsDisinfo, NPSA, NCSC UK), poistettiin. Syyttäjähaut (Generalbundesanwalt) poistettiin, koska syyttäjiä ei seurata. annual-haut ajetaan kerran kuussa (viikkotarkistus).",
+  "note": "Vakiohaut päivittäiselle ajolle. Lisää eiliseen päivämäärä tai kuukausi hakuun. allowed_domains: vain yksi verkkotunnus kerrallaan. 25.11.2026: suorien syötteiden kattamat haut (Yle, ERR, LRT, Notes from Poland, EU:n neuvosto, Europol, EUvsDisinfo, NPSA, NCSC UK) poistettiin. Syyttäjähaut (Generalbundesanwalt) poistettiin, koska syyttäjiä ei seurata. annual-haut ajetaan kerran kuussa (viikkotarkistus).",
   "search": [
     {
       "lang": "en",

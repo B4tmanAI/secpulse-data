@@ -26,7 +26,7 @@
     "vdd": "luettu",
     "vsd": "ei_pvm"
   },
-  "coverageNote": "13.12.: Pi-keräimen 5.42 lukemat syötteet tarkistettu (Europol ilman päivämääriä); B-lähteet käyty hauilla.",
+  "coverageNote": "13.12.: Viralliset viranomaislähteet tarkistettu (Europol ilman julkaisupäivämääriä); muut viranomaislähteet katettu uutis- ja hakulähteiden kautta.",
   "end": "2026-12-13",
   "finlandNotes": [],
   "partial": true,
