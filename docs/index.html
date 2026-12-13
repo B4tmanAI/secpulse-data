@@ -345,8 +345,10 @@ footer{font-size:12px;color:var(--muted)}
 (function(){
 const CATS=[["painostus","Painostus"],["sabotaasi","Vakoilu ja sabotaasi"],["maahantulo","Maahantulo"],["informaatio","Informaatio"],["kyber","Kyber"]];
 const CATN=Object.fromEntries(CATS);
+const safeCat=c=>Object.prototype.hasOwnProperty.call(CATN,c)?c:"painostus";
 const CONF=[["oikeus","Tuomioistuin tai syyttäjä"],["viranomainen","Turvallisuusviranomainen"],["poliittinen","Poliitikon arvio"],["epaily","Epäilty, ei vahvistettu"]];
 const CONFN=Object.fromEntries(CONF);
+const safeConf=c=>Object.prototype.hasOwnProperty.call(CONFN,c)?c:"epaily";
 const TILES=[["NO",3,0],["SE",4,0],["FI",5,0],["DK",3,1],["EE",5,1],["IE",0,2],["GB",1,2],["NL",2,2],["DE",3,2],["PL",4,2],["LV",5,2],["BE",2,3],["CZ",3,3],["SK",4,3],["LT",5,3],["FR",1,4],["LU",2,4],["AT",3,4],["HU",4,4],["RO",5,4],["ES",0,5],["IT",3,5],["BG",5,5]];
 const CN={FI:"Suomi",SE:"Ruotsi",NO:"Norja",DK:"Tanska",EE:"Viro",LV:"Latvia",LT:"Liettua",PL:"Puola",DE:"Saksa",GB:"Iso-Britannia",IE:"Irlanti",NL:"Alankomaat",BE:"Belgia",LU:"Luxemburg",FR:"Ranska",IT:"Italia",RO:"Romania",BG:"Bulgaria",CZ:"Tšekki",SK:"Slovakia",AT:"Itävalta",HU:"Unkari",ES:"Espanja",EU:"EU / useita maita",BY:"Valko-Venäjä"};
 const THREADN={"kylmalaitteet":"Kylmälaiteiskut","starlink":"Starlink-iskut","pommiuhkaukset":"Pommiuhkaukset","mustameri":"Mustameren drooni-iskut","baltia-droonit":"Droonit Baltiassa","latvian-raja":"Latvian itäraja","viron-raja":"Viro ja Venäjän raja","brasov":"Brașovin sabotaasiverkosto","tusk-isku":"Iskusuunnitelma Tuskia vastaan","suomenlahti-droonit":"Droonit Suomenlahdella"};
@@ -354,7 +356,6 @@ const THREADN={"kylmalaitteet":"Kylmälaiteiskut","starlink":"Starlink-iskut","p
 let events=[], weeks=[], status=null, runsData=null, loadedOnce=false, activeThreads=0;
 const PAGE=25;
 const st={repWeek:"latest",cats:new Set(),confs:new Set(),text:"",country:null,logLimit:PAGE};
-function save(){}
 
 const $=id=>document.getElementById(id);
 const el=(t,a={},...kids)=>{const n=document.createElement(t);for(const[k,v]of Object.entries(a)){if(k==="class")n.className=v;else if(k==="style")n.style.cssText=v;else if(k.startsWith("on"))n.addEventListener(k.slice(2),v);else if(k==="href"){if(/^https?:\/\//i.test(String(v)))n.setAttribute(k,v)}else n.setAttribute(k,v)}for(const c of kids.flat()){if(c==null||c===false)continue;n.append(c.nodeType?c:document.createTextNode(String(c)))}return n};
@@ -424,7 +425,7 @@ function renderMap(){
 function renderTrend(){
   const ws=allWeeks();const base=filtered({ignoreWeek:true,base:true});
   const W=560,H=210,pl=26,pr=8,pt=10,pb=26;const iw=W-pl-pr,ih=H-pt-pb;
-  const data=ws.map(w=>({w,c:CATS.map(([k])=>base.filter(e=>wkOf(e)===w&&e.category===k).length)}));
+  const data=ws.map(w=>({w:Number(w)||0,c:CATS.map(([k])=>base.filter(e=>wkOf(e)===w&&e.category===k).length)}));
   const max=Math.max(4,...data.map(d=>d.c.reduce((a,b)=>a+b,0)));const step=max<=10?2:5;const top=Math.ceil(max/step)*step;
   const y=v=>pt+ih-(v/top)*ih;const bw=ws.length?Math.min(48,iw/ws.length*0.62):0;const x=i=>pl+(i+0.5)*(iw/Math.max(1,ws.length));
   let s=`<svg viewBox="0 0 ${W} ${H}" width="100%" role="img" aria-label="Pinottu pylväskaavio tapahtumista luokittain viikoittain">`;
@@ -444,11 +445,11 @@ function renderTrend(){
 function evCard(e,inLog=false){
   return el("article",inLog?{class:"ev",id:"ev-"+e.id}:{class:"ev"},
     el("div",{class:"when"},el("span",{},fmt(e.date)),e.published&&e.published!==e.date?el("span",{},"julk. "+fmtShort(e.published)):null,inLog?null:el("span",{},"vk "+wkOf(e))),
-    el("div",{class:"cat",style:`--c:var(--c-${e.category})`},
+    el("div",{class:"cat",style:`--c:var(--c-${safeCat(e.category)})`},
       el("h3",{},e.title),
       el("div",{class:"meta"},
         el("span",{class:"catdot"},CATN[e.category]||e.category),
-        el("span",{class:"pill",style:`color:var(--k-${e.confidence})`},CONFN[e.confidence]||e.confidence),
+        el("span",{class:"pill",style:`color:var(--k-${safeConf(e.confidence)})`},CONFN[e.confidence]||e.confidence),
         el("span",{class:"who"},"Tekijä: "+(e.attribution||"ei nimetty")),
         el("span",{class:"cc-tag"},(e.countries||[]).join(" · ")),
         e.finland?el("span",{class:"fi-tag"},"Suomi"):null,
@@ -481,7 +482,7 @@ function renderLatest(){
   const top=events.slice().sort((a,b)=>key(b).localeCompare(key(a))||(b.date||"").localeCompare(a.date||"")).slice(0,6);
   if(!top.length){box.append(el("li",{class:"muted"},loadedOnce?"Ei tapahtumia.":"Ladataan…"));return}
   top.forEach(e=>box.append(el("li",{},el("button",{type:"button",title:"Näytä tapahtuma Tapahtumat-välilehdellä",onclick:()=>jumpTo(e.id)},
-    el("span",{class:"d"},fmtShort(key(e))),el("span",{class:"c",style:`--c:var(--c-${e.category})`,title:CATN[e.category]||""}),el("span",{class:"t"},e.title),
+    el("span",{class:"d"},fmtShort(key(e))),el("span",{class:"c",style:`--c:var(--c-${safeCat(e.category)})`,title:CATN[e.category]||""}),el("span",{class:"t"},e.title),
     el("span",{class:"x"},(e.countries||[]).join(" "),e.origin==="paivittainen"?el("span",{class:"u"}," · tarkistamatta"):null)))))
 }
 
@@ -502,7 +503,7 @@ function renderThreads(){
   gs.forEach(([k,a,age])=>{
     box.append(el("div",{class:"thread"+(age>THREAD_GREY?" stale":"")},el("h3",{style:"font-size:15px"},THREADN[k]||k),el("div",{class:"eyebrow"},`${a.length} käännettä · ${fmtShort(a[0].published||a[0].date)}–${fmtShort(a[a.length-1].published||a[a.length-1].date)}`),
       age>THREAD_GREY?el("div",{class:"quiet"},`Ei uusia käänteitä ${age} päivään. Poistuu listalta, kun yli ${THREAD_HIDE} päivää.`):null,
-      el("ol",{},a.map(e=>el("li",{style:`--c:var(--c-${e.category})`},el("span",{class:"d"},fmt(e.published||e.date)+" · "+(CONFN[e.confidence]||"")),e.title)))))});
+      el("ol",{},a.map(e=>el("li",{style:`--c:var(--c-${safeCat(e.category)})`},el("span",{class:"d"},fmt(e.published||e.date)+" · "+(CONFN[e.confidence]||"")),e.title)))))});
   if(hidden)box.append(el("div",{class:"muted",style:"grid-column:1/-1;font-size:12px"},`${hidden} päättynyttä aihetta piilotettu (ei uusia käänteitä yli ${THREAD_HIDE} päivään). Tapahtumat näkyvät edelleen Tapahtumat-välilehdellä.`));
 }
 
@@ -600,7 +601,7 @@ function renderFresh(){
   else{setStatus("live",n);$("status").title=""}
 }
 function renderTabCounts(){if(!loadedOnce)return;$("tabn-tapahtumat").textContent=events.length;$("tabn-suomi").textContent=events.filter(e=>e.finland).length;$("tabn-aiheet").textContent=activeThreads||""}
-function render(){renderFresh();save();renderControls();renderSummary();renderLatest();renderReport();renderMap();renderTrend();renderLog();renderThreads();renderFinland();renderRuns();renderTabCounts();
+function render(){renderFresh();renderControls();renderSummary();renderLatest();renderReport();renderMap();renderTrend();renderLog();renderThreads();renderFinland();renderRuns();renderTabCounts();
   const s=status,ft=$("foot");
   ft.replaceChildren(
     "Tiedot perustuvat julkisiin viranomais- ja uutislähteisiin (",

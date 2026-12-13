@@ -8,7 +8,7 @@
       "WebSearch",
       "Edit(./data/**)",
       "Bash(date)",
-      "Bash(date:*)"
+      "Bash(date +%FT%T%:z)"
     ],
     "deny": [
       "Edit(./docs/**)",
