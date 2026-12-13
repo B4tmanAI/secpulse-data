@@ -69,7 +69,7 @@ header.top{display:flex;flex-wrap:wrap;gap:12px 24px;align-items:center;justify-
 .summary{display:grid;grid-template-columns:minmax(0,1.6fr) minmax(0,1fr);gap:20px}
 @media (max-width:820px){.summary{grid-template-columns:1fr}}
 .picture h2{margin-top:4px}
-.picture p{margin:8px 0 0;max-width:68ch;font-size:15px}
+.picture p{margin:8px 0 0;font-size:15px}
 .kpis{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}
 .kpi{background:var(--panel);border:1px solid var(--edge);border-radius:var(--radius);padding:14px 16px;display:grid;gap:2px;align-content:start}
 .kpi b{font-size:28px;font-weight:750;font-variant-numeric:tabular-nums;line-height:1.1;letter-spacing:-.02em}
@@ -143,7 +143,7 @@ svg text{fill:var(--muted);font-family:var(--f-mono);font-size:10px}
 @media (max-width:560px){.ev{grid-template-columns:1fr}.ev .when{display:flex;gap:10px}}
 .ev .when{font-family:var(--f-mono);font-size:12px;color:var(--muted);display:grid;gap:2px;align-content:start}
 .ev h3{font-family:var(--f-body);font-size:15px;font-weight:600;letter-spacing:-.005em}
-.ev p{margin:6px 0 0;max-width:75ch}
+.ev p{margin:6px 0 0}
 .meta{display:flex;flex-wrap:wrap;gap:4px 12px;align-items:center;margin-top:6px;font-size:12px}
 .catdot{display:inline-flex;gap:6px;align-items:center;font-weight:600}
 .catdot::before{content:"";width:8px;height:8px;border-radius:50%;background:var(--c)}
@@ -189,10 +189,10 @@ table.logtbl{border-collapse:collapse;font-size:12px;width:100%;min-width:640px}
 .src-links{padding-left:18px;margin:8px 0 14px}
 .src-links li{margin:3px 0}
 .src-sub{margin:16px 0 0;padding-top:14px;border-top:1px solid var(--edge)}
-.caveat{font-size:13px;border-left:3px solid var(--c-maahantulo);padding:8px 12px;background:var(--soft);border-radius:0 6px 6px 0;max-width:80ch;margin:0}
+.caveat{font-size:13px;border-left:3px solid var(--c-maahantulo);padding:8px 12px;background:var(--soft);border-radius:0 6px 6px 0;margin:0}
 /* weekly report */
 .rep-tools{display:flex;gap:10px;align-items:center;flex-wrap:wrap;margin:10px 0 4px}
-.rep-body{max-width:82ch;min-width:0}
+.rep-body{min-width:0}
 .rep-body .rep-title{font-size:17px;margin:14px 0 4px;text-wrap:balance}
 .rep-body h4{font-size:12px;margin:18px 0 6px;text-transform:uppercase;letter-spacing:.07em;color:var(--muted)}
 .rep-body p{margin:0;font-size:14px}
@@ -307,7 +307,7 @@ footer{font-size:12px;color:var(--muted)}
   <div class="tabpanel" id="tab-lahteet" role="tabpanel" aria-labelledby="tabbtn-lahteet" hidden>
   <section class="panel" aria-label="Tietolähteet ja menetelmät">
     <header><h2>Tietolähteet ja menetelmät</h2><span class="eyebrow">OSINT-seuranta ja varmuustasot</span></header>
-    <p style="margin-top:0;max-width:80ch">Euroopan tilannekuva on julkisiin lähteisiin perustuva OSINT-seuranta, joka päivittyy päivittäin ja tarkistetaan viikoittain maanantaisin. Ensisijaisina lähteinä käytetään virallisia viranomaistiedotteita ja toissijaisina vakiintuneita julkisen palvelun medioita ja uutistoimistoja. Syyttäjiä ei seurata erikseen (25.11.2026 alkaen).</p>
+    <p style="margin-top:0">Euroopan tilannekuva on julkisiin lähteisiin perustuva OSINT-seuranta, joka päivittyy päivittäin ja tarkistetaan viikoittain maanantaisin. Ensisijaisina lähteinä käytetään virallisia viranomaistiedotteita ja toissijaisina vakiintuneita julkisen palvelun medioita ja uutistoimistoja. Syyttäjiä ei seurata erikseen (25.11.2026 alkaen).</p>
     <ul class="src-links">
       <li><a href="https://supo.fi/uutiset" target="_blank" rel="noopener noreferrer">Supo</a>, <a href="https://raja.fi/uutiset-ja-tiedotteet" target="_blank" rel="noopener noreferrer">Rajavartiolaitos</a>, <a href="https://www.defmin.fi/ajankohtaista" target="_blank" rel="noopener noreferrer">Puolustusministeriö</a>, <a href="https://puolustusvoimat.fi/ajankohtaista" target="_blank" rel="noopener noreferrer">Puolustusvoimat</a> ja <a href="https://www.kyberturvallisuuskeskus.fi/fi/ajankohtaista" target="_blank" rel="noopener noreferrer">Kyberturvallisuuskeskus</a> — kotimaiset viranomaislähteet</li>
       <li>Eurooppalaiset turvallisuus-, puolustus- ja kyberviranomaiset (mm. <a href="https://www.pst.no/" target="_blank" rel="noopener noreferrer">PST</a>, <a href="https://sakerhetspolisen.se/" target="_blank" rel="noopener noreferrer">Säpo</a>, <a href="https://pet.dk/en" target="_blank" rel="noopener noreferrer">PET</a>, <a href="https://kapo.ee/en/" target="_blank" rel="noopener noreferrer">KAPO</a>, <a href="https://vdd.gov.lv/en" target="_blank" rel="noopener noreferrer">VDD</a>, <a href="https://www.vsd.lt/en/" target="_blank" rel="noopener noreferrer">VSD</a>, <a href="https://www.abw.gov.pl/" target="_blank" rel="noopener noreferrer">ABW</a>, <a href="https://www.verfassungsschutz.de/" target="_blank" rel="noopener noreferrer">BfV</a>, <a href="https://www.mi5.gov.uk/" target="_blank" rel="noopener noreferrer">MI5</a>, <a href="https://www.ncsc.gov.uk/" target="_blank" rel="noopener noreferrer">NCSC UK</a>, <a href="https://www.cert.se/" target="_blank" rel="noopener noreferrer">CERT-SE</a>, <a href="https://cert.pl/" target="_blank" rel="noopener noreferrer">CERT Polska</a>, <a href="https://www.cert.lv/en" target="_blank" rel="noopener noreferrer">CERT.LV</a>)</li>
@@ -317,7 +317,7 @@ footer{font-size:12px;color:var(--muted)}
     <p class="caveat">Luvut kuvaavat seurantaan saatuja avoimia lähteitä, eivät kaikkia Euroopan tapahtumia. Päivittäisen päivityksen lisäämät tapahtumat on merkitty tarkistamattomiksi maanantain viikkotarkistukseen asti.</p>
     <div class="src-sub">
       <h3 style="font-size:14px;margin-bottom:8px">Lähdekäytäntö ja tekijänoikeudet</h3>
-      <p style="margin:0;max-width:80ch;font-size:13px">Kaikki sivuston tiedot perustuvat julkisesti saatavilla oleviin viranomaistiedotteisiin ja uutislähteisiin, ja jokaisen tapahtuman yhteydessä on suora linkki alkuperäisiin lähteisiin. Tapahtumakuvaukset ovat itsenäisiä suomenkielisiä tiivistelmiä; artikkeleita tai tiedotteita ei kopioida sellaisenaan, ja tekijänoikeudet alkuperäiseen aineistoon kuuluvat kunkin lähteen julkaisijalle. Automaattinen koonti voi sisältää virheitä — tarkista tärkeät tiedot aina alkuperäislähteistä.</p>
+      <p style="margin:0;font-size:13px">Kaikki sivuston tiedot perustuvat julkisesti saatavilla oleviin viranomaistiedotteisiin ja uutislähteisiin, ja jokaisen tapahtuman yhteydessä on suora linkki alkuperäisiin lähteisiin. Tapahtumakuvaukset ovat itsenäisiä suomenkielisiä tiivistelmiä; artikkeleita tai tiedotteita ei kopioida sellaisenaan, ja tekijänoikeudet alkuperäiseen aineistoon kuuluvat kunkin lähteen julkaisijalle. Automaattinen koonti voi sisältää virheitä — tarkista tärkeät tiedot aina alkuperäislähteistä.</p>
     </div>
     <div class="src-sub">
       <h3 style="font-size:14px;margin-bottom:8px">Miten varmuustaso luetaan</h3>
