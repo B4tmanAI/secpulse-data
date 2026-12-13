@@ -1,0 +1,29 @@
+{
+  "week": 50,
+  "date": "2026-12-12",
+  "published": "2026-12-12",
+  "category": "sabotaasi",
+  "countries": [
+    "RS"
+  ],
+  "title": "Serbian räjähdetehtaan suurräjähdys: sabotaasia ei suljeta pois",
+  "summary": "Prva Iskran räjähdetehtaan räjähdyksissä Baričissa Belgradin lähellä kuoli ainakin 11 ja loukkaantui yli 1 700 ihmistä. Syy on selvittämättä; puolustusministerin mukaan mitään vaihtoehtoa, sabotaasi mukaan lukien, ei suljeta pois, ja järjestäytyneen rikollisuuden syyttäjä tutkii tapausta.",
+  "claimant": "Serbian puolustusministeri Bratislav Gašić",
+  "confidence": "epaily",
+  "attribution": "ei nimetty",
+  "sources": [
+    {
+      "t": "AP (PBS): Huge blast levels Serbian explosives factory, killing at least 11 and injuring over 1,700",
+      "u": "https://www.pbs.org/newshour/world/huge-blast-levels-serbian-explosives-factory-killing-at-least-11-and-injuring-over-1700",
+      "d": "2026-12-12"
+    },
+    {
+      "t": "France 24 (AFP, Reuters): What we know: The Serbian factory blast devastating an entire town",
+      "u": "https://www.france24.com/en/europe/20261212-what-we-know-the-serbian-factory-blast-devastating-an-entire-town",
+      "d": "2026-12-12"
+    }
+  ],
+  "finland": false,
+  "thread": null,
+  "origin": "paivittainen"
+}

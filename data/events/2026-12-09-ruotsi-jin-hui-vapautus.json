@@ -1,0 +1,24 @@
+{
+  "week": 50,
+  "date": "2026-12-09",
+  "published": "2026-12-09",
+  "category": "painostus",
+  "countries": [
+    "SE"
+  ],
+  "title": "Ruotsi salli toukokuussa pysäytetyn tankkeri Jin Huin lähteä",
+  "summary": "Transportstyrelsen kumosi Trelleborgin eteläpuolella ankkurissa olleen Jin Huin käyttökiellon, kun alus oli vaihtanut Kamerunin lippuun. Rannikkovartiosto nousi alukselle 3.5. väärän lipun epäilyn vuoksi; päällikköön kohdistuneista epäilyistä on sittemmin luovuttu.",
+  "claimant": "Ruotsin rannikkovartiosto",
+  "confidence": "viranomainen",
+  "attribution": "ei nimetty",
+  "sources": [
+    {
+      "t": "Kustbevakningen: Tankfartyget Jin Hui får lämna Sverige",
+      "u": "https://www.kustbevakningen.se/aktuellt/nyheter/tankfartyget-jin-hui-far-lamna-sverige/",
+      "d": "2026-12-09"
+    }
+  ],
+  "finland": false,
+  "thread": null,
+  "origin": "paivittainen"
+}

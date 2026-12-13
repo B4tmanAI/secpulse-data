@@ -1,0 +1,24 @@
+{
+  "week": 50,
+  "date": "2026-12-09",
+  "published": "2026-12-09",
+  "category": "sabotaasi",
+  "countries": [
+    "GB"
+  ],
+  "title": "RAF Fairfordin tutkinta: neljää miestä ei enää epäillä, kahta syytetään",
+  "summary": "Britannian terrorismipoliisi lopettaa toimet neljää syyskuussa lentotukikohdan lähellä kiinni otettua miestä vastaan; kaksi muuta on yhä takuita vastaan vapaana. Kansallisen turvallisuuden lain nojalla jo syytetyt kaksi miestä tulevat oikeuteen 16.4.2027, ja poliisin mukaan epäilyihin liittyvä valtio on Iran.",
+  "claimant": "Counter Terrorism Policing",
+  "confidence": "viranomainen",
+  "attribution": "Iran",
+  "sources": [
+    {
+      "t": "Counter Terrorism Policing: Update on RAF Fairford investigation",
+      "u": "https://www.counterterrorism.police.uk/news/raf-fairford-investigation/",
+      "d": "2026-12-09"
+    }
+  ],
+  "finland": false,
+  "thread": null,
+  "origin": "paivittainen"
+}

@@ -26,13 +26,13 @@
     "vdd": "luettu",
     "vsd": "ei_pvm"
   },
-  "coverageNote": "12.12. ilta: Pi-keräimen 5.41 lukemat syötteet käyty läpi (Europol ilman päivämääriä); B-lähteet käyty uudelleen hauilla.",
+  "coverageNote": "13.12.: Pi-keräimen 5.42 lukemat syötteet tarkistettu (Europol ilman päivämääriä); B-lähteet käyty hauilla.",
   "end": "2026-12-13",
   "finlandNotes": [],
   "partial": true,
-  "picture": "Viikko kesken, tarkistamatta. Kannassa on muun muassa PST:n uusi sabotaasinvastainen yksikkö ja varoitus Norjan sabotaasiuhasta, Britannian Iran-vakoilusyyte ja ministerin Iran-kyberattribuutio, Puolustusvoimien Suomenlahden rajoitusalue, VDD:n GRU-vakoilusyytepyyntö, Ruotsin HAYI-syyte, Proxy Break -operaation kiinniotot Puolassa sekä Romanian sabotaasitutkinnan uusi kiinniotto.",
+  "picture": "Viikko kesken, tarkistamatta. Kannassa on muun muassa PST:n uusi sabotaasinvastainen yksikkö ja varoitus Norjan sabotaasiuhasta, Britannian Iran-vakoilusyyte ja ministerin Iran-kyberattribuutio, Puolustusvoimien Suomenlahden rajoitusalue, VDD:n GRU-vakoilusyytepyyntö, Ruotsin HAYI-syyte, Proxy Break -operaation kiinniotot Puolassa, Romanian sabotaasitutkinnan uusi kiinniotto sekä Serbian räjähdetehtaan suurräjähdys, jossa sabotaasia ei ole suljettu pois.",
   "start": "2026-12-07",
-  "updatedAt": "2026-12-12T20:35:11+02:00",
+  "updatedAt": "2026-12-13T06:05:08+02:00",
   "week": 50,
   "year": 2026
 }
