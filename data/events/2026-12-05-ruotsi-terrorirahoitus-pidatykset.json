@@ -8,9 +8,14 @@
   ],
   "date": "2026-12-05",
   "finland": false,
-  "origin": "paivittainen",
+  "origin": "viikkokatsaus",
   "published": "2026-12-07",
   "sources": [
+    {
+      "d": "2026-12-07",
+      "t": "Säkerhetspolisen: Insatser mot misstänkt terrorfinansiering",
+      "u": "https://www.sakerhetspolisen.se/ovriga-sidor/nyheter/nyheter/2026-12-07-insatser-mot-misstankt-terrorfinansiering.html"
+    },
     {
       "d": "2026-12-07",
       "t": "SVT: Tre gripna misstänkta för terrorfinansiering",
@@ -22,7 +27,7 @@
       "u": "https://swedenherald.com/article/three-arrested-for-suspected-terrorist-financing"
     }
   ],
-  "summary": "Säpon mukaan kolme ihmistä otettiin lauantaina kahdessa erillisessä operaatiossa Keski-Ruotsissa kiinni epäiltynä islamistisen terrorismin rahoittamisesta. Yksi on sittemmin vapautettu, mutta häntä epäillään edelleen.",
+  "summary": "Säpon mukaan kolme ihmistä otettiin lauantaina kahdessa erillisessä operaatiossa Keski-Ruotsissa kiinni epäiltynä islamistisen terrorismin rahoittamisesta. Yksi on sittemmin vapautettu, mutta häntä epäillään edelleen; SVT:n mukaan kaksi muuta vangittiin 8.12., ja toisen puolustajan mukaan tämä kiistää rikokset.",
   "thread": null,
   "title": "Säpo: kolme otettu kiinni epäiltynä islamistisen terrorismin rahoittamisesta",
   "week": 50

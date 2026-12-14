@@ -7,7 +7,7 @@
     "RS"
   ],
   "title": "Serbian räjähdetehtaan suurräjähdys: sabotaasia ei suljeta pois",
-  "summary": "Prva Iskran räjähdetehtaan räjähdyksissä Baričissa Belgradin lähellä kuoli ainakin 11 ja loukkaantui yli 1 700 ihmistä. Syy on selvittämättä; puolustusministerin mukaan mitään vaihtoehtoa, sabotaasi mukaan lukien, ei suljeta pois, ja järjestäytyneen rikollisuuden syyttäjä tutkii tapausta.",
+  "summary": "Prva Iskran räjähdetehtaan räjähdyksissä Baričissa Belgradin lähellä kuoli lähteestä riippuen ainakin 13–14 (aluksi ilmoitettiin 11) ja loukkaantui yli 1 700 ihmistä. Syy on selvittämättä; puolustusministerin mukaan sabotaasia ei suljeta pois, ja järjestäytyneen rikollisuuden syyttäjä tutkii tapausta. SVT:n mukaan Venäjän osallisuudesta on spekuloitu, mutta näyttöä siitä ei ole.",
   "claimant": "Serbian puolustusministeri Bratislav Gašić",
   "confidence": "epaily",
   "attribution": "ei nimetty",
@@ -21,9 +21,14 @@
       "t": "France 24 (AFP, Reuters): What we know: The Serbian factory blast devastating an entire town",
       "u": "https://www.france24.com/en/europe/20261212-what-we-know-the-serbian-factory-blast-devastating-an-entire-town",
       "d": "2026-12-12"
+    },
+    {
+      "t": "SVT: NYT: Serbisk krigsmateriel har sålts vidare till Ukraina",
+      "u": "https://www.svt.se/nyheter/utrikes/nyt-serbisk-krigsmateriel-har-salts-vidare-till-ukraina",
+      "d": "2026-12-13"
     }
   ],
   "finland": false,
   "thread": null,
-  "origin": "paivittainen"
+  "origin": "viikkokatsaus"
 }

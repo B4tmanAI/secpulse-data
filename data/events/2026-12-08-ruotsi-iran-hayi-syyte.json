@@ -9,9 +9,14 @@
   ],
   "date": "2026-12-08",
   "finland": false,
-  "origin": "paivittainen",
+  "origin": "viikkokatsaus",
   "published": "2026-12-08",
   "sources": [
+    {
+      "d": "2026-12-08",
+      "t": "Säkerhetspolisen: One individual charged with terrorist crime",
+      "u": "https://www.sakerhetspolisen.se/ovriga-sidor/other-languages/english-engelska/press-room/news/news/2026-12-08-one-individual-charged-with-terrorist-crime.html"
+    },
     {
       "d": "2026-12-08",
       "t": "AFP (Times of Israel): Iraqi charged with plotting synagogue attacks in Germany and Sweden",

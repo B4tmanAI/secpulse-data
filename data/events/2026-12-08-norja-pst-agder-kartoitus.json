@@ -8,21 +8,21 @@
   ],
   "date": "2026-12-08",
   "finland": false,
-  "origin": "paivittainen",
+  "origin": "viikkokatsaus",
   "published": "2026-12-08",
   "sources": [
     {
       "d": "2026-12-08",
-      "t": "Fædrelandsvennen: Avdekket russisk spionasje i Agder",
-      "u": "https://www.fvn.no/nyheter/lokalt/n/0vKo3o/avdekket-russisk-spionasje-i-agder-frykter-sabotasjeaksjoner"
+      "t": "NRK: PST har avdekket russisk spionasje i Agder",
+      "u": "https://www.nrk.no/sorlandet/pst-har-avdekket-russisk-spionasje-i-agder-1.18094913"
     },
     {
-      "d": "2026-12-09",
-      "t": "Agder Press: Avdekket russisk spionasje i Agder",
-      "u": "https://apress.no/avdekket-russisk-spionasje-i-agder/"
+      "d": "2026-12-08",
+      "t": "Fædrelandsvennen: Avdekket russisk spionasje i Agder",
+      "u": "https://www.fvn.no/nyheter/lokalt/n/0vKo3o/avdekket-russisk-spionasje-i-agder-frykter-sabotasjeaksjoner"
     }
   ],
-  "summary": "Norjan suojelupoliisi PST vahvisti, että Venäjän tiedusteluun kytkeytyneet henkilöt ovat kartoittaneet kohteita Agderin alueella Etelä-Norjassa. Agder Pressin mukaan PST:n aluepäällikkö arvioi, että Norjassa on syytä odottaa sabotaasia, mahdollisina kohteina muun muassa puolustusteollisuus ja yhteiskunnan kriittiset toiminnot.",
+  "summary": "Norjan suojelupoliisi PST vahvisti, että Venäjän tiedusteluun kytkeytyneet henkilöt ovat kartoittaneet kohteita Agderin alueella Etelä-Norjassa. NRK:n mukaan PST:n aluepäällikkö arvioi, että Norjassa on syytä odottaa sabotaasia lähivuosina; alttiimpia ovat puolustusalan yritykset ja kriittinen infrastruktuuri, Agderissa mahdollisesti myös energiayhtiöt.",
   "thread": null,
   "title": "PST: Venäjän tiedustelu on kartoittanut kohteita Agderissa",
   "week": 50

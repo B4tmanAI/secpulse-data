@@ -8,9 +8,14 @@
   ],
   "date": "2026-12-11",
   "finland": true,
-  "origin": "paivittainen",
+  "origin": "viikkokatsaus",
   "published": "2026-12-11",
   "sources": [
+    {
+      "d": "2026-12-11",
+      "t": "Yle: Puolustusvoimat rajoittaa jälleen ilmailua ja merialuetta itäisellä Suomenlahdella",
+      "u": "https://yle.fi/a/74-20261833"
+    },
     {
       "d": "2026-12-11",
       "t": "Yle News: Finland again restricts sea and airspace in eastern Gulf",

@@ -8,13 +8,18 @@
   ],
   "date": "2026-12-08",
   "finland": false,
-  "origin": "paivittainen",
+  "origin": "viikkokatsaus",
   "published": "2026-12-08",
   "sources": [
     {
       "d": "2026-12-08",
       "t": "ERR News: KAPO: Russia wants to intimidate Estonian society with Threod Systems info op",
       "u": "https://news.err.ee/1610219134/kapo-russia-wants-to-intimidate-estonian-society-with-threod-systems-info-op"
+    },
+    {
+      "d": "2026-12-09",
+      "t": "Postimees: Связанная с российскими спецслужбами группировка взяла ответственность за атаку на Threod",
+      "u": "https://rus.postimees.ee/8598105/svyazannaya-s-rossiyskimi-specsluzhbami-gruppirovka-vzyala-otvetstvennost-za-ataku-na-threod"
     }
   ],
   "summary": "GCAW1984-niminen ryhmä ilmoitti virolaismedialle olleensa Threod Systemsiin kohdistuneiden iskujen takana ja uhkasi jatkaa, ellei yhtiö lopeta toimintaansa. KAPOn mukaan ryhmä on kytköksissä Venäjän erikoispalveluihin ja yrittää pelotella ja jakaa Viron yhteiskuntaa; KAPO ei pidä uhkausta todellisena.",

@@ -8,11 +8,21 @@
     "LV"
   ],
   "title": "Liettua pysäytti kuorma-auton, jossa oli 120 Latviasta kuljetettua siirtolaista",
-  "summary": "Liettuan poliisi ja rajavartijat pysäyttivät Pasvalysin piirissä kuorma-auton, jossa oli 120 Latvian turvapaikanhakijakeskuksista lähtenyttä ihmistä; laittomasta kuljettamisesta aloitettiin esitutkinta. LRT:n mukaan reitin kautta kulkevat tulevat yleensä ensin Latviaan laittomasti Valko-Venäjältä, mutta näiden 120:n reittiä sieltä ei ole kerrottu.",
+  "summary": "Liettuan poliisi ja rajavartijat pysäyttivät Pasvalysin piirissä kuorma-auton, jossa oli 120 Latvian turvapaikanhakijakeskuksista lähtenyttä ihmistä; laittomasta kuljettamisesta aloitettiin esitutkinta ja serbialainen kuljettaja otettiin kiinni. Rajavartiolaitoksen mukaan siirtolaiset palautettiin Latviaan samana iltana. LRT:n mukaan reitin kautta kulkevat tulevat yleensä ensin Latviaan laittomasti Valko-Venäjältä, mutta näiden 120:n reittiä sieltä ei ole kerrottu.",
   "claimant": "Liettuan sisäministeri ja rajavartiolaitos VSAT",
   "confidence": "viranomainen",
   "attribution": "ei nimetty",
   "sources": [
+    {
+      "t": "VSAT: Pasvalio rajone sulaikyta 120 iš Latvijos gabentų migrantų",
+      "u": "https://vsat.lrv.lt/lt/naujienos/pasvalio-rajone-sulaikyta-120-is-latvijos-gabentu-migrantu-video-foto-8Nh/",
+      "d": "2026-12-09"
+    },
+    {
+      "t": "VSAT: Pasvalio rajone sulaikytus 120 migrantų Lietuvos pasieniečiai grąžino Latvijai",
+      "u": "https://vsat.lrv.lt/lt/naujienos/pasvalio-rajone-sulaikytus-120-migrantu-lietuvos-pasienieciai-grazino-latvijai-RTU/",
+      "d": "2026-12-10"
+    },
     {
       "t": "LRT: Lithuanian authorities stop 120 migrants packed into truck from Latvia",
       "u": "https://www.lrt.lt/en/news-in-english/19/3139276/lithuanian-authorities-stop-120-migrants-packed-into-truck-from-latvia",
@@ -26,5 +36,5 @@
   ],
   "finland": false,
   "thread": null,
-  "origin": "paivittainen"
+  "origin": "viikkokatsaus"
 }
