@@ -1,0 +1,32 @@
+{
+  "week": 50,
+  "date": "2026-12-12",
+  "published": "2026-12-13",
+  "category": "sabotaasi",
+  "countries": ["DE", "NL"],
+  "title": "Sabotaasiepäily uudella Hollannin ja Saksan välisellä junayhteydellä",
+  "summary": "Saksan poliisin mukaan tuntemattomat tekijät tunkeutuivat 10.–12. joulukuuta kolmeen radanvarren laitekoppiin Neuenhausin ja Coevordenin välisellä rataosalla ja poistivat teknisiä osia, mikä häiritsi radioyhteyksiä ja viivästytti junia juuri avatulla yhteydellä. Poliisi arvioi teon tahalliseksi ja tutkii muun muassa epäiltyä rautatieliikenteen vaarantamista.",
+  "claimant": "Saksan poliisi (Polizeiinspektion Emsland/Grafschaft Bentheim)",
+  "confidence": "viranomainen",
+  "attribution": "ei nimetty",
+  "sources": [
+    {
+      "t": "Polizeiinspektion Emsland/Grafschaft Bentheim: Neuenhaus / Emlichheim – Manipulationen an Bahnanlagen",
+      "u": "https://www.presseportal.de/blaulicht/pm/104234/6409115",
+      "d": "2026-12-13"
+    },
+    {
+      "t": "NOS: Duitse politie onderzoekt sabotage bij nieuwe Nederlands-Duitse treinverbinding",
+      "u": "https://nos.nl/artikel/2643607-duitse-politie-onderzoekt-sabotage-bij-nieuwe-nederlands-duitse-treinverbinding",
+      "d": "2026-12-13"
+    },
+    {
+      "t": "Yle: Saksan poliisi tutkii sabotaasiepäilyä uudella Hollannin ja Saksan välisellä junayhteydellä",
+      "u": "https://yle.fi/a/74-20262151",
+      "d": "2026-12-13"
+    }
+  ],
+  "finland": false,
+  "thread": null,
+  "origin": "paivittainen"
+}

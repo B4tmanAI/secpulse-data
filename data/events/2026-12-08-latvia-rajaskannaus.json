@@ -1,0 +1,27 @@
+{
+  "week": 50,
+  "date": "2026-12-08",
+  "published": "2026-12-08",
+  "category": "maahantulo",
+  "countries": ["LV"],
+  "title": "Latvia määräsi kaikki Venäjältä saapuvat ajoneuvot skannattaviksi",
+  "summary": "Latvian hallitus päätti tiukentaa Venäjän-rajan valvontaa: kaikki maahan saapuvat ajoneuvot on skannattava, ja rajanylityspaikan toiminta voidaan tarvittaessa keskeyttää. Sisäministeriö perustelee toimia alueen turvallisuustilanteella, hybridiuhilla ja Viron päätöksellä sulkea maantieliikenne Venäjän-rajallaan.",
+  "claimant": "Latvian sisäministeriö",
+  "confidence": "viranomainen",
+  "attribution": "ei nimetty",
+  "sources": [
+    {
+      "t": "Latvian sisäministeriö: Uz Latvijas–Krievijas robežas pastiprina robežkontroli, ieviešot visu iebraucošo transportlīdzekļu skenēšanu",
+      "u": "https://www.iem.gov.lv/lv/robeza1211",
+      "d": "2026-12-11"
+    },
+    {
+      "t": "LSM: Latvia to check all vehicles entering from Russia",
+      "u": "https://eng.lsm.lv/article/economy/transport/09.12.2026-latvia-to-check-all-vehicles-entering-from-russia.a675325/",
+      "d": "2026-12-09"
+    }
+  ],
+  "finland": false,
+  "thread": "latvian-raja",
+  "origin": "paivittainen"
+}
