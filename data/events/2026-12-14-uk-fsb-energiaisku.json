@@ -1,0 +1,30 @@
+{
+  "week": 51,
+  "date": "2026-12-14",
+  "published": "2026-12-14",
+  "category": "kyber",
+  "countries": [
+    "GB",
+    "PL"
+  ],
+  "title": "Britannia: Venäjän FSB iski kesäkuussa energiasektorin kohteeseen",
+  "summary": "Britannian hallituksen mukaan FSB:n 16. keskus teki lähes varmasti kesäkuussa 2026 kyberhyökkäyksen brittiläiseen energiasektorin kohteeseen; vaikutus jäi rajalliseksi eikä energiansaanti vaarantunut. Britannia asetti yksikölle pakotteet ja kertoi yhdessä Puolan kanssa, että sama yksikkö oli Puolan sähköverkkoon joulukuussa 2025 kohdistuneen iskun takana; Venäjän Lontoon-suurlähetystö kiisti väitteet.",
+  "claimant": "Britannian hallitus (tiedusteluyhteisön arvio)",
+  "confidence": "viranomainen",
+  "attribution": "Venäjä",
+  "sources": [
+    {
+      "t": "GOV.UK: UK sanctions Russian spies behind cyber-attack on Britain",
+      "u": "https://www.gov.uk/government/news/uk-sanctions-russian-spies-behind-cyber-attack-on-britain",
+      "d": "2026-12-14"
+    },
+    {
+      "t": "The Record: UK blames Russia's FSB for cyberattack on energy sector, sanctions spy unit",
+      "u": "https://therecord.media/uk-blames-fsb-for-energy-cyberattack",
+      "d": "2026-12-14"
+    }
+  ],
+  "finland": false,
+  "thread": null,
+  "origin": "paivittainen"
+}

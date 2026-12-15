@@ -4,8 +4,8 @@
   "start": "2026-12-14",
   "end": "2026-12-20",
   "partial": true,
-  "updatedAt": "2026-12-14T06:03:46+02:00",
-  "picture": "Viikko kesken, tarkistamatta. Kuluvalta viikolta ei ole vielä kirjattu tapahtumia.",
+  "updatedAt": "2026-12-15T06:04:47+02:00",
+  "picture": "Viikko kesken, tarkistamatta. Britannia nimesi Venäjän FSB:n energiasektoriinsa kohdistuneen kyberiskun tekijäksi, ja EU tuomitsi Venäjän hybridikampanjan sekä asetti uusia pakotteita informaatiovaikuttamisesta. Britannian puolustusvoimain komentaja arvioi Venäjän sotakynnyksen alittavan paineen kovenevan.",
   "finlandNotes": [],
   "coverage": {
     "supo": "luettu",
@@ -34,5 +34,5 @@
     "europol": "ei_pvm",
     "consilium": "luettu"
   },
-  "coverageNote": "14.12.: Viralliset viranomaislähteet tarkistettu (Europol ilman julkaisupäivämääriä); muut viranomaislähteet käyty läpi verkkohakujen kautta."
+  "coverageNote": "15.12.: Viralliset viranomaislähteet tarkistettu (Europol ilman julkaisupäivämääriä); muut viranomaislähteet käyty läpi verkkohakujen ja uutislähteiden kautta."
 }

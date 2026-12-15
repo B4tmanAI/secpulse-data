@@ -1,0 +1,24 @@
+{
+  "week": 51,
+  "date": "2026-12-14",
+  "published": "2026-12-14",
+  "category": "painostus",
+  "countries": [
+    "GB"
+  ],
+  "title": "Britannian puolustusvoimain komentaja: Venäjän paine Natoa vastaan kovenee",
+  "summary": "Komentaja Richard Knighton kertoi vuosittaisessa RUSI-puheessaan tiedusteluarviosta, jonka mukaan Putin todennäköisesti lisää vuonna 2027 entistä aggressiivisempaa sotakynnyksen alittavaa toimintaa Nato-maita vastaan. Arvion mukaan Venäjä ei kuitenkaan lähes varmasti halua sotaa Naton kanssa.",
+  "claimant": "Britannian puolustusvoimain komentaja",
+  "confidence": "viranomainen",
+  "attribution": "Venäjä",
+  "sources": [
+    {
+      "t": "GOV.UK: CDS RUSI Lecture: Establishing reality and offering hope",
+      "u": "https://www.gov.uk/government/speeches/cds-rusi-lecture-establishing-reality-and-offering-hope",
+      "d": "2026-12-14"
+    }
+  ],
+  "finland": false,
+  "thread": null,
+  "origin": "paivittainen"
+}

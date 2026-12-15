@@ -1,0 +1,24 @@
+{
+  "week": 51,
+  "date": "2026-12-14",
+  "published": "2026-12-14",
+  "category": "painostus",
+  "countries": [
+    "EU"
+  ],
+  "title": "EU tuomitsi Venäjän kiihtyvän hybridikampanjan",
+  "summary": "EU:n korkean edustajan lausuman mukaan muun muassa Leipzigin lentoaseman drooni-iskuyritys, Milremin tuhopoltto, Brașovin sabotaasi ja Puolan ilmatilaloukkaukset muodostavat selvän vihamielisen toiminnan kuvion, ja asianomaisten maiden viranomaiset ovat liittäneet ne Venäjään. EU lupasi lisätä toimia varjolaivastoa vastaan ja vahvistaa kriittisen infrastruktuurin suojaa.",
+  "claimant": "EU:n korkea edustaja",
+  "confidence": "poliittinen",
+  "attribution": "Venäjä",
+  "sources": [
+    {
+      "t": "EEAS: Statement by the High Representative on behalf of the EU on Russia's intensifying hybrid activity against the EU and its Member States",
+      "u": "https://www.eeas.europa.eu/delegations/ukraine/statement-high-representative-behalf-eu-russias-intensifying-hybrid-activity-against-eu-and-its_en",
+      "d": "2026-12-14"
+    }
+  ],
+  "finland": false,
+  "thread": "eu-hybridipakotteet",
+  "origin": "paivittainen"
+}

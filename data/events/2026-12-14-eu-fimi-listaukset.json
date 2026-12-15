@@ -1,0 +1,29 @@
+{
+  "week": 51,
+  "date": "2026-12-14",
+  "published": "2026-12-14",
+  "category": "informaatio",
+  "countries": [
+    "EU"
+  ],
+  "title": "EU pakotti Kirijenkon ja kymmenen muuta informaatiovaikuttamisesta",
+  "summary": "EU:n neuvosto asetti pakotteet kahdeksalle henkilölle ja kolmelle taholle, muun muassa presidentinhallinnon varapäällikkö Sergei Kirijenkolle, Readovka-medialle ja Cats Who Play -pelistudiolle. Perusteena on informaatiovaikuttaminen EU:ta, sen jäsenmaita, Armeniaa ja Moldovaa vastaan.",
+  "claimant": "EU:n neuvosto",
+  "confidence": "viranomainen",
+  "attribution": "Venäjä",
+  "sources": [
+    {
+      "t": "EEAS: Russian hybrid threats: EU lists eight individuals and three entities over information manipulation and interference",
+      "u": "https://www.eeas.europa.eu/delegations/moldova/russian-hybrid-threats-eu-lists-eight-individuals-and-three-entities-over-information-manipulation_en",
+      "d": "2026-12-14"
+    },
+    {
+      "t": "Kyiv Independent: EU sanctions Putin's deputy chief of staff in latest Russian hybrid operations crackdown",
+      "u": "https://kyivindependent.com/eu-sanctions-putins-deputy-chief-of-staff-in-latest-russian-hybrid-operations-crackdown/",
+      "d": "2026-12-14"
+    }
+  ],
+  "finland": false,
+  "thread": "eu-hybridipakotteet",
+  "origin": "paivittainen"
+}
