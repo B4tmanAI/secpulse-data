@@ -336,7 +336,7 @@ const CONFN=Object.fromEntries(CONF);
 const safeConf=c=>Object.prototype.hasOwnProperty.call(CONFN,c)?c:"epaily";
 const TILES=[["NO",3,0],["SE",4,0],["FI",5,0],["DK",3,1],["EE",5,1],["IE",0,2],["GB",1,2],["NL",2,2],["DE",3,2],["PL",4,2],["LV",5,2],["BE",2,3],["CZ",3,3],["SK",4,3],["LT",5,3],["FR",1,4],["LU",2,4],["AT",3,4],["HU",4,4],["RO",5,4],["ES",0,5],["IT",3,5],["BG",5,5]];
 const CN={FI:"Suomi",SE:"Ruotsi",NO:"Norja",DK:"Tanska",EE:"Viro",LV:"Latvia",LT:"Liettua",PL:"Puola",DE:"Saksa",GB:"Iso-Britannia",IE:"Irlanti",NL:"Alankomaat",BE:"Belgia",LU:"Luxemburg",FR:"Ranska",IT:"Italia",RO:"Romania",BG:"Bulgaria",CZ:"Tšekki",SK:"Slovakia",AT:"Itävalta",HU:"Unkari",ES:"Espanja",EU:"EU / useita maita",BY:"Valko-Venäjä",RS:"Serbia",RU:"Venäjä",UA:"Ukraina",US:"Yhdysvallat"};
-const THREADN={"kylmalaitteet":"Kylmälaiteiskut","starlink":"Starlink-iskut","pommiuhkaukset":"Pommiuhkaukset","mustameri":"Mustameren drooni-iskut","baltia-droonit":"Droonit Baltiassa","latvian-raja":"Latvian itäraja","viron-raja":"Viro ja Venäjän raja","brasov":"Brașovin sabotaasiverkosto","tusk-isku":"Iskusuunnitelma Tuskia vastaan","suomenlahti-droonit":"Droonit Suomenlahdella"};
+const THREADN=Object.assign(Object.create(null),{"kylmalaitteet":"Kylmälaiteiskut","starlink":"Starlink-iskut","pommiuhkaukset":"Pommiuhkaukset","mustameri":"Mustameren drooni-iskut","baltia-droonit":"Droonit Baltiassa","latvian-raja":"Latvian itäraja","viron-raja":"Viro ja Venäjän raja","brasov":"Brașovin sabotaasiverkosto","tusk-isku":"Iskusuunnitelma Tuskia vastaan","suomenlahti-droonit":"Droonit Suomenlahdella"});
 
 let events=[], weeks=[], status=null, runsData=null, loadedOnce=false, activeThreads=0;
 const PAGE=25;
@@ -393,7 +393,7 @@ function renderSummary(){
 }
 
 function renderMap(){
-  const list=filtered({base:true});const cnt={};list.forEach(e=>(e.countries||[]).forEach(c=>cnt[c]=(cnt[c]||0)+1));
+  const list=filtered({base:true});const cnt=Object.create(null);list.forEach(e=>(e.countries||[]).forEach(c=>{if(c!=="__proto__"&&c!=="constructor"&&c!=="prototype")cnt[c]=(cnt[c]||0)+1}));
   const max=Math.max(1,...TILES.map(t=>cnt[t[0]]||0));
   const box=$("tiles");box.innerHTML="";
   for(let r=0;r<6;r++)for(let c=0;c<7;c++){const t=TILES.find(x=>x[1]===c&&x[2]===r);
@@ -420,7 +420,7 @@ function renderTrend(){
     const tot=acc;s+=`<text x="${x(i)}" y="${y(tot)-4}" text-anchor="middle" style="fill:var(--ink)">${tot}</text><text x="${x(i)}" y="${H-8}" text-anchor="middle"${wk===d.w?' style="fill:var(--ink);font-weight:600"':""}>vk ${d.w}${weeks.some(x=>x.week===d.w&&!x.partial)?"":"*"}</text>`});
   s+=`</svg>`;$("trend").innerHTML=s;
   const lg=el("div",{class:"legend"},CATS.map(([k,n])=>el("span",{},el("i",{class:"cs",style:`background:var(--c-${k});width:10px;height:10px`})," "+n)));if(ws.some(w=>!weeks.some(x=>x.week===w&&!x.partial)))lg.append(el("span",{},"* kesken, tarkistamatta"));$("trend").append(lg);
-  const list=filtered({base:true});const by={};list.forEach(e=>{const a=e.attribution||"ei nimetty";by[a]=(by[a]||0)+1});
+  const list=filtered({base:true});const by=Object.create(null);list.forEach(e=>{const a=e.attribution||"ei nimetty";if(a!=="__proto__"&&a!=="constructor"&&a!=="prototype")by[a]=(by[a]||0)+1});
   const rows=Object.entries(by).sort((a,b)=>b[1]-a[1]);const m=Math.max(1,...rows.map(r=>r[1]));
   const at=$("attr");at.innerHTML="";at.append(el("div",{class:"eyebrow"},"Nimetty tekijä"+(wk==null?" · kaikki viikot":` · viikko ${wk}`)));
   rows.forEach(([a,n])=>at.append(el("div",{class:"attr-row"},el("span",{},a),el("div",{class:"bar"},el("i",{style:`width:${n/m*100}%;${a==="ei nimetty"?"background:var(--k-epaily)":""}`})),el("span",{class:"mono"},n))));
@@ -456,7 +456,7 @@ function renderLog(){
   $("logCount").textContent=`${list.length} tapahtumaa`+(list.length>st.logLimit?` · näytetään ${st.logLimit}`:"");
   const log=$("log");log.innerHTML="";
   if(!list.length){log.append(el("div",{class:"empty-state"},events.length?"Ei tapahtumia näillä suodattimilla.":"Tapahtumia ei vielä ole."));return}
-  const per={};list.forEach(e=>{const q=wkKey(e);per[q]=(per[q]||0)+1});
+  const per=Object.create(null);list.forEach(e=>{const q=wkKey(e);per[q]=(per[q]||0)+1});
   let cur=null;list.slice(0,st.logLimit).forEach(e=>{const q=wkKey(e);if(q!==cur){cur=q;log.append(weekHead(wkOf(e),per[q]))}log.append(evCard(e,true))});
   const rest=list.length-st.logLimit;
   if(rest>0)log.append(el("button",{class:"more",type:"button",onclick:()=>{st.logLimit+=PAGE;renderLog()}},`Näytä lisää (${Math.min(PAGE,rest)}) · ${rest} jäljellä`));
@@ -474,8 +474,8 @@ function renderLatest(){
 const THREAD_GREY=30,THREAD_HIDE=60;
 function daysSince(d){const t=Date.parse((d||"").slice(0,10)+"T12:00:00Z");return isNaN(t)?0:Math.floor((Date.now()-t)/864e5)}
 function renderThreads(){
-  const box=$("threads");box.innerHTML="";const groups={};
-  filtered({ignoreWeek:true,base:true}).forEach(e=>{if(e.thread)(groups[e.thread]=groups[e.thread]||[]).push(e)});
+  const box=$("threads");box.innerHTML="";const groups=Object.create(null);
+  filtered({ignoreWeek:true,base:true}).forEach(e=>{if(e.thread&&e.thread!=="__proto__"&&e.thread!=="constructor"&&e.thread!=="prototype")(groups[e.thread]=groups[e.thread]||[]).push(e)});
   let hidden=0;const gs=[];
   Object.entries(groups).filter(([,a])=>a.length>1).forEach(([k,a])=>{
     a.sort((x,y)=>(x.published||x.date).localeCompare(y.published||y.date));
@@ -622,7 +622,7 @@ async function load(){
     weeks=(Array.isArray(d.weeks)?d.weeks:[]).filter(w=>w&&w.week);
     status=(d.meta&&d.meta.status)||null;
     const it=d.meta&&d.meta.threads&&d.meta.threads.items;
-    if(it)Object.entries(it).forEach(([k,v])=>{if(v&&typeof v.name==="string"&&v.name)THREADN[k]=v.name});
+    if(it)Object.entries(it).forEach(([k,v])=>{if(k!=="__proto__"&&k!=="constructor"&&k!=="prototype"&&v&&typeof v.name==="string"&&v.name)THREADN[k]=v.name});
   }
   if(runsRes.status==="fulfilled")runsData=runsRes.value;
   if(dataRes.status==="rejected"&&!loadedOnce){

@@ -13,7 +13,7 @@
     "vdd": "ei_pvm",
     "vsd": "ei_pvm"
   },
-  "coverageNote": "Supon, Rajavartiolaitoksen, KAPOn, VDD:n, VSD:n, FE:n ja Säpon tuoreita tiedotteita ei saatu luettua (sivu ilman päivämääriä, tyhjä tai client error). Informaatio- ja kybervaikuttamisesta ei löytynyt vahvistettuja kohtia.",
+  "coverageNote": "Supon, Rajavartiolaitoksen, KAPOn, VDD:n, VSD:n, FE:n ja Säpon tuoreita tiedotteita ei saatu luettua (sivu ilman päivämääriä, tyhjä tai ei avautunut). Informaatio- ja kybervaikuttamisesta ei löytynyt vahvistettuja kohtia.",
   "end": "2026-11-01",
   "finlandNotes": [
     {

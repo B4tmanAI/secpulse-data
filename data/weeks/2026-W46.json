@@ -13,7 +13,7 @@
     "vdd": "ei_pvm",
     "vsd": "estetty"
   },
-  "coverageNote": "Päivätyt tiedotteet saatiin vain ABW:ltä. Supo, Rajavartiolaitos, Puolustusvoimat ja VSD estivät haun, PET ja PST antoivat client errorin, BfV kielsi automaattisen haun. Välineellistetystä maahantulosta ei löytynyt vahvistettuja kohtia.",
+  "coverageNote": "Päivätyt tiedotteet saatiin vain ABW:ltä. Supo, Rajavartiolaitos, Puolustusvoimat ja VSD estivät haun, PET ja PST eivät avautuneet, BfV kielsi automaattisen haun. Välineellistetystä maahantulosta ei löytynyt vahvistettuja kohtia.",
   "end": "2026-11-15",
   "finlandNotes": [
     {

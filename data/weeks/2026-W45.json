@@ -13,12 +13,12 @@
     "vdd": "ei_pvm",
     "vsd": "ei_pvm"
   },
-  "coverageNote": "Supon, Rajavartiolaitoksen ja PET:n sivut antoivat client errorin; KAPO ilman päivämääriä, VDD:n ja VSD:n sivut ilman sisältöä, Säpon sivu tyhjä. Informaatiovaikuttamisesta ei löytynyt vahvistettuja kohtia.",
+  "coverageNote": "Supon, Rajavartiolaitoksen ja PET:n sivut eivät avautuneet; KAPO ilman päivämääriä, VDD:n ja VSD:n sivut ilman sisältöä, Säpon sivu tyhjä. Informaatiovaikuttamisesta ei löytynyt vahvistettuja kohtia.",
   "end": "2026-11-08",
   "finlandNotes": [
     {
       "kind": "lahde",
-      "text": "Supon entisen päällikön Pelttarin ja kuuden muun oikeudenkäynti alkoi 6.11.; syytteet koskevat salassa pidettävien tietojen paljastamista, ei vieraan valtion hyväksi toimimista. Kaikki kiistävät."
+      "text": "Supon entisen päällikön ja kuuden muun oikeudenkäynti alkoi 6.11.; syytteet koskevat salassa pidettävien tietojen paljastamista, ei vieraan valtion hyväksi toimimista. Kaikki kiistävät."
     },
     {
       "kind": "oma",
