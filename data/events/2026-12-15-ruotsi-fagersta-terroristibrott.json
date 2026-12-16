@@ -1,0 +1,27 @@
+{
+  "week": 51,
+  "date": "2026-12-15",
+  "published": "2026-12-15",
+  "category": "sabotaasi",
+  "countries": ["SE"],
+  "title": "Ruotsi: Fagerstan elokuinen kouluisku nyt tutkinnassa terroristirikoksena",
+  "summary": "Ruotsin syyttäjäviranomainen ja Säpo ilmoittivat, että 21. elokuuta Fagerstan Brinellskolanissa tapahtunut isku, jossa teinitytön kuoli ja kolme poikaa loukkaantui, tutkitaan nyt terroristirikoksena. 18-vuotiasta epäillään terroristirikoksesta murhan kautta ja 16-vuotiasta avunannosta; viranomaiset eivät kertoneet perusteita.",
+  "claimant": "Åklagarmyndigheten ja Säkerhetspolisen",
+  "confidence": "viranomainen",
+  "attribution": "ei nimetty",
+  "sources": [
+    {
+      "t": "SVT: Fagerstadådet utreds som terroristbrott",
+      "u": "https://www.svt.se/nyheter/lokalt/vastmanland/fagerstadadet-utreds-som-misstankt-terroristbrott",
+      "d": "2026-12-15"
+    },
+    {
+      "t": "Göteborgs-Posten: Skoldådet i Fagersta utreds som terroristbrott",
+      "u": "https://www.gp.se/krim/skoldadet-i-fagersta-utreds-som-terroristbrott.391eac9a-0509-5b4b-8896-a959ea7e5a4d",
+      "d": "2026-12-15"
+    }
+  ],
+  "finland": false,
+  "thread": null,
+  "origin": "paivittainen"
+}
