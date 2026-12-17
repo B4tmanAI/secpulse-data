@@ -1,0 +1,24 @@
+{
+  "week": 51,
+  "date": "2026-12-16",
+  "published": "2026-12-16",
+  "category": "painostus",
+  "countries": [
+    "LT"
+  ],
+  "title": "Liettuan VSD varoittaa: sabotaasiin värvätään yhä enemmän Telegramin kautta",
+  "summary": "Valtion turvallisuusosaston (VSD) johtaja sanoi toimittajille, että ihmisiä värvätään yhä useammin sosiaalisen median, erityisesti Telegramin, kautta vihamielisten tiedustelupalvelujen asioille; houkuttimena on ensisijaisesti raha ja nuoret ovat haavoittuvin ryhmä. VSD:n mukaan sabotaasi- ja tiedonhankintayritykset puolustusteollisuutta vastaan ovat lisääntyneet tänä vuonna.",
+  "claimant": "Liettuan valtion turvallisuusosasto (VSD)",
+  "confidence": "viranomainen",
+  "attribution": "ei nimetty",
+  "sources": [
+    {
+      "t": "LRT (BNS): Lithuania's security chief warns of growing recruitment for sabotage through Telegram",
+      "u": "https://www.lrt.lt/en/news-in-english/19/3146367/lithuania-s-security-chief-warns-of-growing-recruitment-for-sabotage-through-telegram",
+      "d": "2026-12-16"
+    }
+  ],
+  "finland": false,
+  "thread": null,
+  "origin": "paivittainen"
+}

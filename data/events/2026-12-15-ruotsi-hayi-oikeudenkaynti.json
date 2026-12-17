@@ -1,0 +1,30 @@
+{
+  "week": 51,
+  "date": "2026-12-15",
+  "published": "2026-12-15",
+  "category": "sabotaasi",
+  "countries": [
+    "SE",
+    "DE"
+  ],
+  "title": "Tukholmassa alkoi oikeudenkäynti HAYI-ryhmän synagogaiskujen valmistelusta",
+  "summary": "Tukholman käräjäoikeudessa alkoi 15.12. pääkäsittely Belgiassa asuvaa Irakin kansalaista vastaan, jota syytetään terroririkoksen valmistelusta ja osallisuudesta terroristijärjestöön. Syyttäjän mukaan HAYI-ryhmä voidaan yhdistää Iranin hallintoon; syytetty kiistää syytteet ja käsittelyn on määrä päättyä 22.12.",
+  "claimant": "Ruotsin syyttäjäviranomainen",
+  "confidence": "oikeus",
+  "attribution": "Iran",
+  "sources": [
+    {
+      "t": "Åklagarmyndigheten (TT): Åtal väckt för terroristbrott",
+      "u": "https://via.tt.se/pressmeddelande/4679057/korrigerat-atal-vackt-for-terroristbrott?lang=sv",
+      "d": "2026-12-08"
+    },
+    {
+      "t": "Belga (Brussels Times): Trial of Belgium-based terror suspect set to begin in Stockholm",
+      "u": "https://www.brusselstimes.com/2450266/trial-of-belgium-based-terror-suspect-set-to-begin-in-stockholm",
+      "d": "2026-12-14"
+    }
+  ],
+  "finland": false,
+  "thread": "hayi-ryhma",
+  "origin": "paivittainen"
+}
