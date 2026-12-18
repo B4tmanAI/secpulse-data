@@ -1,0 +1,27 @@
+{
+  "week": 51,
+  "date": "2026-12-16",
+  "published": "2026-12-16",
+  "category": "painostus",
+  "countries": ["DK"],
+  "title": "Tanskan FE: Itämeren jännitteet kasvavat ja Venäjän hybridivaikuttaminen kiihtyy",
+  "summary": "Tanskan puolustustiedustelu FE arvioi uudessa uhkakuvassaan, että Itämeren alue on se, jossa Venäjä todennäköisimmin käyttäisi sotilaallista voimaa Natoa vastaan, ja että Venäjä todennäköisesti sijoittaa alueelle lisää hävittäjiä vuonna 2027. FE:n mukaan Venäjä käyttäytyy uhkaavasti Naton aluksia ja ilma-aluksia kohtaan ja häiritsee GPS-signaaleja, ja hybridivaikuttaminen, kuten tuhoavat kyberiskut ja sabotaasi, voimistuu.",
+  "claimant": "Forsvarets Efterretningstjeneste (FE)",
+  "confidence": "viranomainen",
+  "attribution": "Venäjä",
+  "sources": [
+    {
+      "t": "DR: FE i ny risikovurdering: Truslen fra Rusland stiger i Østersøen",
+      "u": "https://www.dr.dk/nyheder/indland/fe-i-ny-risikovurdering-truslen-fra-rusland-stiger-i-oestersoeen",
+      "d": "2026-12-16"
+    },
+    {
+      "t": "Yle News: Danish intelligence warns of rising Baltic tensions with Russia",
+      "u": "https://yle.fi/a/74-20263003?origin=rss",
+      "d": "2026-12-17"
+    }
+  ],
+  "finland": false,
+  "thread": null,
+  "origin": "paivittainen"
+}

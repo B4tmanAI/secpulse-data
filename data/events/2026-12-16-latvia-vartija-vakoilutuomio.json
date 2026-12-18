@@ -1,0 +1,22 @@
+{
+  "week": 51,
+  "date": "2026-12-16",
+  "published": "2026-12-16",
+  "category": "sabotaasi",
+  "countries": ["LV"],
+  "title": "Latvia: myymälävartija tuomittiin vakoilusta Venäjän hyväksi",
+  "summary": "Rigalainen myymäläturvamies tuomittiin kahdeksan vuoden ja kymmenen kuukauden vankeuteen vakoilusta. Syyttäjien mukaan hän kuvasi Ukrainaa tukevia ihmisiä ja avustusjärjestöjen ajoneuvoja ja välitti tiedot Venäjälle paenneen Kremlin-myönteisen järjestön edustajan kautta FSB:lle.",
+  "claimant": "Latvian syyttäjät ja tuomioistuin",
+  "confidence": "oikeus",
+  "attribution": "Venäjä",
+  "sources": [
+    {
+      "t": "LSM: Low-grade Russian spy gets eight year sentence",
+      "u": "https://eng.lsm.lv/article/society/crime/16.12.2026-low-grade-russian-spy-gets-eight-year-sentence.a676448/",
+      "d": "2026-12-16"
+    }
+  ],
+  "finland": false,
+  "thread": null,
+  "origin": "paivittainen"
+}

@@ -1,7 +1,7 @@
 {
   "items": {
     "abw": {
-      "lastChecked": "2026-12-17",
+      "lastChecked": "2026-12-18",
       "lastStatus": "luettu",
       "method": "feed",
       "name": "ABW RSS",
@@ -16,7 +16,7 @@
       "name": "BfV"
     },
     "certlv": {
-      "lastChecked": "2026-12-17",
+      "lastChecked": "2026-12-18",
       "lastStatus": "luettu",
       "method": "feed",
       "name": "CERT.LV RSS",
@@ -25,7 +25,7 @@
       "url": "https://www.cert.lv/en/feed/rss/news"
     },
     "certpl": {
-      "lastChecked": "2026-12-17",
+      "lastChecked": "2026-12-18",
       "lastStatus": "luettu",
       "method": "feed",
       "name": "CERT Polska RSS",
@@ -34,7 +34,7 @@
       "url": "https://cert.pl/rss.xml"
     },
     "certse": {
-      "lastChecked": "2026-12-17",
+      "lastChecked": "2026-12-18",
       "lastStatus": "luettu",
       "method": "page",
       "name": "CERT-SE",
@@ -43,7 +43,7 @@
       "url": "https://www.cert.se/"
     },
     "consilium": {
-      "lastChecked": "2026-12-17",
+      "lastChecked": "2026-12-18",
       "lastStatus": "luettu",
       "method": "feed",
       "name": "EU:n neuvosto RSS",
@@ -64,14 +64,14 @@
       "name": "Puolan operatiivinen johto"
     },
     "europol": {
-      "lastChecked": "2026-12-17",
+      "lastChecked": "2026-12-18",
       "lastStatus": "ei_pvm",
       "method": "feed",
       "name": "Europol RSS",
       "url": "https://www.europol.europa.eu/rss.xml"
     },
     "euvsdisinfo": {
-      "lastChecked": "2026-12-17",
+      "lastChecked": "2026-12-18",
       "lastStatus": "luettu",
       "method": "feed",
       "name": "EUvsDisinfo RSS",
@@ -80,22 +80,22 @@
       "url": "https://euvsdisinfo.eu/feed/"
     },
     "fe": {
-      "lastChecked": "2026-12-16",
+      "lastChecked": "2026-12-18",
       "lastStatus": "ei_pvm",
       "method": "search",
       "name": "FE"
     },
     "fm": {
-      "lastChecked": "2026-12-17",
+      "lastChecked": "2026-12-18",
       "lastStatus": "luettu",
       "method": "page",
       "name": "Försvarsmakten (Mynewsdesk)",
-      "newestSeen": "2026-12-16",
-      "newestTitle": "Svenskt örlogsfartyg på patrull i Finska viken",
+      "newestSeen": "2026-12-17",
+      "newestTitle": "Försvarsmaktens stridsskolor blir stridscentrum",
       "url": "https://www.mynewsdesk.com/se/forsvarsmakten/pressreleases"
     },
     "govuk": {
-      "lastChecked": "2026-12-16",
+      "lastChecked": "2026-12-18",
       "lastStatus": "ei_pvm",
       "method": "search",
       "name": "Britannian muut ministeriöt (gov.uk)"
@@ -107,7 +107,7 @@
       "name": "Liettuan puolustusministeriö"
     },
     "kapo": {
-      "lastChecked": "2026-12-17",
+      "lastChecked": "2026-12-18",
       "lastStatus": "ei_pvm",
       "method": "search",
       "name": "KAPO"
@@ -119,7 +119,7 @@
       "name": "MI5"
     },
     "mil": {
-      "lastChecked": "2026-12-17",
+      "lastChecked": "2026-12-18",
       "lastStatus": "luettu",
       "method": "feed",
       "name": "Viron puolustusvoimat RSS",
@@ -134,16 +134,16 @@
       "name": "Nato ja Allied Air Command"
     },
     "ncsc": {
-      "lastChecked": "2026-12-17",
+      "lastChecked": "2026-12-18",
       "lastStatus": "luettu",
       "method": "feed",
       "name": "Kyberturvallisuuskeskus RSS",
-      "newestSeen": "2026-12-14",
-      "newestTitle": "Traficomin Kyberturvallisuuskeskus osallistui Naton järjestämään Cyber Coalition 2026 -harjoitukseen",
+      "newestSeen": "2026-12-17",
+      "newestTitle": "Marraskuun Kybersää 2026",
       "url": "https://www.kyberturvallisuuskeskus.fi/feed/rss/fi"
     },
     "ncscuk": {
-      "lastChecked": "2026-12-17",
+      "lastChecked": "2026-12-18",
       "lastStatus": "luettu",
       "method": "feed",
       "name": "NCSC UK RSS",
@@ -158,7 +158,7 @@
       "name": "Liettuan NKSC"
     },
     "npsa": {
-      "lastChecked": "2026-12-17",
+      "lastChecked": "2026-12-18",
       "lastStatus": "luettu",
       "method": "feed",
       "name": "NPSA (gov.uk Atom)",
@@ -174,16 +174,16 @@
       "name": "PET"
     },
     "pm": {
-      "lastChecked": "2026-12-17",
+      "lastChecked": "2026-12-18",
       "lastStatus": "luettu",
       "method": "feed",
       "name": "Puolustusministeriö RSS",
-      "newestSeen": "2026-12-15",
-      "newestTitle": "Puolustukseen kohdennettavat resurssit mahdollistavat turvallisen Suomen ja talouskasvua tuleville sukupolville",
+      "newestSeen": "2026-12-17",
+      "newestTitle": "Suomi ja Ruotsi vahvistavat yhteistyötään alueellisen koskemattomuuden valvonnassa ja turvaamisessa",
       "url": "https://defmin.fi/ajankohtaista/staattiset-rss-syotteet/-/asset_publisher/4HRl1Rg5msuS/rss"
     },
     "pst": {
-      "lastChecked": "2026-12-17",
+      "lastChecked": "2026-12-18",
       "lastStatus": "luettu",
       "method": "feed",
       "name": "PST RSS",
@@ -198,7 +198,7 @@
       "name": "Puolustusvoimat"
     },
     "raja": {
-      "lastChecked": "2026-12-17",
+      "lastChecked": "2026-12-18",
       "lastStatus": "luettu",
       "method": "feed",
       "name": "Rajavartiolaitos RSS",
@@ -213,32 +213,31 @@
       "name": "Viron RIA/CERT-EE"
     },
     "sapo": {
-      "lastChecked": "2026-12-17",
+      "lastChecked": "2026-12-18",
       "lastStatus": "ei_pvm",
       "method": "search",
       "name": "Säpo"
     },
     "supo": {
-      "lastChecked": "2026-12-17",
+      "lastChecked": "2026-12-18",
       "lastStatus": "luettu",
       "method": "feed",
       "name": "Supo RSS",
-      "newestSeen": "2026-11-30",
-      "newestTitle": "Tutkijat pääsevät tutustumaan Tiitisen listaan",
-      "staleSince": "2026-11-30",
+      "newestSeen": "2026-12-17",
+      "newestTitle": "Valtiollinen tiedonhankinta pikaviestisovelluksista on lisääntynyt",
       "url": "https://supo.fi/uutiset/-/asset_publisher/yQeKxbecV9k4/rss"
     },
     "ukmod": {
-      "lastChecked": "2026-12-17",
+      "lastChecked": "2026-12-18",
       "lastStatus": "luettu",
       "method": "feed",
       "name": "Britannian puolustusministeriö (gov.uk Atom)",
-      "newestSeen": "2026-12-16",
-      "newestTitle": "Virtual simulation training for UK Armed Forces extended to 2030",
+      "newestSeen": "2026-12-17",
+      "newestTitle": "How we protected the UK and space in November 2026",
       "url": "https://www.gov.uk/search/news-and-communications.atom?organisations%5B%5D=ministry-of-defence"
     },
     "vdd": {
-      "lastChecked": "2026-12-17",
+      "lastChecked": "2026-12-18",
       "lastStatus": "luettu",
       "method": "page",
       "name": "VDD tiedotteet",
@@ -247,7 +246,7 @@
       "url": "https://vdd.gov.lv/en/en/news/press-releases"
     },
     "vsd": {
-      "lastChecked": "2026-12-17",
+      "lastChecked": "2026-12-18",
       "lastStatus": "ei_pvm",
       "method": "search",
       "name": "VSD"

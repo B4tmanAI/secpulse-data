@@ -4,8 +4,8 @@
   "start": "2026-12-14",
   "end": "2026-12-20",
   "partial": true,
-  "updatedAt": "2026-12-17T07:26:36+02:00",
-  "picture": "Viikko kesken, tarkistamatta. Tukholmassa alkoi oikeudenkäynti Iraniin kytketyn HAYI-ryhmän synagogaiskujen valmistelusta, ja Liettuan VSD varoitti sabotaasiin värväyksestä Telegramin kautta. Britannia nimesi Venäjän FSB:n energiasektoriinsa kohdistuneen kyberiskun tekijäksi, ja EU tuomitsi Venäjän hybridikampanjan sekä asetti uusia pakotteita informaatiovaikuttamisesta. Britannian puolustusvoimain komentaja arvioi Venäjän sotakynnyksen alittavan paineen kovenevan. Ruotsissa Fagerstan kouluisku alettiin tutkia terroristirikoksena.",
+  "updatedAt": "2026-12-18T06:03:37+02:00",
+  "picture": "Viikko kesken, tarkistamatta. Tukholmassa alkoi oikeudenkäynti Iraniin kytketyn HAYI-ryhmän synagogaiskujen valmistelusta, ja Liettuan VSD varoitti sabotaasiin värväyksestä Telegramin kautta. Britannia nimesi Venäjän FSB:n energiasektoriinsa kohdistuneen kyberiskun tekijäksi, ja EU tuomitsi Venäjän hybridikampanjan sekä asetti uusia pakotteita informaatiovaikuttamisesta. Britannian puolustusvoimain komentaja arvioi Venäjän sotakynnyksen alittavan paineen kovenevan. Ruotsissa Fagerstan kouluisku alettiin tutkia terroristirikoksena. Supo varoitti Venäjän erikoispalvelujen tietojenkalastelusta Signal-tileihin, Tanskan FE arvioi Itämeren jännitteiden kasvavan, ja Latvian tuomioistuimet antoivat Venäjän hyväksi tehdyistä vakoiluista kaksi tuomiota.",
   "finlandNotes": [],
   "coverage": {
     "supo": "luettu",
@@ -34,5 +34,5 @@
     "europol": "ei_pvm",
     "consilium": "luettu"
   },
-  "coverageNote": "17.12.: Viralliset viranomaissyötteet ja -sivut tarkistettu (Europol ilman julkaisupäivämääriä); Säpo, KAPO, PET, BfV, Puolustusvoimat ja Nato käyty läpi verkkohakujen ja uutislähteiden kautta."
+  "coverageNote": "18.12.: Viralliset viranomaissyötteet ja -sivut tarkistettu (Europol ilman julkaisupäivämääriä); Säpo, KAPO, VSD, Tanskan FE ja Britannian ministeriöt käyty läpi verkkohakujen ja uutislähteiden kautta."
 }

@@ -1,0 +1,22 @@
+{
+  "week": 51,
+  "date": "2026-12-17",
+  "published": "2026-12-17",
+  "category": "kyber",
+  "countries": ["FI"],
+  "title": "Supo: valtiollinen tiedonhankinta pikaviestisovelluksista on lisääntynyt",
+  "summary": "Supo varoittaa, että Venäjän erikoispalvelut tavoittelevat tietojenkalastelulla Signal-tilejä, joilla ne pääsevät lukemaan viestejä ja kartoittamaan käyttäjän verkostoja. Kohteina ovat erityisesti ulko- ja turvallisuuspolitiikan parissa työskentelevät valtionhallinnon työntekijät, vaikuttajat ja puolustusalan yritysten johto.",
+  "claimant": "Suojelupoliisi (Supo)",
+  "confidence": "viranomainen",
+  "attribution": "Venäjä",
+  "sources": [
+    {
+      "t": "Supo: Valtiollinen tiedonhankinta pikaviestisovelluksista on lisääntynyt",
+      "u": "https://supo.fi/-/valtiollinen-tiedonhankinta-pikaviestisovelluksista-on-lisaantynyt",
+      "d": "2026-12-17"
+    }
+  ],
+  "finland": true,
+  "thread": null,
+  "origin": "paivittainen"
+}

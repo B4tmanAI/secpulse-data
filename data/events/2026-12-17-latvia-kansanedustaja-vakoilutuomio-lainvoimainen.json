@@ -1,0 +1,22 @@
+{
+  "week": 51,
+  "date": "2026-12-17",
+  "published": "2026-12-17",
+  "category": "sabotaasi",
+  "countries": ["LV"],
+  "title": "Latvia: entisen kansanedustajan vakoilutuomio lainvoimainen",
+  "summary": "Latvian korkein oikeus ilmoitti, ettei se ottanut valitusta käsittelyyn, joten entisen kansanedustajan tuomio Venäjän hyväksi vakoilusta on lainvoimainen. Tuomio on kahdeksan vuotta ja kaksi kuukautta vankeutta; hänen todettiin luovuttaneen ei-julkista tietoa Latvian viranomaisista Venäjän turvallisuuspalvelulle.",
+  "claimant": "Latvian korkein oikeus",
+  "confidence": "oikeus",
+  "attribution": "Venäjä",
+  "sources": [
+    {
+      "t": "LSM: Former MP's espionage verdict comes into force",
+      "u": "https://eng.lsm.lv/article/society/crime/17.12.2026-former-mp-adamsons-espionage-verdict-comes-into-force.a676593/",
+      "d": "2026-12-17"
+    }
+  ],
+  "finland": false,
+  "thread": null,
+  "origin": "paivittainen"
+}
