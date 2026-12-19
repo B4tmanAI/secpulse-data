@@ -1,0 +1,27 @@
+{
+  "week": 51,
+  "date": "2026-12-17",
+  "published": "2026-12-17",
+  "category": "kyber",
+  "countries": ["PL", "LT", "CZ"],
+  "title": "Kyberisku Puolan valtionyhtiö Orlenille häiritsi huoltoasemia Puolassa ja Baltiassa",
+  "summary": "Puolan valtio-omisteisen Orlenin järjestelmiin kohdistui vakava kyberisku, joka pysäytti huoltoasemien toimintaa Puolassa, Liettuassa ja Tšekissä; sähköyhtiö Tauron kertoi mahdollisesta luvattomasta pääsystä asiakastietoihin. Orlen sanoi iskun tulleen todennäköisesti idästä ja energiaministeri arvioi sen viittaavan Venäjään, mutta digiministeri sanoi Venäjän vastuuta ei vielä vahvistetun.",
+  "claimant": "Orlen ja Puolan energiaministeri (Venäjä-arvio); Puolan digiasioiden ministeri (vastuu vahvistamatta)",
+  "confidence": "epaily",
+  "attribution": "ei nimetty",
+  "sources": [
+    {
+      "t": "Notes from Poland: Polish state energy firms Orlen and Tauron hit by cyberattacks",
+      "u": "https://notesfrompoland.com/2026/12/18/polish-state-energy-firms-orlen-and-tauron-hit-by-cyberattacks/",
+      "d": "2026-12-18"
+    },
+    {
+      "t": "LRT: Seven of Orlen's 30 petrol stations in Lithuania resume operations after cyberattack",
+      "u": "https://www.lrt.lt/en/news-in-english/19/3148104/seven-of-orlen-s-30-petrol-stations-in-lithuania-resume-operations-after-cyberattack",
+      "d": "2026-12-18"
+    }
+  ],
+  "finland": false,
+  "thread": null,
+  "origin": "paivittainen"
+}
