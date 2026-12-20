@@ -1,0 +1,27 @@
+{
+  "week": 51,
+  "date": "2026-12-17",
+  "published": "2026-12-17",
+  "category": "painostus",
+  "countries": ["EE", "LV", "DE", "FI"],
+  "title": "Itämeren maiden sisäministerit Tallinnassa: tiedustelutietoa jaettava nopeammin Venäjän sabotaasin torjumiseksi",
+  "summary": "Itämeren alueen sisäministerit sopivat Tallinnassa, että tiedustelu- ja operatiivista tietoa on jaettava laajemmin ja nopeammin Venäjän sabotaasin ja hybridiiskujen torjumiseksi. Ministerien mukaan yli puolet Venäjän tämän vuoden hybridiiskuista Euroopassa on osunut Itämeren alueelle, eniten Puolaan ja Saksaan, ja varjolaivastosta tarvitaan varhaisvaroitusta sekä ajantasaisempaa lainsäädäntöä.",
+  "claimant": "Viron sisäministeri Igor Taro, Saksan sisäministeri Alexander Dobrindt, Suomen sisäministeri Mari Rantanen ja Latvian sisäministeriö",
+  "confidence": "poliittinen",
+  "attribution": "Venäjä",
+  "sources": [
+    {
+      "t": "ERR News: Baltic Sea ministers urge faster intel sharing to thwart Russian sabotage",
+      "u": "https://news.err.ee/1610228536/baltic-sea-ministers-urge-faster-intel-sharing-to-thwart-russian-sabotage",
+      "d": "2026-12-18"
+    },
+    {
+      "t": "ERR: Siseministrid: sabotaažide nurjamiseks tuleb luureinfot kiiremini jagada",
+      "u": "https://www.err.ee/1610227669/siseministrid-sabotaazide-nurjamiseks-tuleb-luureinfot-kiiremini-jagada",
+      "d": "2026-12-17"
+    }
+  ],
+  "finland": true,
+  "thread": null,
+  "origin": "paivittainen"
+}

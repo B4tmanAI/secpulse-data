@@ -1,0 +1,32 @@
+{
+  "week": 51,
+  "date": "2026-12-18",
+  "published": "2026-12-18",
+  "category": "painostus",
+  "countries": ["RO"],
+  "title": "Droonit osuivat kolmeen kauppa-alukseen Sulinan lähellä – Romanian presidentti: Venäjän Krimiltä laukaisemia",
+  "summary": "Droonit osuivat perjantaina kolmeen kauppa-alukseen Romanian aluevesillä lähellä Sulinaa, ja tankkeri Oris Sofin kapteeni on kateissa. Presidentti Nicușor Dan sanoi lauantaina droonien olevan venäläisiä ja lähetetty Krimiltä, minkä hän perusteli lentoradalla; ulkoministeriö tuomitsi iskut uutena vastuuttomana eskalaationa ja Romania tiedotti Naton liittolaisia ja EU-kumppaneita.",
+  "claimant": "Romanian presidentti Nicușor Dan; Romanian ulkoministeriö",
+  "confidence": "poliittinen",
+  "attribution": "Venäjä",
+  "sources": [
+    {
+      "t": "Agerpres: Securitatea la Marea Neagră, analizată la MAI; au fost informați aliații din NATO și partenerii din UE",
+      "u": "https://agerpres.ro/politic/2026/12/19/securitatea-la-marea-neagra-analizata-la-mai-au-fost-informati-aliatii-din-nato-si-partenerii-din-ue--1624087",
+      "d": "2026-12-19"
+    },
+    {
+      "t": "Agerpres: MAE condamnă atacurile asupra navelor comerciale din Marea Neagră: Este o nouă escaladare iresponsabilă",
+      "u": "https://agerpres.ro/politic/2026/12/18/mae-condamna-atacurile-asupra-navelor-comerciale-din-marea-neagra-este-o-noua-escaladare-iresponsabi--1623989",
+      "d": "2026-12-18"
+    },
+    {
+      "t": "Euronews (AFP): 'There is no doubt': Romania blames Russia over Black Sea drone strikes",
+      "u": "https://www.euronews.com/2026/12/19/captain-missing-after-drones-strike-three-merchant-ships-in-black-sea",
+      "d": "2026-12-19"
+    }
+  ],
+  "finland": false,
+  "thread": "mustameri",
+  "origin": "paivittainen"
+}

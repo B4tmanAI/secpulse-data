@@ -1,0 +1,27 @@
+{
+  "week": 51,
+  "date": "2026-12-17",
+  "published": "2026-12-17",
+  "category": "sabotaasi",
+  "countries": ["RO"],
+  "title": "Romania: useita Venäjältä ohjattuja sabotaasiyrityksiä estetty viime kuukausina",
+  "summary": "Romanian tiedustelupalvelu SRI ja puolustusministeriö kertoivat estäneensä viime kuukausina useita sotilaskohteisiin, energiainfrastruktuuriin ja yrityksiin kohdistuneita sabotaasiyrityksiä, joita ne sanoivat ohjatun Venäjältä. Viranomaisten mukaan tekijöitä värvättiin Telegram-kanavilla, ja joulukuun yritys kohdistui muun muassa räjähde- ja droonituotantoon sekä energiainfrastruktuuriin.",
+  "claimant": "Romanian tiedustelupalvelu SRI ja puolustusministeriö",
+  "confidence": "viranomainen",
+  "attribution": "Venäjä",
+  "sources": [
+    {
+      "t": "Euronews (AFP): Romania uncovers alleged Russian plots targeting military and energy sites",
+      "u": "https://euronews.com/2026/12/17/romania-uncovers-alleged-russian-plots-targeting-military-and-energy-sites",
+      "d": "2026-12-17"
+    },
+    {
+      "t": "Yle (STT-AFP): Romania sanoo estäneensä viime kuukausina useita Venäjän sabotaasiyrityksiä",
+      "u": "https://yle.fi/a/74-20263048",
+      "d": "2026-12-18"
+    }
+  ],
+  "finland": false,
+  "thread": null,
+  "origin": "paivittainen"
+}
