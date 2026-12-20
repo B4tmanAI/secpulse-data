@@ -1,0 +1,34 @@
+{
+  "week": 51,
+  "date": "2026-12-19",
+  "published": "2026-12-19",
+  "category": "sabotaasi",
+  "countries": [
+    "RS"
+  ],
+  "title": "USA:n tiedustelun arvio: Venäjän GRU Serbian tehdasräjähdysten takana",
+  "summary": "New York Timesin ja RFE/RL:n mukaan yhdysvaltalaiset tiedusteluviranomaiset arvioivat alustavasti Venäjän sotilastiedustelu GRU:n olleen Baričin Prva Iskra -räjähdetehtaan 12.12. räjähdysten takana (kuolleita lähteestä riippuen 14 tai 16, loukkaantuneita yli 1 700). Serbia ei ole vahvistanut arviota mutta pyytää tutkintaan kansainvälistä asiantuntija-apua; Venäjän suurlähettiläs on kiistänyt osallisuuden.",
+  "claimant": "Yhdysvaltain tiedusteluviranomaiset (NYT:n ja RFE/RL:n mukaan)",
+  "confidence": "viranomainen",
+  "attribution": "Venäjä",
+  "sources": [
+    {
+      "t": "Yle (STT): NYT: Venäjän vakoojat Serbian tehdasräjähdysten taustalla, arvioi USA:n tiedustelu",
+      "u": "https://yle.fi/a/74-20263324",
+      "d": "2026-12-19"
+    },
+    {
+      "t": "Tagesschau: Medienbericht: US-Geheimdienste verdächtigen wohl Russland nach Explosionen in Serbien",
+      "u": "https://www.tagesschau.de/ausland/europa/serbien-explosion-hintergrund-100.html",
+      "d": "2026-12-20"
+    },
+    {
+      "t": "RFE/RL: US Intelligence Links Russia's GRU To Deadly Blasts At Serbian Arms Plant",
+      "u": "https://www.rferl.org/a/serbia-explosives-russia-involvement-gru-intelligence/33924187.html",
+      "d": "2026-12-20"
+    }
+  ],
+  "finland": false,
+  "thread": "prva-iskra",
+  "origin": "paivittainen"
+}
