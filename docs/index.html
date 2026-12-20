@@ -1,4 +1,18 @@
-<!doctype html><html lang="fi"><head><meta charset="utf-8"><meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'unsafe-inline'; style-src 'unsafe-inline'; connect-src 'self'; img-src 'self' data:; font-src 'self'; base-uri 'none'; form-action 'none'"><meta name="referrer" content="no-referrer"><title>Euroopan tilannekuva · SecPulse</title><link rel="icon" type="image/svg+xml" href="favicon.svg"><meta name="theme-color" content="#1d5a7e" media="(prefers-color-scheme: light)"><meta name="theme-color" content="#0b0d10" media="(prefers-color-scheme: dark)"><meta name="description" content="Euroopan turvallisuustilanteen OSINT-seuranta: vakoilu, sabotaasi, painostus, maahantulo, informaatio ja kyber."><meta property="og:type" content="website"><meta property="og:title" content="Euroopan tilannekuva · SecPulse"><meta property="og:description" content="Euroopan turvallisuustilanteen OSINT-seuranta: vakoilu, sabotaasi, painostus, maahantulo, informaatio ja kyber."><meta name=viewport content="width=device-width,initial-scale=1,viewport-fit=cover"><style>:root{color-scheme:light;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}html{scroll-padding-top:env(safe-area-inset-top,0px)}body{margin:0;padding:0;font:14px -apple-system,BlinkMacSystemFont,sans-serif;background:#fff;color:#000}img{max-width:100%}[hidden]:not([hidden=until-found i]){display:none!important}</style></head><body>
+<!doctype html>
+<html lang="fi">
+<head>
+<meta charset="utf-8">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'unsafe-inline'; style-src 'unsafe-inline'; connect-src 'self'; img-src 'self' data:; font-src 'self'; base-uri 'none'; form-action 'none'">
+<meta name="referrer" content="no-referrer">
+<title>Euroopan tilannekuva · SecPulse</title>
+<meta name="theme-color" content="#1d5a7e" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#0b0d10" media="(prefers-color-scheme: dark)">
+<meta name="description" content="Euroopan turvallisuustilanteen OSINT-seuranta: vakoilu, sabotaasi, painostus, maahantulo, informaatio ja kyber.">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Euroopan tilannekuva · SecPulse">
+<meta property="og:description" content="Euroopan turvallisuustilanteen OSINT-seuranta: vakoilu, sabotaasi, painostus, maahantulo, informaatio ja kyber.">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<link rel="icon" type="image/svg+xml" href="favicon.svg">
 <script>try{const t=localStorage.getItem("tk-theme");if(t==="light"||t==="dark")document.documentElement.dataset.theme=t}catch(e){}</script>
 <style>
 /* Layout: yläpalkki, pysyvä välilehtipalkki, yleiskuva (tilanne, uusimmat, kartta+trendi), tapahtumaloki viikoittain, ketjut, Suomi ja lähteet. */
@@ -13,6 +27,7 @@
   --f-display:var(--f-body);
   --f-mono:ui-monospace,"Cascadia Mono","SF Mono",Menlo,Consolas,monospace;
   --radius:10px;
+  color-scheme:light;
 }
 @media (prefers-color-scheme: dark){:root:not([data-theme="light"]){
   --bg:#0b0d10; --panel:#13161a; --ink:#e8eaed; --muted:#9aa3ad; --line:#252a31; --edge:#1d2127; --soft:#1b1f24;
@@ -30,7 +45,8 @@
   --fi:#7fb2f0; color-scheme:dark}
 *{box-sizing:border-box}
 html{scrollbar-gutter:stable}
-body{background:var(--bg);color:var(--ink);font-family:var(--f-body);font-size:14px;line-height:1.5;
+[hidden]{display:none!important}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:var(--f-body);font-size:14px;line-height:1.5;
   padding-left:max(16px,env(safe-area-inset-left,0px));padding-right:max(16px,env(safe-area-inset-right,0px));padding-block:20px 48px}
 .wrap{max-width:1240px;margin:0 auto;display:grid;grid-template-columns:minmax(0,1fr);gap:20px}
 h1,h2,h3{font-family:var(--f-display);margin:0;text-wrap:balance;letter-spacing:-.015em}
@@ -45,7 +61,6 @@ a:focus-visible,button:focus-visible,select:focus-visible,input:focus-visible,su
 header.top{display:flex;flex-wrap:wrap;gap:12px 24px;align-items:center;justify-content:space-between}
 .status{display:flex;gap:8px;align-items:center}
 .stat-chip{display:inline-flex;gap:8px;align-items:center;font-size:12px;color:var(--muted);background:var(--panel);border:1px solid var(--edge);border-radius:999px;padding:5px 12px;cursor:default}
-.stat-chip .late{color:var(--c-maahantulo);font-weight:600}
 .icon-btn{font:inherit;font-size:15px;line-height:1;width:32px;height:32px;display:grid;place-items:center;border-radius:999px;border:1px solid var(--edge);background:var(--panel);color:var(--ink);cursor:pointer;font-variant-emoji:text}
 .icon-btn:hover{border-color:var(--line)}
 .dot{width:8px;height:8px;border-radius:50%;background:var(--k-epaily);flex:none}
@@ -200,6 +215,8 @@ footer{font-size:12px;color:var(--muted)}
 @media (prefers-reduced-motion:no-preference){.tabpanel:not([hidden]){animation:fade .2s ease-out}@keyframes fade{from{opacity:0;transform:translateY(4px)}to{opacity:1;transform:none}}}
 @media (prefers-reduced-motion:reduce){.ev.flash{animation:none;outline:2px solid var(--accent)}.tile,.chip,.tab{transition:none}}
 </style>
+</head>
+<body>
 
 <div class="wrap">
   <header class="top">
@@ -344,6 +361,9 @@ const st={repWeek:"latest",cats:new Set(),confs:new Set(),text:"",country:null,l
 
 const $=id=>document.getElementById(id);
 const el=(t,a={},...kids)=>{const n=document.createElement(t);for(const[k,v]of Object.entries(a)){if(k==="class")n.className=v;else if(k==="style")n.style.cssText=v;else if(k.startsWith("on"))n.addEventListener(k.slice(2),v);else if(k==="href"){if(/^https?:\/\//i.test(String(v)))n.setAttribute(k,v)}else n.setAttribute(k,v)}for(const c of kids.flat()){if(c==null||c===false)continue;n.append(c.nodeType?c:document.createTextNode(String(c)))}return n};
+const svgEl=(t,a={},...kids)=>{const n=document.createElementNS("http://www.w3.org/2000/svg",t);for(const[k,v]of Object.entries(a||{})){if(v==null||v===false)continue;n.setAttribute(k,String(v))}for(const c of kids.flat()){if(c==null||c===false)continue;n.append(c.nodeType?c:document.createTextNode(String(c)))}return n};
+const pad=n=>String(n).padStart(2,"0");
+const isoDate=s=>{const d=s?new Date(s):null;return d&&!isNaN(d)?d:null};
 const fmt=d=>{if(!d)return"";const[y,m,dd]=d.slice(0,10).split("-");return `${+dd}.${+m}.${y}`};
 const fmtShort=d=>{if(!d)return"";const[,m,dd]=d.slice(0,10).split("-");return `${+dd}.${+m}.`};
 function isoWeek(d){const t=new Date(d+"T12:00:00Z");const day=(t.getUTCDay()+6)%7;t.setUTCDate(t.getUTCDate()-day+3);const f=new Date(Date.UTC(t.getUTCFullYear(),0,4));return 1+Math.round(((t-f)/864e5-3+((f.getUTCDay()+6)%7))/7)}
@@ -368,23 +388,23 @@ function filtered(opts={}){const q=st.text.trim().toLowerCase();
 function setStatus(kind,text){$("statusDot").className="dot"+(kind?" "+kind:"");$("statusText").textContent=text}
 
 function renderControls(){
-  const sel=$("fWeek");sel.innerHTML="";const lw=latestWeek();
+  const sel=$("fWeek");sel.replaceChildren();const lw=latestWeek();
   allWeeks().slice().reverse().forEach(w=>{const wd=weeks.find(x=>x.week===w);sel.append(el("option",{value:w===lw?"latest":String(w)},`Viikko ${w}`+(wd?` (${fmtShort(wd.start)}–${fmtShort(wd.end)})`+(wd.partial?" kesken":""):" (kesken)")+(w===lw?" · uusin":"")))});
   sel.value=[...sel.options].some(o=>o.value===st.repWeek)?st.repWeek:"latest";
-  const fc=$("fCat");fc.innerHTML="";CATS.forEach(([k,n])=>fc.append(el("button",{class:"chip",type:"button","aria-pressed":String(st.cats.has(k)),onclick:()=>{st.cats.has(k)?st.cats.delete(k):st.cats.add(k);render()}},el("i",{style:`background:var(--c-${k})`}),n)));
-  const fk=$("fConf");fk.innerHTML="";CONF.forEach(([k,n])=>fk.append(el("button",{class:"chip",type:"button","aria-pressed":String(st.confs.has(k)),onclick:()=>{st.confs.has(k)?st.confs.delete(k):st.confs.add(k);render()}},el("i",{style:`background:var(--k-${k})`}),n)));
+  const fc=$("fCat");fc.replaceChildren();CATS.forEach(([k,n])=>fc.append(el("button",{class:"chip",type:"button","aria-pressed":String(st.cats.has(k)),onclick:()=>{st.cats.has(k)?st.cats.delete(k):st.cats.add(k);render()}},el("i",{style:`background:var(--c-${k})`}),n)));
+  const fk=$("fConf");fk.replaceChildren();CONF.forEach(([k,n])=>fk.append(el("button",{class:"chip",type:"button","aria-pressed":String(st.confs.has(k)),onclick:()=>{st.confs.has(k)?st.confs.delete(k):st.confs.add(k);render()}},el("i",{style:`background:var(--k-${k})`}),n)));
   const fcn=$("fCountry");fcn.hidden=!st.country;if(st.country)fcn.textContent=`Maa: ${CN[st.country]||st.country} ✕`;
 }
 
 function renderSummary(){
   const wk=latestWeek();const wd=weeks.find(w=>w.week===wk);
   if(wk==null){$("pictureLabel").textContent="Koko seurantajakso";$("pictureTitle").textContent=weeks.length?`Viikot ${Math.min(...allWeeks())}–${Math.max(...allWeeks())}`:"Ei dataa";$("pictureText").textContent="Viikkokatsauksia ei vielä ole."}
-  else if(wd){$("pictureLabel").textContent=wd.partial?`Kuluva viikko · kesken${wd.updatedAt?", päivitetty "+fmt(wd.updatedAt):""}`:"Viikon kuva";$("pictureTitle").textContent=`Viikko ${wk} · ${fmt(wd.start)}–${fmt(wd.end)}`+(wd.partial?" · kesken":"");$("pictureText").textContent=wd.picture;$("pictureText").className=""}
+  else if(wd){$("pictureLabel").textContent=wd.partial?"Kuluva viikko · kesken":"Viikon kuva";$("pictureTitle").textContent=`Viikko ${wk} · ${fmt(wd.start)}–${fmt(wd.end)}`+(wd.partial?" · kesken":"");$("pictureText").textContent=wd.picture;$("pictureText").className=""}
   else{$("pictureLabel").textContent="Kuluva viikko";$("pictureTitle").textContent=`Viikko ${wk} · kesken`;$("pictureText").textContent="Viikko tarkistetaan ja kootaan raportiksi seuraavana maanantaina. Siihen asti uudet tapahtumat ovat alustavia ja tarkistamattomia."}
   const list=wk!=null?events.filter(e=>wkOf(e)===wk):[];const ws=allWeeks();
   const prev=wk!=null?events.filter(e=>wkOf(e)===wk-1):null;
   const prevF=prev;
-  const kpis=$("kpis");kpis.innerHTML="";
+  const kpis=$("kpis");kpis.replaceChildren();
   const delta=(a,b)=>b==null?"":(a-b===0?"± 0 ed. viikkoon":(a-b>0?"+":"−")+Math.abs(a-b)+" ed. viikkoon");
   const attributed=list.filter(e=>e.attribution&&e.attribution!=="ei nimetty"&&(e.confidence==="oikeus"||e.confidence==="viranomainen")).length;
   const fi=list.filter(e=>e.finland).length;
@@ -395,7 +415,7 @@ function renderSummary(){
 function renderMap(){
   const list=filtered({base:true});const cnt=Object.create(null);list.forEach(e=>(e.countries||[]).forEach(c=>{if(c!=="__proto__"&&c!=="constructor"&&c!=="prototype")cnt[c]=(cnt[c]||0)+1}));
   const max=Math.max(1,...TILES.map(t=>cnt[t[0]]||0));
-  const box=$("tiles");box.innerHTML="";
+  const box=$("tiles");box.replaceChildren();
   for(let r=0;r<6;r++)for(let c=0;c<7;c++){const t=TILES.find(x=>x[1]===c&&x[2]===r);
     if(!t){box.append(el("div",{"aria-hidden":"true"}));continue}
     const n=cnt[t[0]]||0;const lvl=n?Math.min(4,Math.max(1,Math.ceil(n/max*4))):0;
@@ -403,7 +423,7 @@ function renderMap(){
     if(!n&&st.country!==t[0])b.disabled=true;
     box.append(b)}
   const oth=Object.entries(cnt).filter(([k])=>!TILES.some(t=>t[0]===k));
-  $("others").innerHTML="";if(oth.length){$("others").append("Kartan ulkopuolella: ");oth.forEach(([k,n],i)=>{$("others").append(el("button",{class:"reset",type:"button",onclick:()=>{st.country=st.country===k?null:k;render();if(st.country)goTab("tapahtumat")}},`${CN[k]||k} ${n}`),i<oth.length-1?", ":"")})}
+  $("others").replaceChildren();if(oth.length){$("others").append("Kartan ulkopuolella: ");oth.forEach(([k,n],i)=>{$("others").append(el("button",{class:"reset",type:"button",onclick:()=>{st.country=st.country===k?null:k;render();if(st.country)goTab("tapahtumat")}},`${CN[k]||k} ${n}`),i<oth.length-1?", ":"")})}
   $("mapScope").textContent="kaikki viikot";
 }
 
@@ -413,16 +433,16 @@ function renderTrend(){
   const data=ws.map(w=>({w:Number(w)||0,c:CATS.map(([k])=>base.filter(e=>wkOf(e)===w&&e.category===k).length)}));
   const max=Math.max(4,...data.map(d=>d.c.reduce((a,b)=>a+b,0)));const step=max<=10?2:5;const top=Math.ceil(max/step)*step;
   const y=v=>pt+ih-(v/top)*ih;const bw=ws.length?Math.min(48,iw/ws.length*0.62):0;const x=i=>pl+(i+0.5)*(iw/Math.max(1,ws.length));
-  let s=`<svg viewBox="0 0 ${W} ${H}" width="100%" role="img" aria-label="Pinottu pylväskaavio tapahtumista luokittain viikoittain">`;
-  for(let v=0;v<=top;v+=step){s+=`<line x1="${pl}" x2="${W-pr}" y1="${y(v)}" y2="${y(v)}" stroke="var(--line)" stroke-width="1"/><text x="${pl-6}" y="${y(v)+3}" text-anchor="end">${v}</text>`}
+  const svg=svgEl("svg",{viewBox:`0 0 ${W} ${H}`,width:"100%",role:"img","aria-label":"Pinottu pylväskaavio tapahtumista luokittain viikoittain"});
+  for(let v=0;v<=top;v+=step){svg.append(svgEl("line",{x1:pl,x2:W-pr,y1:y(v),y2:y(v),stroke:"var(--line)","stroke-width":1}),svgEl("text",{x:pl-6,y:y(v)+3,"text-anchor":"end"},String(v)))}
   const wk=null;
-  data.forEach((d,i)=>{let acc=0;d.c.forEach((n,j)=>{if(!n)return;const y0=y(acc),y1=y(acc+n);s+=`<rect x="${x(i)-bw/2}" y="${y1}" width="${bw}" height="${Math.max(0,y0-y1-1)}" fill="var(--c-${CATS[j][0]})" opacity="${wk==null||wk===d.w?1:.45}"><title>Viikko ${d.w}: ${CATS[j][1]} ${n}</title></rect>`;acc+=n});
-    const tot=acc;s+=`<text x="${x(i)}" y="${y(tot)-4}" text-anchor="middle" style="fill:var(--ink)">${tot}</text><text x="${x(i)}" y="${H-8}" text-anchor="middle"${wk===d.w?' style="fill:var(--ink);font-weight:600"':""}>vk ${d.w}${weeks.some(x=>x.week===d.w&&!x.partial)?"":"*"}</text>`});
-  s+=`</svg>`;$("trend").innerHTML=s;
-  const lg=el("div",{class:"legend"},CATS.map(([k,n])=>el("span",{},el("i",{class:"cs",style:`background:var(--c-${k});width:10px;height:10px`})," "+n)));if(ws.some(w=>!weeks.some(x=>x.week===w&&!x.partial)))lg.append(el("span",{},"* kesken, tarkistamatta"));$("trend").append(lg);
+  data.forEach((d,i)=>{let acc=0;d.c.forEach((n,j)=>{if(!n)return;const y0=y(acc),y1=y(acc+n);svg.append(svgEl("rect",{x:x(i)-bw/2,y:y1,width:bw,height:Math.max(0,y0-y1-1),fill:`var(--c-${CATS[j][0]})`,opacity:wk==null||wk===d.w?1:.45},svgEl("title",{},`Viikko ${d.w}: ${CATS[j][1]} ${n}`)));acc+=n});
+    const tot=acc;svg.append(svgEl("text",{x:x(i),y:y(tot)-4,"text-anchor":"middle",style:"fill:var(--ink)"},String(tot)),svgEl("text",{x:x(i),y:H-8,"text-anchor":"middle",style:wk===d.w?"fill:var(--ink);font-weight:600":null},`vk ${d.w}${weeks.some(x=>x.week===d.w&&!x.partial)?"":"*"}`))});
+  const lg=el("div",{class:"legend"},CATS.map(([k,n])=>el("span",{},el("i",{class:"cs",style:`background:var(--c-${k});width:10px;height:10px`})," "+n)));if(ws.some(w=>!weeks.some(x=>x.week===w&&!x.partial)))lg.append(el("span",{},"* kesken, tarkistamatta"));
+  $("trend").replaceChildren(svg,lg);
   const list=filtered({base:true});const by=Object.create(null);list.forEach(e=>{const a=e.attribution||"ei nimetty";if(a!=="__proto__"&&a!=="constructor"&&a!=="prototype")by[a]=(by[a]||0)+1});
   const rows=Object.entries(by).sort((a,b)=>b[1]-a[1]);const m=Math.max(1,...rows.map(r=>r[1]));
-  const at=$("attr");at.innerHTML="";at.append(el("div",{class:"eyebrow"},"Nimetty tekijä"+(wk==null?" · kaikki viikot":` · viikko ${wk}`)));
+  const at=$("attr");at.replaceChildren(el("div",{class:"eyebrow"},"Nimetty tekijä"+(wk==null?" · kaikki viikot":` · viikko ${wk}`)));
   rows.forEach(([a,n])=>at.append(el("div",{class:"attr-row"},el("span",{},a),el("div",{class:"bar"},el("i",{style:`width:${n/m*100}%;${a==="ei nimetty"?"background:var(--k-epaily)":""}`})),el("span",{class:"mono"},n))));
   if(!rows.length)at.append(el("div",{class:"muted"},"Ei tapahtumia valinnoilla."));
 }
@@ -454,7 +474,7 @@ const filterKey=()=>JSON.stringify([[...st.cats].sort(),[...st.confs].sort(),st.
 function renderLog(){
   const list=sortLog(filtered());const k=filterKey();if(k!==logKey){logKey=k;st.logLimit=PAGE}
   $("logCount").textContent=`${list.length} tapahtumaa`+(list.length>st.logLimit?` · näytetään ${st.logLimit}`:"");
-  const log=$("log");log.innerHTML="";
+  const log=$("log");log.replaceChildren();
   if(!list.length){log.append(el("div",{class:"empty-state"},events.length?"Ei tapahtumia näillä suodattimilla.":"Tapahtumia ei vielä ole."));return}
   const per=Object.create(null);list.forEach(e=>{const q=wkKey(e);per[q]=(per[q]||0)+1});
   let cur=null;list.slice(0,st.logLimit).forEach(e=>{const q=wkKey(e);if(q!==cur){cur=q;log.append(weekHead(wkOf(e),per[q]))}log.append(evCard(e,true))});
@@ -463,7 +483,7 @@ function renderLog(){
 }
 
 function renderLatest(){
-  const box=$("latest");box.innerHTML="";const key=e=>(e.published||e.date||"");
+  const box=$("latest");box.replaceChildren();const key=e=>(e.published||e.date||"");
   const top=events.slice().sort((a,b)=>key(b).localeCompare(key(a))||(b.date||"").localeCompare(a.date||"")).slice(0,6);
   if(!top.length){box.append(el("li",{class:"muted"},loadedOnce?"Ei tapahtumia.":"Ladataan…"));return}
   top.forEach(e=>box.append(el("li",{},el("button",{type:"button",title:"Näytä tapahtuma Tapahtumat-välilehdellä",onclick:()=>jumpTo(e.id)},
@@ -474,7 +494,7 @@ function renderLatest(){
 const THREAD_GREY=30,THREAD_HIDE=60;
 function daysSince(d){const t=Date.parse((d||"").slice(0,10)+"T12:00:00Z");return isNaN(t)?0:Math.floor((Date.now()-t)/864e5)}
 function renderThreads(){
-  const box=$("threads");box.innerHTML="";const groups=Object.create(null);
+  const box=$("threads");box.replaceChildren();const groups=Object.create(null);
   filtered({ignoreWeek:true,base:true}).forEach(e=>{if(e.thread&&e.thread!=="__proto__"&&e.thread!=="constructor"&&e.thread!=="prototype")(groups[e.thread]=groups[e.thread]||[]).push(e)});
   let hidden=0;const gs=[];
   Object.entries(groups).filter(([,a])=>a.length>1).forEach(([k,a])=>{
@@ -493,7 +513,7 @@ function renderThreads(){
 }
 
 function renderFinland(){
-  const fe=$("fiEvents");fe.innerHTML="";
+  const fe=$("fiEvents");fe.replaceChildren();
   const list=events.filter(e=>e.finland).sort((a,b)=>(b.date||"").localeCompare(a.date||"")||(b.published||"").localeCompare(a.published||""));
   $("fiScope").textContent=`${list.length} tapahtumaa`;
   if(!list.length){fe.append(el("div",{class:"empty-state"},"Ei Suomea koskevia tapahtumia."));return}
@@ -519,14 +539,14 @@ function renderRuns(){
 function weekBounds(y,w){const j4=new Date(Date.UTC(y,0,4));const mon=new Date(j4);mon.setUTCDate(j4.getUTCDate()-((j4.getUTCDay()+6)%7)+(w-1)*7);const sun=new Date(mon);sun.setUTCDate(mon.getUTCDate()+6);const f=x=>x.toISOString().slice(0,10);return[f(mon),f(sun)]}
 let repText="";
 function renderReport(){
-  const box=$("rep");box.innerHTML="";repText="";const wk=repWeek();
+  const box=$("rep");box.replaceChildren();repText="";const wk=repWeek();
   {const ws=allWeeks();const ci=wk==null?ws.length:ws.indexOf(wk);$("repPrev").disabled=ci<=0;$("repNext").disabled=wk==null||ci>=ws.length-1;}
   if(wk==null){$("repScope").textContent="";box.append(el("p",{class:"muted"},"Ei viikkoja raportoitavaksi."));$("repCopy").hidden=true;return}
   const wd=weeks.find(w=>w.week===wk);
   const evs=events.filter(e=>wkOf(e)===wk);
   const yr=(wd&&wd.year)||+String((evs[0]&&(evs[0].published||evs[0].date))||new Date().toISOString()).slice(0,4);
   const [s,e]=wd&&wd.start?[wd.start,wd.end]:weekBounds(yr,wk);
-  $("repScope").textContent=wd&&wd.partial?`Kesken${wd.updatedAt?" · päivitetty "+fmt(wd.updatedAt):""} · sisältää tarkistamattomia tapahtumia`:wd?(wd.verifiedAt?`Tarkistettu ${fmt(wd.verifiedAt)}`:"Koottu viikkokatsauksesta"):"Kesken · sisältää tarkistamattomia tapahtumia";
+  $("repScope").textContent=wd&&wd.partial?"Kesken · sisältää tarkistamattomia tapahtumia":wd?(wd.verifiedAt?`Tarkistettu ${fmt(wd.verifiedAt)}`:"Koottu viikkokatsauksesta"):"Kesken · sisältää tarkistamattomia tapahtumia";
   const title=`Euroopan turvallisuuskatsaus, viikko ${wk} (${fmtShort(s)}–${fmt(e)})`;
   const refs=[],refIdx=new Map();const ref=src=>{if(!refIdx.has(src.u)){refs.push(src);refIdx.set(src.u,refs.length)}return refIdx.get(src.u)};
   const lines=[title,""];
@@ -547,25 +567,22 @@ function renderReport(){
   repText=lines.join("\n");$("repCopy").hidden=!evs.length;
 }
 
-function renderConfLegend(){const b=$("confLegend");b.innerHTML="";CONF.forEach(([k,n])=>b.append(el("span",{class:"pill",style:`color:var(--k-${k})`},n)))}
+function renderConfLegend(){const b=$("confLegend");b.replaceChildren();CONF.forEach(([k,n])=>b.append(el("span",{class:"pill",style:`color:var(--k-${k})`},n)))}
 
 function renderFresh(){
   if(!loadedOnce)return;const s=status;const n=`${events.length} tapahtumaa · ${weeks.length} viikkokatsausta`;
-  if(s&&s.lastUpdated){const late=Date.now()-Date.parse(s.lastUpdated)>30*36e5;
-    setStatus(late?"warn":"live",`Päivitetty ${fmtShort(s.lastUpdated)} klo ${s.lastUpdated.slice(11,16).replace(":",".")}`);
-    if(late)$("statusText").append(el("span",{class:"late"}," · päivitys myöhässä"));
-    $("status").title=n}
+  const d=s&&s.lastUpdated?isoDate(s.lastUpdated):null;
+  if(d){setStatus("live",`Päivitetty ${d.getDate()}.${d.getMonth()+1}. klo ${pad(d.getHours())}.${pad(d.getMinutes())}`);$("status").title=n}
   else{setStatus("live",n);$("status").title=""}
 }
 function renderTabCounts(){if(!loadedOnce)return;$("tabn-tapahtumat").textContent=events.length;$("tabn-suomi").textContent=events.filter(e=>e.finland).length;$("tabn-aiheet").textContent=activeThreads||""}
 function render(){renderFresh();renderControls();renderSummary();renderLatest();renderReport();renderMap();renderTrend();renderLog();renderThreads();renderFinland();renderRuns();renderTabCounts();
-  const s=status,ft=$("foot");
+  const ft=$("foot");
   ft.replaceChildren(
     "Tiedot perustuvat julkisiin viranomais- ja uutislähteisiin (",
     el("button",{class:"reset",type:"button",onclick:()=>goTab("lahteet")},"Lähteet"),
     "). Tiivistelmät on laadittu omin sanoin; tarkista yksityiskohdat alkuperäislähteistä.",
-    loadedOnce?` ${events.length} tapahtumaa, ${weeks.length} viikkokatsausta.`:"",
-    s&&s.lastUpdated?` Viimeksi päivitetty ${fmt(s.lastUpdated)} klo ${s.lastUpdated.slice(11,16)}.`:""
+    loadedOnce?` ${events.length} tapahtumaa, ${weeks.length} viikkokatsausta.`:""
   )}
 
 $("fWeek").addEventListener("change",e=>{st.repWeek=e.target.value;render()});
@@ -638,4 +655,5 @@ setInterval(load,REFRESH_MS);
 })();
 </script>
 
-</body></html>
+</body>
+</html>
