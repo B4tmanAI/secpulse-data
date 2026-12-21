@@ -3,9 +3,7 @@
   "year": 2026,
   "start": "2026-12-14",
   "end": "2026-12-20",
-  "partial": true,
-  "updatedAt": "2026-12-20T18:50:00+02:00",
-  "picture": "Viikko kesken, tarkistamatta. Tukholmassa alkoi oikeudenkäynti Iraniin kytketyn HAYI-ryhmän synagogaiskujen valmistelusta, ja Liettuan VSD varoitti sabotaasiin värväyksestä Telegramin kautta. Britannia nimesi Venäjän FSB:n energiasektoriinsa kohdistuneen kyberiskun tekijäksi, ja EU tuomitsi Venäjän hybridikampanjan sekä asetti uusia pakotteita informaatiovaikuttamisesta. Britannian puolustusvoimain komentaja arvioi Venäjän sotakynnyksen alittavan paineen kovenevan. Ruotsissa Fagerstan kouluisku alettiin tutkia terroristirikoksena. Supo varoitti Venäjän erikoispalvelujen tietojenkalastelusta Signal-tileihin, Tanskan FE arvioi Itämeren jännitteiden kasvavan, ja Latvian tuomioistuimet antoivat Venäjän hyväksi tehdyistä vakoiluista kaksi tuomiota. Puolan valtionyhtiö Orlenin ja sähköyhtiö Tauronin kohdanneet kyberiskut häiritsivät huoltoasemia Puolassa ja Baltiassa; Venäjän vastuuta ei ole vahvistettu. Romania kertoi estäneensä useita Venäjältä ohjattuja sabotaasiyrityksiä ja syytti Venäjää kolmeen kauppa-alukseen Sulinan lähellä kohdistuneista drooni-iskuista. Itämeren alueen sisäministerit vaativat Tallinnassa tiedustelutiedon nopeampaa jakoa sabotaasin torjumiseksi. New York Timesin ja RFE/RL:n mukaan Yhdysvaltain tiedustelu arvioi alustavasti Venäjän GRU:n olleen Serbian Prva Iskra -räjähdetehtaan 12.12. räjähdysten takana.",
+  "picture": "Viikon keskiössä oli Venäjän hybriditoiminta: EU tuomitsi sen kiihtyvänä kampanjana ja asetti informaatiovaikuttamisesta uusia pakotteita, Britannia nimesi FSB:n energiasektorin kyberiskun tekijäksi, ja Britannian, Tanskan, Latvian ja Suomen viranomaiset varoittivat paineen, sabotaasin tai tietojenkalastelun lisääntymisestä. Mustallamerellä droonit osuivat kolmeen kauppa-alukseen Romanian aluevesillä, ja Romanian presidentti sanoi niiden olleen venäläisiä; lisäksi Romanian viranomaiset kertoivat estäneensä Venäjältä ohjattuja sabotaasiyrityksiä. Puolan Orlenin kyberisku häiritsi huoltoasemia myös Liettuassa ja Tšekissä, mutta tekijää ei ole vahvistettu.",
   "finlandNotes": [],
   "coverage": {
     "supo": "luettu",
@@ -34,5 +32,6 @@
     "europol": "ei_pvm",
     "consilium": "luettu"
   },
-  "coverageNote": "20.12.: Viralliset viranomaissyötteet ja -sivut tarkistettu (Europol ilman julkaisupäivämääriä); Säpo, KAPO, VSD, PET, FE, BfV, MI5, Nato, Puolustusvoimat, Viron RIA, Liettuan NKSC ja Counter Terrorism Policing käyty läpi verkkohakujen kautta. Puolan operatiivista johtoa ei haettu tänään."
+  "coverageNote": "Säpon, KAPOn, VSD:n, PETin, FE:n, BfV:n, Puolustusvoimien ja Europolin tiedotteita ei voitu lukea päivämäärällisenä luettelona, joten niiden osalta kattavuus perustuu hakuihin ja voi olla puutteellinen. Osa lähdesivuista ei avautunut, eikä kaikille tapahtumille saatu virallista lähdettä.",
+  "verifiedAt": "2026-12-21T06:12:00+02:00"
 }

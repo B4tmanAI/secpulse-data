@@ -7,8 +7,8 @@
     "SE",
     "DE"
   ],
-  "title": "Tukholmassa alkoi oikeudenkäynti HAYI-ryhmän synagogaiskujen valmistelusta",
-  "summary": "Tukholman käräjäoikeudessa alkoi 15.12. pääkäsittely Belgiassa asuvaa Irakin kansalaista vastaan, jota syytetään terroririkoksen valmistelusta ja osallisuudesta terroristijärjestöön. Syyttäjän mukaan HAYI-ryhmä voidaan yhdistää Iranin hallintoon; syytetty kiistää syytteet ja käsittelyn on määrä päättyä 22.12.",
+  "title": "Tukholman oikeudenkäynti HAYI-ryhmän synagogaiskujen valmistelusta",
+  "summary": "Tukholman käräjäoikeuden pääkäsittelyn oli määrä alkaa 15.12. Belgiassa asuvaa Irakin kansalaista vastaan, jota syytetään terroririkoksen valmistelusta ja osallisuudesta terroristijärjestöön, ja päättyä noin 22.12. Syyttäjän mukaan HAYI-ryhmä voidaan yhdistää Iranin hallintoon.",
   "claimant": "Ruotsin syyttäjäviranomainen",
   "confidence": "oikeus",
   "attribution": "Iran",
@@ -26,5 +26,5 @@
   ],
   "finland": false,
   "thread": "hayi-ryhma",
-  "origin": "paivittainen"
+  "origin": "viikkokatsaus"
 }

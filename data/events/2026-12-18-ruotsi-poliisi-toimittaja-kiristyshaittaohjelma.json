@@ -1,0 +1,29 @@
+{
+  "week": 51,
+  "date": "2026-12-18",
+  "published": "2026-12-18",
+  "category": "kyber",
+  "countries": [
+    "SE"
+  ],
+  "title": "Ruotsi: epäilty kiristyshyökkäys poliisin järjestelmätoimittajaan – metsästäjärekisterin tiedot voivat olla vaarantuneet",
+  "summary": "Ruotsin poliisin mukaan yhteen sen järjestelmätoimittajista kohdistui epäilty kiristyshaittaohjelmahyökkäys, joka koskee haavoittunutta riistaa jäljittävien metsästäjien kansallista rekisteriä; tietojen varastamisesta ei ole merkkejä, mutta sitä ei voida sulkea pois. SVT:n mukaan rekisterissä on muun muassa osoite- ja asetietoja, ja noin tuhannelle metsästäjälle on ilmoitettu.",
+  "claimant": "Ruotsin poliisi",
+  "confidence": "viranomainen",
+  "attribution": "ei nimetty",
+  "sources": [
+    {
+      "t": "Polisen: Misstänkt ransomwareattack hos en av polisens systemleverantörer",
+      "u": "https://polisen.se/aktuellt/nyheter/nationell/2026/december/misstankt-ransomwareattack-hos-en-av-polisens-systemleverantorer/",
+      "d": "2026-12-18"
+    },
+    {
+      "t": "SVT: Cyberattack mot polisens system för eftersöksjägare",
+      "u": "https://www.svt.se/nyheter/inrikes/cyberattack-mot-polisen-jaktregistret-kan-ha-lackt",
+      "d": "2026-12-18"
+    }
+  ],
+  "finland": false,
+  "thread": null,
+  "origin": "viikkokatsaus"
+}

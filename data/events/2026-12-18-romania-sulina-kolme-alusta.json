@@ -5,7 +5,7 @@
   "category": "painostus",
   "countries": ["RO"],
   "title": "Droonit osuivat kolmeen kauppa-alukseen Sulinan lähellä – Romanian presidentti: Venäjän Krimiltä laukaisemia",
-  "summary": "Droonit osuivat perjantaina kolmeen kauppa-alukseen Romanian aluevesillä lähellä Sulinaa, ja tankkeri Oris Sofin kapteeni on kateissa. Presidentti Nicușor Dan sanoi lauantaina droonien olevan venäläisiä ja lähetetty Krimiltä, minkä hän perusteli lentoradalla; ulkoministeriö tuomitsi iskut uutena vastuuttomana eskalaationa ja Romania tiedotti Naton liittolaisia ja EU-kumppaneita.",
+  "summary": "Droonit osuivat perjantaina kolmeen kauppa-alukseen Romanian aluevesillä lähellä Sulinaa, ja tankkeri Oris Sofin kapteeni on kateissa. Presidentti Nicușor Dan sanoi lauantaina droonien olevan venäläisiä ja lähetetty Krimiltä, minkä hän perusteli lentoradalla; ulkoministeriö tuomitsi iskut uutena vastuuttomana eskalaationa ja Romania tiedotti Naton liittolaisia ja EU-kumppaneita. Kyiv Postin mukaan Naton tiedottaja ei itse nimennyt tekijää vaan viittasi Romanian arvioon.",
   "claimant": "Romanian presidentti Nicușor Dan; Romanian ulkoministeriö",
   "confidence": "poliittinen",
   "attribution": "Venäjä",
@@ -21,12 +21,12 @@
       "d": "2026-12-18"
     },
     {
-      "t": "Euronews (AFP): 'There is no doubt': Romania blames Russia over Black Sea drone strikes",
-      "u": "https://www.euronews.com/2026/12/19/captain-missing-after-drones-strike-three-merchant-ships-in-black-sea",
-      "d": "2026-12-19"
+      "t": "Kyiv Post: Romanian F-16s Shoot Down Drone Over Black Sea",
+      "u": "https://www.kyivpost.com/post/93479",
+      "d": "2026-12-20"
     }
   ],
   "finland": false,
   "thread": "mustameri",
-  "origin": "paivittainen"
+  "origin": "viikkokatsaus"
 }

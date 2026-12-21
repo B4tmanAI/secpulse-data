@@ -4,8 +4,8 @@
   "published": "2026-12-17",
   "category": "kyber",
   "countries": ["PL", "LT", "CZ"],
-  "title": "Kyberisku Puolan valtionyhtiö Orlenille häiritsi huoltoasemia Puolassa ja Baltiassa",
-  "summary": "Puolan valtio-omisteisen Orlenin järjestelmiin kohdistui vakava kyberisku, joka pysäytti huoltoasemien toimintaa Puolassa, Liettuassa ja Tšekissä; sähköyhtiö Tauron kertoi mahdollisesta luvattomasta pääsystä asiakastietoihin. Orlen sanoi iskun tulleen todennäköisesti idästä ja energiaministeri arvioi sen viittaavan Venäjään, mutta digiministeri sanoi Venäjän vastuuta ei vielä vahvistetun.",
+  "title": "Kyberisku Puolan valtionyhtiö Orlenille häiritsi huoltoasemia Puolassa ja Liettuassa",
+  "summary": "Puolan valtio-omisteisen Orlenin järjestelmiin kohdistui vakava kyberisku, joka pysäytti huoltoasemien toimintaa Puolassa, Liettuassa ja Tšekissä; sähköyhtiö Tauron kertoi mahdollisesta luvattomasta pääsystä asiakastietoihin. Orlen sanoi iskun tulleen todennäköisesti idästä ja energiaministeri arvioi sen viittaavan Venäjään, mutta digiministeri sanoi Venäjän vastuuta ei vielä vahvistetun; hänen mukaansa Orlenin iskuun liittyi kiristyshaittaohjelma.",
   "claimant": "Orlen ja Puolan energiaministeri (Venäjä-arvio); Puolan digiasioiden ministeri (vastuu vahvistamatta)",
   "confidence": "epaily",
   "attribution": "ei nimetty",
@@ -23,5 +23,5 @@
   ],
   "finland": false,
   "thread": null,
-  "origin": "paivittainen"
+  "origin": "viikkokatsaus"
 }

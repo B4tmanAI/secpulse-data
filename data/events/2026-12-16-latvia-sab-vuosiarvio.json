@@ -7,7 +7,7 @@
     "LV"
   ],
   "title": "Latvian SAB: Venäjän hybridi-iskut lisääntyvät ja laajenevat vuonna 2027",
-  "summary": "Latvian tiedustelu- ja turvallisuuspalvelu SAB arvioi vuosikatsauksessaan, että Venäjän hybridi-iskujen määrä ja mittakaava kasvavat vuonna 2027 ja että aggressiivisemmat operaatiot voivat vaurioittaa vakavasti infrastruktuuria ja aiheuttaa siviiliuhreja. Perinteisen sotilaallisen hyökkäyksen todennäköisyyden SAB arvioi pysyvän pienenä.",
+  "summary": "Latvian tiedustelu- ja turvallisuuspalvelu SAB arvioi joulukuun turvallisuusennusteessaan, että Venäjän hybridi-iskujen määrä ja mittakaava kasvavat vuonna 2027 ja että aggressiivisemmat operaatiot voivat vaurioittaa vakavasti infrastruktuuria ja aiheuttaa siviiliuhreja. Perinteisen sotilaallisen hyökkäyksen todennäköisyyden SAB arvioi pysyvän pienenä.",
   "claimant": "Latvian SAB",
   "confidence": "viranomainen",
   "attribution": "Venäjä",
@@ -20,5 +20,5 @@
   ],
   "finland": false,
   "thread": null,
-  "origin": "paivittainen"
+  "origin": "viikkokatsaus"
 }
