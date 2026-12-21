@@ -5,11 +5,10 @@ const safeCat=c=>Object.prototype.hasOwnProperty.call(CATN,c)?c:"painostus";
 const CONF=[["oikeus","Tuomioistuin tai syyttäjä"],["viranomainen","Turvallisuusviranomainen"],["poliittinen","Poliitikon arvio"],["epaily","Epäilty, ei vahvistettu"]];
 const CONFN=Object.fromEntries(CONF);
 const safeConf=c=>Object.prototype.hasOwnProperty.call(CONFN,c)?c:"epaily";
-const TILES=[["NO",3,0],["SE",4,0],["FI",5,0],["DK",3,1],["EE",5,1],["IE",0,2],["GB",1,2],["NL",2,2],["DE",3,2],["PL",4,2],["LV",5,2],["BE",2,3],["CZ",3,3],["SK",4,3],["LT",5,3],["FR",1,4],["LU",2,4],["AT",3,4],["HU",4,4],["RO",5,4],["ES",0,5],["IT",3,5],["BG",5,5]];
-const CN={FI:"Suomi",SE:"Ruotsi",NO:"Norja",DK:"Tanska",EE:"Viro",LV:"Latvia",LT:"Liettua",PL:"Puola",DE:"Saksa",GB:"Iso-Britannia",IE:"Irlanti",NL:"Alankomaat",BE:"Belgia",LU:"Luxemburg",FR:"Ranska",IT:"Italia",RO:"Romania",BG:"Bulgaria",CZ:"Tšekki",SK:"Slovakia",AT:"Itävalta",HU:"Unkari",ES:"Espanja",EU:"EU / useita maita",BY:"Valko-Venäjä",RS:"Serbia",RU:"Venäjä",UA:"Ukraina",US:"Yhdysvallat"};
+const CN={FI:"Suomi",SE:"Ruotsi",NO:"Norja",DK:"Tanska",EE:"Viro",LV:"Latvia",LT:"Liettua",PL:"Puola",DE:"Saksa",GB:"Iso-Britannia",IE:"Irlanti",NL:"Alankomaat",BE:"Belgia",LU:"Luxemburg",FR:"Ranska",IT:"Italia",RO:"Romania",BG:"Bulgaria",CZ:"Tšekki",SK:"Slovakia",AT:"Itävalta",HU:"Unkari",ES:"Espanja",PT:"Portugali",SI:"Slovenia",HR:"Kroatia",GR:"Kreikka",MT:"Malta",CY:"Kypros",EU:"EU / useita maita",BY:"Valko-Venäjä",RS:"Serbia",RU:"Venäjä",UA:"Ukraina",US:"Yhdysvallat"};
 const THREADN=Object.assign(Object.create(null),{"kylmalaitteet":"Kylmälaiteiskut","starlink":"Starlink-iskut","pommiuhkaukset":"Pommiuhkaukset","mustameri":"Mustameren drooni-iskut","baltia-droonit":"Droonit Baltiassa","latvian-raja":"Latvian itäraja","viron-raja":"Viro ja Venäjän raja","brasov":"Brașovin sabotaasiverkosto","tusk-isku":"Iskusuunnitelma Tuskia vastaan","suomenlahti-droonit":"Droonit Suomenlahdella"});
 
-let events=[], weeks=[], status=null, runsData=null, loadedOnce=false, activeThreads=0;
+let events=[], weeks=[], status=null, runsData=null, europeMap=null, mapLoadFailed=false, loadedOnce=false, activeThreads=0;
 const PAGE=25;
 const st={repWeek:"latest",cats:new Set(),confs:new Set(),text:"",country:null,logLimit:PAGE};
 
@@ -67,27 +66,102 @@ function renderSummary(){
   cards.forEach(([n,l,d])=>kpis.append(el("div",{class:"kpi"},el("b",{},n),el("span",{},l),d?el("span",{class:"delta"},d):null)));
 }
 
+function showMapTip(ev,target,name,n){
+  const tip=$("mapTooltip"),wrap=$("mapWrap");
+  if(!tip||!wrap)return;
+  tip.textContent=`${name}: ${n} tapahtumaa`;
+  tip.hidden=false;
+  const wr=wrap.getBoundingClientRect();
+  let x,y;
+  if(ev&&typeof ev.clientX==="number"&&ev.clientX>0){x=ev.clientX-wr.left;y=ev.clientY-wr.top}
+  else{const tr=target.getBoundingClientRect();x=tr.left+tr.width/2-wr.left;y=tr.top+tr.height/2-wr.top}
+  const tw=tip.offsetWidth||120,th=tip.offsetHeight||28;
+  const clampedX=Math.max(tw/2+6,Math.min(wr.width-tw/2-6,x));
+  const clampedY=y-th-10<6?y+14:y-th-10;
+  tip.style.setProperty("left",`${Math.round(clampedX)}px`);
+  tip.style.setProperty("top",`${Math.round(clampedY)}px`);
+}
+function hideMapTip(){const tip=$("mapTooltip");if(tip)tip.hidden=true}
+
 function renderMap(){
   const list=filtered({base:true});const cnt=Object.create(null);list.forEach(e=>(e.countries||[]).forEach(c=>{if(c!=="__proto__"&&c!=="constructor"&&c!=="prototype")cnt[c]=(cnt[c]||0)+1}));
-  const max=Math.max(1,...TILES.map(t=>cnt[t[0]]||0));
-  const box=$("tiles");box.replaceChildren();
-  for(let r=0;r<6;r++)for(let c=0;c<7;c++){const t=TILES.find(x=>x[1]===c&&x[2]===r);
-    if(!t){box.append(el("div",{"aria-hidden":"true"}));continue}
-    const n=cnt[t[0]]||0;const lvl=n?Math.min(4,Math.max(1,Math.ceil(n/max*4))):0;
-    const b=el("button",{type:"button",class:`tile h${lvl}`+(t[0]==="FI"?" fi":"")+(n?"":" empty"),"aria-pressed":String(st.country===t[0]),"aria-label":`${CN[t[0]]||t[0]}: ${n} tapahtumaa`,title:`${CN[t[0]]||t[0]}: ${n}`,style:lvl?`background:var(--heat${lvl})`:"",onclick:()=>{if(!n&&st.country!==t[0])return;st.country=st.country===t[0]?null:t[0];render();if(st.country)goTab("tapahtumat")}},el("span",{class:"cc"},t[0]),n?el("span",{class:"n"},n):null);
-    if(!n&&st.country!==t[0])b.disabled=true;
-    box.append(b)}
-  const oth=Object.entries(cnt).filter(([k])=>!TILES.some(t=>t[0]===k));
-  $("others").replaceChildren();if(oth.length){$("others").append("Kartan ulkopuolella: ");oth.forEach(([k,n],i)=>{$("others").append(el("button",{class:"reset",type:"button",onclick:()=>{st.country=st.country===k?null:k;render();if(st.country)goTab("tapahtumat")}},`${CN[k]||k} ${n}`),i<oth.length-1?", ":"")})}
+  const box=$("tiles");box.replaceChildren();hideMapTip();
   $("mapScope").textContent="kaikki viikot";
+  if(!europeMap){
+    box.append(el("div",{class:"empty-state"},mapLoadFailed?"Karttapohjaa ei voitu ladata.":"Ladataan karttaa…"));
+    $("others").replaceChildren();
+    return;
+  }
+  const countries=europeMap.countries||[];
+  const onMap=new Set(countries.map(c=>c.code));
+  const max=Math.max(1,...countries.map(c=>cnt[c.code]||0));
+  const svg=svgEl("svg",{viewBox:europeMap.viewBox,class:"eu-map",role:"img","aria-label":"Euroopan tapahtumakartta"});
+  const bgLayer=svgEl("g",{class:"map-bg-layer","aria-hidden":"true"});
+  (europeMap.bg||[]).forEach(b=>bgLayer.append(svgEl("path",{class:"map-bg",d:b.d})));
+  svg.append(bgLayer);
+
+  const cLayer=svgEl("g",{class:"map-countries"});
+  const lLayer=svgEl("g",{class:"map-labels","aria-hidden":"true"});
+  // Piirrä Suomi, valittu maa ja pienet markkerimaat viimeisenä, jotteivät reunukset peity.
+  const ordered=countries.slice().sort((a,b)=>{
+    const pa=(a.marker?2:0)+(a.code==="FI"?3:0)+(st.country===a.code?4:0);
+    const pb=(b.marker?2:0)+(b.code==="FI"?3:0)+(st.country===b.code?4:0);
+    return pa-pb;
+  });
+  ordered.forEach(c=>{
+    const code=c.code,name=CN[code]||code,n=cnt[code]||0;
+    const lvl=n?Math.min(4,Math.max(1,Math.ceil(n/max*4))):0;
+    const active=st.country===code;
+    const canClick=n>0||active;
+    const cls=`country h${lvl}`+(code==="FI"?" fi":"")+(n?"":" empty")+(c.marker?" has-marker":"");
+    const selectCountry=()=>{if(!canClick)return;st.country=active?null:code;render();if(st.country)goTab("tapahtumat")};
+    const g=svgEl("g",{
+      class:cls,
+      role:"button",
+      tabindex:canClick?"0":"-1",
+      "aria-pressed":String(active),
+      "aria-disabled":String(!canClick),
+      "aria-label":`${name}: ${n} tapahtumaa`,
+      "data-cc":code,
+    });
+    g.append(svgEl("path",{class:"map-shape",d:c.d}));
+    if(c.marker){
+      g.append(svgEl("circle",{class:"map-marker",cx:c.label[0],cy:c.label[1],r:8.5}));
+    }
+    if(canClick){
+      g.addEventListener("click",selectCountry);
+      g.addEventListener("keydown",e=>{if(e.key==="Enter"||e.key===" "){e.preventDefault();selectCountry()}});
+    }
+    g.addEventListener("pointerenter",e=>showMapTip(e,g,name,n));
+    g.addEventListener("pointermove",e=>showMapTip(e,g,name,n));
+    g.addEventListener("pointerleave",hideMapTip);
+    g.addEventListener("focus",()=>showMapTip(null,g,name,n));
+    g.addEventListener("blur",hideMapTip);
+    cLayer.append(g);
+    if(n>0){
+      const tCls=`map-n${lvl>=3?" inv":""}${c.marker?" marker-n":""}`;
+      lLayer.append(svgEl("text",{class:tCls,x:c.label[0],y:c.label[1],"dominant-baseline":"central","text-anchor":"middle"},String(n)));
+    }
+  });
+  svg.append(cLayer,lLayer);
+  box.append(svg);
+
+  const oth=Object.entries(cnt).filter(([k])=>!onMap.has(k));
+  $("others").replaceChildren();
+  if(oth.length){
+    $("others").append("Kartan ulkopuolella: ");
+    oth.forEach(([k,n],i)=>{
+      $("others").append(el("button",{class:"reset",type:"button",onclick:()=>{st.country=st.country===k?null:k;render();if(st.country)goTab("tapahtumat")}},`${CN[k]||k} ${n}`),i<oth.length-1?", ":"");
+    });
+  }
 }
 
 function renderTrend(){
   const ws=allWeeks();const base=filtered({ignoreWeek:true,base:true});
-  const W=560,H=210,pl=26,pr=8,pt=10,pb=26;const iw=W-pl-pr,ih=H-pt-pb;
+  const W=960,H=240,pl=30,pr=10,pt=14,pb=28;const iw=W-pl-pr,ih=H-pt-pb;
   const data=ws.map(w=>({w:Number(w)||0,c:CATS.map(([k])=>base.filter(e=>wkOf(e)===w&&e.category===k).length)}));
   const max=Math.max(4,...data.map(d=>d.c.reduce((a,b)=>a+b,0)));const step=max<=10?2:5;const top=Math.ceil(max/step)*step;
-  const y=v=>pt+ih-(v/top)*ih;const bw=ws.length?Math.min(48,iw/ws.length*0.62):0;const x=i=>pl+(i+0.5)*(iw/Math.max(1,ws.length));
+  const y=v=>pt+ih-(v/top)*ih;const bw=ws.length?Math.min(64,iw/ws.length*0.58):0;const x=i=>pl+(i+0.5)*(iw/Math.max(1,ws.length));
   const svg=svgEl("svg",{viewBox:`0 0 ${W} ${H}`,width:"100%",role:"img","aria-label":"Pinottu pylväskaavio tapahtumista luokittain viikoittain"});
   for(let v=0;v<=top;v+=step){svg.append(svgEl("line",{x1:pl,x2:W-pr,y1:y(v),y2:y(v),stroke:"var(--line)","stroke-width":1}),svgEl("text",{x:pl-6,y:y(v)+3,"text-anchor":"end"},String(v)))}
   const wk=null;
@@ -286,8 +360,15 @@ renderConfLegend();render();
 /* ---- Data: data.json ja runs.json ---- */
 const REFRESH_MS=10*60*1000;
 async function getJson(name){const r=await fetch(name+"?t="+Date.now(),{cache:"no-store"});if(!r.ok)throw new Error(name+": HTTP "+r.status);return r.json()}
+async function getStaticJson(name){const r=await fetch(name);if(!r.ok)throw new Error(name+": HTTP "+r.status);return r.json()}
 async function load(){
-  const [dataRes,runsRes]=await Promise.allSettled([getJson("data.json"),getJson("runs.json")]);
+  const tasks=[getJson("data.json"),getJson("runs.json")];
+  if(!europeMap)tasks.push(getStaticJson("assets/europe-map.json"));
+  const [dataRes,runsRes,mapRes]=await Promise.allSettled(tasks);
+  if(mapRes){
+    if(mapRes.status==="fulfilled"&&mapRes.value&&Array.isArray(mapRes.value.countries)){europeMap=mapRes.value;mapLoadFailed=false}
+    else if(!europeMap)mapLoadFailed=true;
+  }
   if(dataRes.status==="fulfilled"){
     const d=dataRes.value;
     events=Array.isArray(d.events)?d.events:[];
