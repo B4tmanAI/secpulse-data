@@ -1,0 +1,24 @@
+{
+  "week": 51,
+  "date": "2026-12-16",
+  "published": "2026-12-16",
+  "category": "painostus",
+  "countries": [
+    "LV"
+  ],
+  "title": "Latvian SAB: Venäjän hybridi-iskut lisääntyvät ja laajenevat vuonna 2027",
+  "summary": "Latvian tiedustelu- ja turvallisuuspalvelu SAB arvioi vuosikatsauksessaan, että Venäjän hybridi-iskujen määrä ja mittakaava kasvavat vuonna 2027 ja että aggressiivisemmat operaatiot voivat vaurioittaa vakavasti infrastruktuuria ja aiheuttaa siviiliuhreja. Perinteisen sotilaallisen hyökkäyksen todennäköisyyden SAB arvioi pysyvän pienenä.",
+  "claimant": "Latvian SAB",
+  "confidence": "viranomainen",
+  "attribution": "Venäjä",
+  "sources": [
+    {
+      "t": "LSM: Latvian security service chief: The number and scale of Russia's hybrid attacks will increase",
+      "u": "https://eng.lsm.lv/article/society/defence/16.12.2026-latvian-security-service-chief-the-number-and-scale-of-russias-hybrid-attacks-will-increase.a676427/",
+      "d": "2026-12-16"
+    }
+  ],
+  "finland": false,
+  "thread": null,
+  "origin": "paivittainen"
+}

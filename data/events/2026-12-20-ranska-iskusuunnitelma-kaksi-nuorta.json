@@ -1,0 +1,29 @@
+{
+  "week": 51,
+  "date": "2026-12-20",
+  "published": "2026-12-20",
+  "category": "sabotaasi",
+  "countries": [
+    "FR"
+  ],
+  "title": "Ranska: kahta nuorta epäillään terrori-iskun suunnittelusta poliitikkoja ja medioita vastaan",
+  "summary": "Ranskan terrorisminvastainen syyttäjä kertoi, että kaksi nuorta, joista toinen on alaikäinen, on asetettu syytteeseen johtavaan tutkintaan ja vangittu epäiltynä väkivaltaisen teon valmistelusta; he kiistävät epäilyt. Sisäministerin mukaan tiedustelupalvelut paljastivat hankkeen, jonka kohteina olivat mediat ja eri puolueiden poliitikot.",
+  "claimant": "Ranskan terrorisminvastainen syyttäjä (PNAT)",
+  "confidence": "oikeus",
+  "attribution": "ei nimetty",
+  "sources": [
+    {
+      "t": "France 24: Laurent Nuñez confirme un projet d'attentat déjoué visant des politiques et des médias",
+      "u": "https://www.france24.com/fr/france/20261220-france-laurent-nu%C3%B1ez-confirme-un-projet-d-attentat-d%C3%A9jou%C3%A9-visant-des-politiques-et-des-m%C3%A9dias",
+      "d": "2026-12-20"
+    },
+    {
+      "t": "Yle (STT): Ranskassa teinipoikien epäillään suunnitelleen terrori-iskuja",
+      "u": "https://yle.fi/a/74-20263367",
+      "d": "2026-12-20"
+    }
+  ],
+  "finland": false,
+  "thread": null,
+  "origin": "paivittainen"
+}

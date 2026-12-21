@@ -1,0 +1,29 @@
+{
+  "week": 51,
+  "date": "2026-12-19",
+  "published": "2026-12-19",
+  "category": "painostus",
+  "countries": [
+    "RO"
+  ],
+  "title": "Romanian F-16 pudotti maan ilmatilaan tulleen droonin Mustanmeren yllä",
+  "summary": "Romanian puolustusministeriön mukaan maan F-16-hävittäjät ampuivat 19.12. iltapäivällä alas ilmatilaan tulleen droonin Mustanmeren yllä. Ministeriö ei kertonut droonin alkuperää.",
+  "claimant": "Romanian puolustusministeriö",
+  "confidence": "viranomainen",
+  "attribution": "ei nimetty",
+  "sources": [
+    {
+      "t": "Kyiv Independent: Romanian F-16 pilots shoot down drone over Black Sea",
+      "u": "https://kyivindependent.com/romanian-f-16-pilots-shoot-down-drone-over-black-sea/",
+      "d": "2026-12-19"
+    },
+    {
+      "t": "Kyiv Post: Romanian F-16s Shoot Down Drone Over Black Sea",
+      "u": "https://www.kyivpost.com/post/93479",
+      "d": "2026-12-20"
+    }
+  ],
+  "finland": false,
+  "thread": "mustameri",
+  "origin": "paivittainen"
+}

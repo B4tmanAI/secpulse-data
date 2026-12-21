@@ -1,0 +1,29 @@
+{
+  "week": 51,
+  "date": "2026-12-19",
+  "published": "2026-12-19",
+  "category": "sabotaasi",
+  "countries": [
+    "DE"
+  ],
+  "title": "Berliinin poliisi otti islamistiksi luokitellun vaarallisen henkilön säilöön joulutorien suojaamiseksi",
+  "summary": "Berliinin poliisi otti 19.12. vastaisena yönä kiinni islamistiseksi uhaksi luokitellun miehen, jonka kerrotaan rikkoneen hänelle määrättyä joulutorikieltoa, ja teki kotietsinnän. Poliisin mukaan häntä pidetään ennalta estävässä säilössä enintään 25.12. asti; mahdollista iskusuunnitelmaa ei ole vahvistettu.",
+  "claimant": "Berliinin poliisi",
+  "confidence": "viranomainen",
+  "attribution": "ei nimetty",
+  "sources": [
+    {
+      "t": "ZDFheute: Berliner Polizei nimmt islamistischen Gefährder vorsorglich fest",
+      "u": "https://www.zdfheute.de/politik/deutschland/festnahme-islamist-anschlag-100.html",
+      "d": "2026-12-19"
+    },
+    {
+      "t": "Tagesspiegel: Um Anschlag auf Weihnachtsmärkte zu verhindern: Berliner Polizei schickt islamistischen Gefährder bis zum ersten Feiertag in Gewahrsam",
+      "u": "https://www.tagesspiegel.de/berlin/um-anschlag-auf-weihnachtsmarkte-zu-verhindern-berliner-polizei-schickt-islamistischen-gefahrder-bis-zum-ersten-feiertag-in-gewahrsam-16430857.html",
+      "d": "2026-12-20"
+    }
+  ],
+  "finland": false,
+  "thread": null,
+  "origin": "paivittainen"
+}
