@@ -10,7 +10,9 @@ const THREADN=Object.assign(Object.create(null),{"kylmalaitteet":"Kylmälaiteisk
 
 let events=[], weeks=[], status=null, runsData=null, europeMap=null, mapLoadFailed=false, loadedOnce=false, activeThreads=0;
 const PAGE=25;
-const st={repWeek:"latest",cats:new Set(),confs:new Set(),text:"",country:null,logLimit:PAGE};
+const MAP_PERIODS=[["year","Kuluva vuosi"],["month","Kuluva kuukausi"],["week","Kuluva viikko"],["all","Kaikki"]];
+const MONTHS_FI=["tammikuu","helmikuu","maaliskuu","huhtikuu","toukokuu","kesäkuu","heinäkuu","elokuu","syyskuu","lokakuu","marraskuu","joulukuu"];
+const st={repWeek:"latest",mapPeriod:"year",cats:new Set(),confs:new Set(),text:"",country:null,logLimit:PAGE};
 
 const $=id=>document.getElementById(id);
 const applyStyle=(n,s)=>{for(const p of String(s).split(";")){const i=p.indexOf(":");if(i>0)n.style.setProperty(p.slice(0,i).trim(),p.slice(i+1).trim())}};
@@ -83,10 +85,47 @@ function showMapTip(ev,target,name,n){
 }
 function hideMapTip(){const tip=$("mapTooltip");if(tip)tip.hidden=true}
 
+function isoWeekKey(dateObj){
+  const t=new Date(Date.UTC(dateObj.getFullYear(),dateObj.getMonth(),dateObj.getDate()));
+  const day=(t.getUTCDay()+6)%7;
+  t.setUTCDate(t.getUTCDate()-day+3);
+  const y=t.getUTCFullYear();
+  const f=new Date(Date.UTC(y,0,4));
+  const w=1+Math.round(((t-f)/864e5-3+((f.getUTCDay()+6)%7))/7);
+  return {year:y,week:w,key:y*100+w};
+}
+function filterMapEvents(list){
+  const now=new Date(),y=now.getFullYear(),m=now.getMonth()+1;
+  const p=st.mapPeriod;
+  if(p==="all")return {list,label:"kaikki viikot"};
+  if(p==="year"){
+    const yStr=String(y);
+    return {list:list.filter(e=>String(e.published||e.date||"").slice(0,4)===yStr),label:`vuosi ${y}`};
+  }
+  if(p==="month"){
+    const ym=`${y}-${pad(m)}`;
+    return {list:list.filter(e=>String(e.published||e.date||"").slice(0,7)===ym),label:`${MONTHS_FI[m-1]} ${y}`};
+  }
+  const wk=isoWeekKey(now);
+  return {list:list.filter(e=>wkKey(e)===wk.key),label:`viikko ${wk.week} · ${wk.year}`};
+}
+function renderMapControls(){
+  const mp=$("mapPeriod");
+  if(!mp)return;
+  mp.replaceChildren();
+  MAP_PERIODS.forEach(([k,n])=>mp.append(el("button",{
+    class:"chip",
+    type:"button",
+    "aria-pressed":String(st.mapPeriod===k),
+    onclick:()=>{if(st.mapPeriod===k)return;st.mapPeriod=k;renderMap()}
+  },n)));
+}
 function renderMap(){
-  const list=filtered({base:true});const cnt=Object.create(null);list.forEach(e=>(e.countries||[]).forEach(c=>{if(c!=="__proto__"&&c!=="constructor"&&c!=="prototype")cnt[c]=(cnt[c]||0)+1}));
+  renderMapControls();
+  const {list,label}=filterMapEvents(filtered({base:true}));
+  const cnt=Object.create(null);list.forEach(e=>(e.countries||[]).forEach(c=>{if(c!=="__proto__"&&c!=="constructor"&&c!=="prototype")cnt[c]=(cnt[c]||0)+1}));
   const box=$("tiles");box.replaceChildren();hideMapTip();
-  $("mapScope").textContent="kaikki viikot";
+  $("mapScope").textContent=loadedOnce?`${label} · ${list.length} tapahtumaa`:label;
   if(!europeMap){
     box.append(el("div",{class:"empty-state"},mapLoadFailed?"Karttapohjaa ei voitu ladata.":"Ladataan karttaa…"));
     $("others").replaceChildren();

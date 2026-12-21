@@ -108,6 +108,7 @@ input[type=search]{min-width:0;width:240px;max-width:100%}
 /* grid */
 .two{display:grid;grid-template-columns:minmax(0,1fr);gap:20px}
 /* vector map */
+.map-controls{margin-bottom:10px}
 .map-wrap{position:relative;border-radius:8px;overflow:hidden;border:1px solid var(--edge);background:color-mix(in srgb,var(--bg) 55%,var(--panel))}
 .map-stage{width:100%;line-height:0}
 .eu-map{display:block;width:100%;height:auto;max-height:600px;overflow:hidden}
