@@ -18,7 +18,7 @@
 <link rel="stylesheet" href="assets/app.css">
 </head>
 <body>
-
+<a class="skip-link" href="#main-content">Siirry sisältöön</a>
 <div class="wrap">
   <div class="pulse-bar">
     <a class="pulse-brand" href="/"><span aria-hidden="true">←</span><span class="pulse-brand-dot" aria-hidden="true"></span><span>Pulse</span></a>
@@ -41,6 +41,7 @@
     <button class="tab" role="tab" id="tabbtn-lahteet" data-tab="lahteet" aria-controls="tab-lahteet" type="button">Lähteet</button>
   </nav>
 
+  <main id="main-content">
   <div class="tabpanel" id="tab-yleiskuva" role="tabpanel" aria-labelledby="tabbtn-yleiskuva" hidden>
   <section class="summary" aria-label="Viikon tilannekuva">
     <div class="panel picture">
@@ -150,6 +151,7 @@
   </section>
 
   </div>
+  </main>
 
   <footer id="foot">Tiedot perustuvat julkisiin viranomais- ja uutislähteisiin (<a href="#lahteet">Lähteet</a>). Tiivistelmät on laadittu omin sanoin; tarkista yksityiskohdat alkuperäislähteistä.</footer>
 </div>

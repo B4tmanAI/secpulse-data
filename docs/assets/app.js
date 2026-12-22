@@ -266,17 +266,26 @@ function renderThreads(){
   filtered({ignoreWeek:true,base:true}).forEach(e=>{if(e.thread&&e.thread!=="__proto__"&&e.thread!=="constructor"&&e.thread!=="prototype")(groups[e.thread]=groups[e.thread]||[]).push(e)});
   let hidden=0;const gs=[];
   Object.entries(groups).filter(([,a])=>a.length>1).forEach(([k,a])=>{
-    a.sort((x,y)=>(x.published||x.date).localeCompare(y.published||y.date));
-    const last=a[a.length-1],age=daysSince(last.published||last.date);
+    a.sort((x,y)=>(y.published||y.date).localeCompare(x.published||x.date));
+    const newest=a[0],oldest=a[a.length-1],age=daysSince(newest.published||newest.date);
     if(age>THREAD_HIDE){hidden++;return}
-    gs.push([k,a,age])});
+    gs.push([k,a,age,oldest,newest])});
   activeThreads=gs.length;
   gs.sort((x,y)=>(x[2]>THREAD_GREY)-(y[2]>THREAD_GREY)||y[1].length-x[1].length);
   if(!gs.length)box.append(el("div",{class:"muted"},"Ei seurattavia jatkuvia aiheita."));
-  gs.forEach(([k,a,age])=>{
-    box.append(el("div",{class:"thread"+(age>THREAD_GREY?" stale":"")},el("h3",{style:"font-size:15px"},THREADN[k]||k),el("div",{class:"eyebrow"},`${a.length} käännettä · ${fmtShort(a[0].published||a[0].date)}–${fmtShort(a[a.length-1].published||a[a.length-1].date)}`),
-      age>THREAD_GREY?el("div",{class:"quiet"},`Ei uusia käänteitä ${age} päivään. Poistuu listalta, kun yli ${THREAD_HIDE} päivää.`):null,
-      el("ol",{},a.map(e=>el("li",{style:`--c:var(--c-${safeCat(e.category)})`},el("span",{class:"d"},fmt(e.published||e.date)+" · "+(CONFN[e.confidence]||"")),e.title)))))});
+  gs.forEach(([k,a,age,oldest,newest])=>{
+    const isStale=age>THREAD_GREY;
+    box.append(el("div",{class:"thread"+(isStale?" stale":"")},
+      el("div",{class:"thread-head"},
+        el("h3",{style:"font-size:15px"},THREADN[k]||k),
+        isStale?el("span",{class:"stale-badge"},`Hiljainen · ${age} pv`):null),
+      el("div",{class:"eyebrow"},`${a.length} käännettä · ${fmtShort(oldest.published||oldest.date)}–${fmtShort(newest.published||newest.date)}`),
+      isStale?el("div",{class:"quiet"},`Poistuu listalta, kun yli ${THREAD_HIDE} päivää.`):null,
+      el("ol",{},a.map((e,i)=>el("li",{class:i===0?"is-latest":null,style:`--c:var(--c-${safeCat(e.category)})`},
+        el("div",{class:"d-row"},
+          i===0?el("span",{class:"latest-badge"},"Uusin"):null,
+          el("span",{class:"d"},fmt(e.published||e.date)+" · "+(CONFN[e.confidence]||""))),
+        el("span",{class:"t-title"},e.title))))))});
   if(hidden)box.append(el("div",{class:"muted",style:"grid-column:1/-1;font-size:12px"},`${hidden} päättynyttä aihetta piilotettu (ei uusia käänteitä yli ${THREAD_HIDE} päivään). Tapahtumat näkyvät edelleen Tapahtumat-välilehdellä.`));
 }
 
