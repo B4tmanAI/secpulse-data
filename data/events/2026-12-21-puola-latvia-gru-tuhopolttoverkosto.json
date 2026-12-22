@@ -1,0 +1,32 @@
+{
+  "week": 52,
+  "date": "2026-12-21",
+  "published": "2026-12-21",
+  "category": "sabotaasi",
+  "countries": ["PL", "LV", "IT"],
+  "title": "Puola ja Latvia: neljä pidätettiin Ukrainaa tukevien kohteiden tuhopolttosuunnitelmista – viranomaisten mukaan GRU:n tehtäviä",
+  "summary": "Puolan ABW ja Latvian VDD kertoivat pidättäneensä yhteistyössä neljä Puolan kansalaista ja yhden Italian kansalaisen. Heitä epäillään heinäkuun tuhopoltosta Ukrainaa tukevan järjestön tiloihin Riikassa sekä Gdańskissa valmisteilla olleesta Ukrainan armeijalle tarkoitetun varaston tuhopoltosta; viranomaiset arvioivat tehtävien tulleen Venäjän sotilastiedustelu GRU:lta.",
+  "claimant": "ABW ja VDD",
+  "confidence": "viranomainen",
+  "attribution": "Venäjä",
+  "sources": [
+    {
+      "t": "ABW: Czterech Polaków zatrzymanych za działania na rzecz Rosji",
+      "u": "https://www.abw.gov.pl/pl/aktualnosci/2861,Czterech-Polakow-zatrzymanych-za-dzialania-na-rzecz-Rosji.html",
+      "d": "2026-12-21"
+    },
+    {
+      "t": "VDD: VDD in cooperation with Polish partner service has detained the arsonists of charity organisation \"Tavi draugi\" building",
+      "u": "https://vdd.gov.lv/en/news/press-releases/vdd-in-cooperation-with-polish-partner-service-has-detained-the-arsonists-of-charity-organisation-tavi-draugi-building",
+      "d": "2026-12-21"
+    },
+    {
+      "t": "Notes from Poland: Poland says it foiled planned Russian arson attack on Ukrainian supply store",
+      "u": "https://notesfrompoland.com/2026/12/21/poland-says-it-has-foiled-planned-russian-arson-attack-on-ukrainian-supply-store/",
+      "d": "2026-12-21"
+    }
+  ],
+  "finland": false,
+  "thread": null,
+  "origin": "paivittainen"
+}
