@@ -1,0 +1,29 @@
+{
+  "week": 52,
+  "date": "2026-12-22",
+  "published": "2026-12-22",
+  "category": "sabotaasi",
+  "countries": [
+    "RS"
+  ],
+  "title": "Uutistiedot: Baričin tehdasräjähdyksissä epäillään aseistettuja drooneja, GRU:n arvioidaan olleen vastuussa",
+  "summary": "New York Timesin mukaan länsimaiset tiedusteluviranomaiset epäilevät aseistettujen droonien osuneen Prva Iskran räjähdetehtaan varastoihin ja arvioivat GRU:n olleen operaation takana; näyttö on alustavaa eikä Serbia tai USA ole vahvistanut väitettä julkisesti. Kreml kiistää osallisuuden perusteettomana, ja kuolleita on ilmoitettu vähintään 20.",
+  "claimant": "Yhdysvaltain ja liittolaisten tiedusteluviranomaiset (New York Timesin mukaan)",
+  "confidence": "epaily",
+  "attribution": "Venäjä",
+  "sources": [
+    {
+      "t": "Yle: NYT: Venäjän määräyksestä lennätetyt droonit Serbian tehdasräjähdysten taustalla",
+      "u": "https://yle.fi/a/74-20263792",
+      "d": "2026-12-22"
+    },
+    {
+      "t": "SVT: Uppgifter: Drönare bakom explosionerna i Serbien – Ryssland pekas ut",
+      "u": "https://www.svt.se/nyheter/utrikes/uppgifter-dronare-bakom-explosionerna-i-serbien-ryssland-pekas-ut",
+      "d": "2026-12-23"
+    }
+  ],
+  "finland": false,
+  "thread": "prva-iskra",
+  "origin": "paivittainen"
+}

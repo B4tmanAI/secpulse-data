@@ -1,0 +1,39 @@
+{
+  "week": 52,
+  "date": "2026-12-23",
+  "published": "2026-12-23",
+  "category": "painostus",
+  "countries": [
+    "FI"
+  ],
+  "title": "Ilmavoimat ampui alas todennäköisesti miehittämättömän ilma-aluksen Pihtipudkaan lähellä – epäilty alueloukkaus",
+  "summary": "Puolustusvoimat kertoi ampuneensa alas Suomen ilmatilaan tulleen, todennäköisesti miehittämättömän kohteen Havukkamäen alueella noin 20 km Pihtipudkaalta koilliseen. Tapausta tutkitaan epäiltynä alueloukkauksena, ja Rajavartiolaitos on käynnistänyt esitutkinnan ja on yhteydessä Venäjän rajavartiopalveluun; kohteen alkuperää viranomaiset eivät ole kertoneet.",
+  "claimant": "Puolustusvoimat, puolustusministeri ja Rajavartiolaitos",
+  "confidence": "viranomainen",
+  "attribution": "ei nimetty",
+  "sources": [
+    {
+      "t": "Puolustusvoimat: Ilmavoimat torjui kohteen Suomen ilmatilassa",
+      "u": "https://puolustusvoimat.fi/-/1951206/ilmavoimat-torjui-kohteen-suomen-ilmatilassa",
+      "d": "2026-12-23"
+    },
+    {
+      "t": "Puolustusministeriö: Epäilty alueloukkaus, jonka Puolustusvoimat on torjunut Suomen ilmatilassa",
+      "u": "https://defmin.fi/-/epailty-alueloukkaus-jonka-puolustusvoimat-on-torjunut-suomen-ilmatilassa",
+      "d": "2026-12-23"
+    },
+    {
+      "t": "Rajavartiolaitos: Rajavartiolaitos on käynnistänyt esitutkinnan epäillystä alueloukkauksesta",
+      "u": "https://raja.fi/-/rajavartiolaitos-on-kaynnistanyt-esitutkinnan-epaillysta-alueloukkauksesta",
+      "d": "2026-12-23"
+    },
+    {
+      "t": "Yle: Ilmavoimat: Pohjois-Pohjanmaalla alas ammuttu kohde oli drooni tai ohjus, joka tuli itärajan yli",
+      "u": "https://yle.fi/a/74-20263911",
+      "d": "2026-12-23"
+    }
+  ],
+  "finland": true,
+  "thread": null,
+  "origin": "paivittainen"
+}
