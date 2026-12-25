@@ -1,0 +1,29 @@
+{
+  "week": 52,
+  "date": "2026-12-25",
+  "published": "2026-12-25",
+  "category": "painostus",
+  "countries": [
+    "FI"
+  ],
+  "title": "Puolustusministeriö: venäläisen sotilasilma-aluksen epäillään loukanneen Suomen ilmatilaa Porvoon edustalla",
+  "summary": "Puolustusministeriön mukaan venäläisen sotilasilma-aluksen epäillään loukanneen Suomen ilmatilaa Suomenlahdella Porvoon edustalla perjantai-iltana 25.12. Puolustusministeri Häkkänen kertoi epäilyä käsiteltävän vakavasti ja tutkinnan alkaneen heti; Rajavartiolaitos vastaa tutkinnasta ja tiedottamisesta.",
+  "claimant": "Puolustusministeriö",
+  "confidence": "viranomainen",
+  "attribution": "Venäjä",
+  "sources": [
+    {
+      "t": "Puolustusministeriö: Epäilty alueloukkaus Suomenlahdella",
+      "u": "https://defmin.fi/-/epailty-alueloukkaus-suomenlahdella",
+      "d": "2026-12-25"
+    },
+    {
+      "t": "Yle: Venäjän epäillään loukanneen Suomen ilmatilaa Porvoon edustalla",
+      "u": "https://yle.fi/a/74-20264022",
+      "d": "2026-12-25"
+    }
+  ],
+  "finland": true,
+  "thread": "suomen-ilmatilaloukkaukset",
+  "origin": "paivittainen"
+}

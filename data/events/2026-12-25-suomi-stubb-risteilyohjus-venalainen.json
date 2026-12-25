@@ -1,0 +1,34 @@
+{
+  "week": 52,
+  "date": "2026-12-25",
+  "published": "2026-12-25",
+  "category": "painostus",
+  "countries": [
+    "FI"
+  ],
+  "title": "Stubb: Pyhäjärvellä alas ammuttu kohde erittäin todennäköisesti venäläinen risteilyohjus",
+  "summary": "Presidentti Stubb sanoi 25.12. tiedotustilaisuudessa, että 23.12. alas ammuttu kohde oli erittäin todennäköisesti venäläinen H-101-risteilyohjus, jossa oli räjähdysainetta. Hänen mukaansa ei ole perusteita olettaa, että ohjus olisi tarkoituksella suunnattu Suomeen, mutta tapaus on erittäin vakava ja poikkeuksellinen.",
+  "claimant": "Presidentti Alexander Stubb",
+  "confidence": "poliittinen",
+  "attribution": "Venäjä",
+  "sources": [
+    {
+      "t": "Yle: Stubb: Kyseessä oli todennäköisesti venäläinen risteilyohjus",
+      "u": "https://yle.fi/a/74-20263911/64-3-316473",
+      "d": "2026-12-25"
+    },
+    {
+      "t": "Yle: Pyhäjärvellä ammuttiin alas venäläinen risteilyohjus",
+      "u": "https://yle.fi/a/74-20263996",
+      "d": "2026-12-25"
+    },
+    {
+      "t": "SVT: Experterna om nedskjutna ryska roboten: Väldigt allvarligt",
+      "u": "https://www.svt.se/nyheter/utrikes/experterna-om-nedskjutna-ryska-roboten-valdigt-allvarligt",
+      "d": "2026-12-25"
+    }
+  ],
+  "finland": true,
+  "thread": "suomen-ilmatilaloukkaukset",
+  "origin": "paivittainen"
+}
