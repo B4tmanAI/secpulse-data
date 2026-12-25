@@ -4,8 +4,8 @@
   "start": "2026-12-21",
   "end": "2026-12-27",
   "partial": true,
-  "updatedAt": "2026-12-24T06:20:00+02:00",
-  "picture": "Viikko kesken, tarkistamatta. Puolan ABW ja Latvian VDD kertoivat pidättäneensä neljä Puolan ja yhden Italian kansalaisen Ukrainaa tukevien kohteiden tuhopolttosuunnitelmista; viranomaiset arvioivat tehtävien tulleen GRU:lta. Latvian VDD varoitti matkustamasta Venäjälle ja Valko-Venäjälle joulun aikaan. Ilmavoimat ampui 23.12. alas Suomen ilmatilaan tulleen todennäköisesti miehittämättömän kohteen, ja New York Timesin mukaan Serbian räjähdetehtaan iskussa epäillään käytetyn drooneja.",
+  "updatedAt": "2026-12-25T06:05:00+02:00",
+  "picture": "Viikko kesken, tarkistamatta. Puolan ABW ja Latvian VDD kertoivat pidättäneensä neljä Puolan ja yhden Italian kansalaisen Ukrainaa tukevien kohteiden tuhopolttosuunnitelmista; viranomaiset arvioivat tehtävien tulleen GRU:lta. Latvian VDD varoitti matkustamasta Venäjälle ja Valko-Venäjälle joulun aikaan. Ilmavoimat ampui 23.12. alas Suomen ilmatilaan tulleen todennäköisesti miehittämättömän kohteen, ; Rajavartiolaitos kertoi 24.12. kohteen löytyneen ja tulleen Kaakkois-Suomen suunnalta. New York Timesin mukaan Serbian räjähdetehtaan iskussa epäillään käytetyn drooneja.",
   "finlandNotes": [],
   "coverage": {
     "supo": "luettu",
@@ -34,5 +34,5 @@
     "europol": "ei_pvm",
     "consilium": "luettu"
   },
-  "coverageNote": "21.–24.12. (päivitetty 24.12. aamulla): Viralliset viranomaissyötteet ja -sivut tarkistettu (Europol ilman julkaisupäivämääriä); Puolustusvoimat, KAPO, VSD, PET, FE, Säpo, BfV, MI5, Nato, Puolan operatiivinen johto, Liettuan puolustusministeriö ja NKSC, Viron RIA, muut Britannian ministeriöt ja Counter Terrorism Policing käyty läpi verkkohakujen kautta."
+  "coverageNote": "21.–25.12. (päivitetty 25.12. aamulla): Viralliset viranomaissyötteet ja -sivut tarkistettu (Europol ilman julkaisupäivämääriä); Puolustusvoimat, KAPO, VSD, PET, FE, Säpo, BfV, MI5, Nato, Puolan operatiivinen johto, Liettuan puolustusministeriö ja NKSC, Viron RIA, muut Britannian ministeriöt ja Counter Terrorism Policing käyty läpi verkkohakujen kautta."
 }

@@ -1,0 +1,24 @@
+{
+  "week": 52,
+  "date": "2026-12-24",
+  "published": "2026-12-24",
+  "category": "painostus",
+  "countries": [
+    "FI"
+  ],
+  "title": "Rajavartiolaitos: alas ammuttu kohde tuli Kaakkois-Suomen suunnalta ja on löydetty",
+  "summary": "Rajavartiolaitos kertoi 24.12., että ilmatilaloukkaus kesti noin 35 minuuttia ja kohde tuli Suomen ilmatilaan Kaakkois-Suomen alueelta. Kohde ammuttiin alas Pihtiputaan ja Pyhäsalmen välisellä alueella, Oulun poliisi eristi pudotuspaikan ja kohde löytyi. Esitutkinta jatkuu, ja kohteen tyyppi ja alkuperä selvitetään; seuraava tiedote on luvassa 28.12.",
+  "claimant": "Rajavartiolaitos",
+  "confidence": "viranomainen",
+  "attribution": "ei nimetty",
+  "sources": [
+    {
+      "t": "Rajavartiolaitos: Rajavartiolaitos tutkii 23.12.2026 tapahtunutta epäiltyä alueloukkausta",
+      "u": "https://raja.fi/-/rajavartiolaitos-tutkii-23.12.2026-tapahtunutta-epailtya-alueloukkausta",
+      "d": "2026-12-24"
+    }
+  ],
+  "finland": true,
+  "thread": null,
+  "origin": "paivittainen"
+}
