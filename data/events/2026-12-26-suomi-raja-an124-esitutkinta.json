@@ -1,0 +1,29 @@
+{
+  "week": 52,
+  "date": "2026-12-26",
+  "published": "2026-12-26",
+  "category": "painostus",
+  "countries": [
+    "FI"
+  ],
+  "title": "Rajavartiolaitos: Porvoon edustan epäilty ilmatilaloukkaus tehtiin venäläisellä AN-124-kuljetuskoneella, kesto noin kaksi minuuttia",
+  "summary": "Rajavartiolaitos kertoi 26.12. aloittaneensa esitutkinnan perjantai-iltana Suomenlahdella Porvoon edustalla tapahtuneesta epäillystä alueloukkauksesta, jossa epäillään Venäjän asevoimien AN-124-kuljetuskonetta. Loukkauksen kesto oli noin kaksi minuuttia, ja tiedotteen mukaan vastaavia epäiltyjä loukkauksia on tutkittu samalla alueella aiemminkin.",
+  "claimant": "Rajavartiolaitos",
+  "confidence": "viranomainen",
+  "attribution": "Venäjä",
+  "sources": [
+    {
+      "t": "Rajavartiolaitos: Rajavartiolaitos on aloittanut tutkinnan epäillystä alueloukkauksesta Suomenlahdella",
+      "u": "https://raja.fi/-/rajavartiolaitos-on-aloittanut-tutkinnan-epaillysta-alueloukkauksesta-suomenlahdella",
+      "d": "2026-12-26"
+    },
+    {
+      "t": "Yle: Rajavartiolaitos: Epäillyn alueloukkauksen kesto oli noin kaksi minuuttia",
+      "u": "https://yle.fi/a/74-20264043",
+      "d": "2026-12-26"
+    }
+  ],
+  "finland": true,
+  "thread": "suomen-ilmatilaloukkaukset",
+  "origin": "paivittainen"
+}
