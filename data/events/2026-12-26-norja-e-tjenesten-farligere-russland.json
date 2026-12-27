@@ -1,0 +1,29 @@
+{
+  "week": 52,
+  "date": "2026-12-26",
+  "published": "2026-12-26",
+  "category": "painostus",
+  "countries": [
+    "NO"
+  ],
+  "title": "Norjan tiedustelupäällikkö: Venäjä on ensi vuonna vaarallisempi, sabotaasiin varauduttava",
+  "summary": "Norjan tiedustelupalvelun (E-tjenesten) päällikkö arvioi NRK:n haastattelussa Venäjän muuttuvan asteittain vaarallisemmaksi ensi vuonna ja sanoi Norjan varautuvan Ukrainan tuesta johtuvaan sabotaasiin, jossa voidaan käyttää rikollisverkostoja. Hänen mukaansa Venäjä pyrkii myös lietsomaan eripuraa Euroopassa; virallinen uhka-arvio julkaistaan helmikuussa.",
+  "claimant": "E-tjenesten (päällikkö NRK:n haastattelussa)",
+  "confidence": "viranomainen",
+  "attribution": "Venäjä",
+  "sources": [
+    {
+      "t": "NRK: E-sjefen: – Russland blir farligere",
+      "u": "https://www.nrk.no/artikkel/e-sjefen-russland-blir-farligere-1536834",
+      "d": "2026-12-26"
+    },
+    {
+      "t": "DR: Norsk efterretningschef: Vi vil sandsynligvis se et farligere Rusland næste år",
+      "u": "https://www.dr.dk/nyheder/seneste/norsk-efterretningschef-vi-vil-sandsynligvis-se-et-farligere-rusland-naeste-aar",
+      "d": "2026-12-26"
+    }
+  ],
+  "finland": false,
+  "thread": null,
+  "origin": "paivittainen"
+}

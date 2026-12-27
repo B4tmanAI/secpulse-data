@@ -1,0 +1,29 @@
+{
+  "week": 52,
+  "date": "2026-12-26",
+  "published": "2026-12-26",
+  "category": "painostus",
+  "countries": [
+    "PL"
+  ],
+  "title": "Puola: venäläinen drooni loukkasi ilmatilaa ja putosi Hrubieszówin lähelle",
+  "summary": "Puolan operatiivinen johto kertoi venäläisen miehittämättömän ilma-aluksen loukanneen Puolan ilmatilaa 26.12. klo 19.24 ja pudonneen Itä-Puolaan lähelle Hrubieszówia. Alustavien tietojen mukaan drooni ajautui Puolaan, kun Ukraina häiritsi sen lentoa elektronisesti; puolustusministerin mukaan se oli Puolan ilmatilassa noin 2,5 minuuttia.",
+  "claimant": "Dowództwo Operacyjne RSZ (Puolan operatiivinen johto)",
+  "confidence": "viranomainen",
+  "attribution": "Venäjä",
+  "sources": [
+    {
+      "t": "Yle: Puola kertoo venäläisen droonin pudonneen maaperälleen (Reuters)",
+      "u": "https://yle.fi/a/74-20264069",
+      "d": "2026-12-26"
+    },
+    {
+      "t": "Rzeczpospolita: Naruszenie przestrzeni powietrznej Polski. To prawdopodobnie rosyjski dron",
+      "u": "https://www.rp.pl/konflikty-zbrojne/art45684321-przestrzen-powietrzna-polski-naruszona-kosiniak-kamysz-znaleziono-dron",
+      "d": "2026-12-26"
+    }
+  ],
+  "finland": false,
+  "thread": null,
+  "origin": "paivittainen"
+}
