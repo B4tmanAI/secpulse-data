@@ -1,0 +1,24 @@
+{
+  "week": 52,
+  "date": "2026-12-27",
+  "published": "2026-12-27",
+  "category": "painostus",
+  "countries": [
+    "FI"
+  ],
+  "title": "Pyhäjärven ohjus: viranomaiset tunnistivat venäläiseksi H-101-risteilyohjukseksi, tekninen tutkinta alkoi",
+  "summary": "Rajavartiolaitos kertoi 27.12., että paikan päällä tehdyn yhteisen tutkinnan perusteella 23.12. Suomen ilmatilaan tullut ja Pyhäjärvelle pudotettu ohjus oli viranomaisten mukaan venäläinen H-101-risteilyohjus. Ohjuksen osia vietiin 26.12. Keskusrikospoliisin yksityiskohtaiseen tekniseen tutkintaan, jossa selvitetään räjähteiden laatu ja määrä sekä ohjuksen alkuperäinen kohde; Rajavartiolaitos tutkii tapausta alueloukkauksena ja KRP vakavana yleisvaarana aiheuttavana tuottamuksena.",
+  "claimant": "Rajavartiolaitos",
+  "confidence": "viranomainen",
+  "attribution": "Venäjä",
+  "sources": [
+    {
+      "t": "Rajavartiolaitos: Pyhäjärvelle pudotetun ohjuksen tarkempi tekninen tutkinta on aloitettu",
+      "u": "https://raja.fi/-/-pyhajarvelle-pudotetun-ohjuksen-tarkempi-tekninen-tutkinta-on-aloitettu",
+      "d": "2026-12-27"
+    }
+  ],
+  "finland": true,
+  "thread": "suomen-ilmatilaloukkaukset",
+  "origin": "paivittainen"
+}
