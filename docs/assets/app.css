@@ -9,54 +9,19 @@
 :root[data-theme="dark"]{
   --c-painostus:#e47a5f; --c-sabotaasi:#b98ce0; --c-maahantulo:#e0b24a; --c-informaatio:#5cc2b8; --c-kyber:#7ea6ec; --k-oikeus:#5bc48c; --k-viranomainen:#6fb3db; --k-poliittinen:#e0b24a; --k-epaily:#93a3ad; --heat0:#263540; --heat1:#2a6345; --heat2:#7a6b20; --heat3:#d97834; --heat4:#df544c; --fi:#7fb2f0;
 }
-/* summary */
-.summary{display:grid;grid-template-columns:minmax(0,1.6fr) minmax(0,1fr);gap:20px}
-@media (max-width:820px){.summary{grid-template-columns:1fr}}
 /* latest */
 .latest button{grid-template-columns:52px 8px minmax(0,1fr) auto}
 .latest .x .u{color:var(--c-maahantulo)}
 @media (max-width:560px){.latest .t{white-space:normal}.latest .x{display:none}.latest button{grid-template-columns:44px 8px minmax(0,1fr)}}
-/* controls */
-@media (min-width:821px){.filters{position:sticky;top:calc(var(--tabs-h,48px) + 6px);z-index:4;box-shadow:0 8px 18px -14px rgba(0,0,0,.55)}}
-@media (max-width:640px){
-  .controls{flex-direction:column;align-items:stretch}
-  .controls .chips{flex-wrap:nowrap;overflow-x:auto;min-width:0;max-width:100%;scrollbar-width:thin;scrollbar-color:var(--control-border) transparent;padding-bottom:6px}
-  .controls .chips::-webkit-scrollbar{display:block;height:3px}
-  .controls .chips::-webkit-scrollbar-thumb{background:var(--control-border);border-radius:999px}
-  .controls .chip{flex:none;min-height:32px}
-  .controls input[type=search]{width:100%;min-height:36px}
-  .controls .reset,.reset{align-self:flex-start;min-height:28px;display:inline-flex;align-items:center}
-  .srcs-d>summary{min-height:28px;display:inline-flex;align-items:center}}
-/* grid */
-.two{display:grid;grid-template-columns:minmax(0,1fr);gap:20px}
-/* vector map */
+@media (max-width:640px){.srcs-d>summary{min-height:28px;display:inline-flex;align-items:center}}
+/* vector map overrides */
 .map-controls{margin-bottom:10px}
-.map-wrap{position:relative;max-width:754px;margin-inline:auto;border-radius:var(--radius-s);overflow:hidden;border:1px solid var(--edge);background:color-mix(in srgb,var(--bg) 55%,var(--panel))}
-.map-stage{width:100%;line-height:0}
-.eu-map{display:block;width:100%;height:auto;max-height:600px;overflow:hidden}
-.map-bg{fill:var(--soft);stroke:var(--panel);stroke-width:.6;stroke-linejoin:round;opacity:.7;pointer-events:none}
-.country{cursor:pointer;outline:none}
-.country .map-shape,.country .map-marker{fill:var(--heat0);stroke:var(--panel);stroke-width:.75;stroke-linejoin:round;transition:filter .12s ease,stroke .12s ease}
-.country.h1 .map-shape,.country.h1 .map-marker{fill:var(--heat1)}
-.country.h2 .map-shape,.country.h2 .map-marker{fill:var(--heat2)}
-.country.h3 .map-shape,.country.h3 .map-marker{fill:var(--heat3)}
-.country.h4 .map-shape,.country.h4 .map-marker{fill:var(--heat4)}
-.country.empty{cursor:default}
-.country.empty .map-shape,.country.empty .map-marker{fill:color-mix(in srgb,var(--heat0) 72%,transparent);stroke:var(--line);stroke-width:.65}
-.country.fi .map-shape{stroke:var(--fi);stroke-width:1.6}
-.country:not(.empty):hover .map-shape,.country:not(.empty):hover .map-marker{filter:brightness(1.12);stroke:var(--ink);stroke-width:1.2}
-.country.empty:hover .map-shape,.country.empty:hover .map-marker{stroke:var(--muted);stroke-width:.95}
-.country:focus-visible .map-shape,.country:focus-visible .map-marker{stroke:var(--accent);stroke-width:2}
-.country[aria-pressed="true"] .map-shape,.country[aria-pressed="true"] .map-marker{stroke:var(--ink);stroke-width:2.1}
-.eu-map text.map-n{font-family:var(--f-num);font-size:10.5px;font-weight:750;fill:var(--ink);pointer-events:none;paint-order:stroke fill;stroke:color-mix(in srgb,var(--panel) 50%,transparent);stroke-width:2px;stroke-linejoin:round}
-.eu-map text.map-n.inv{fill:var(--accent-ink);stroke:none}
+.eu-map text.map-n{font-size:10.5px}
 .eu-map text.map-n.marker-n{font-size:8.5px}
-.map-tooltip{position:absolute;z-index:3;transform:translateX(-50%);pointer-events:none;background:var(--ink);color:var(--bg);font-size:13px;font-weight:600;padding:4px 9px;border-radius:var(--radius-s);white-space:nowrap;box-shadow:0 6px 16px rgba(0,0,0,.28)}
-.ramp{display:inline-flex;gap:2px}.ramp i{width:14px;height:10px;border-radius:2px;display:block}
 .others{font-size:13px;color:var(--muted);margin-top:6px}
 /* charts */
 #trend svg{display:block;width:100%;height:auto;max-height:320px}
-.attr{display:grid;gap:6px;margin-top:16px}
+.attr{gap:6px;margin-top:16px}
 .attr-row{display:grid;grid-template-columns:120px minmax(0,1fr) 34px;gap:8px;align-items:center;font-size:13px}
 /* events */
 .log{display:grid;gap:0}
@@ -86,7 +51,6 @@
 .srcs{margin:6px 0 0;padding:0;list-style:none;display:grid;gap:2px;font-size:13px}
 .srcs a{overflow-wrap:anywhere}
 .daily{font-size:12px;color:var(--c-maahantulo);font-weight:600}
-.empty-state{padding:24px 0;color:var(--muted)}
 /* threads */
 .threads{display:grid;grid-template-columns:repeat(auto-fill,minmax(290px,1fr));gap:14px}
 .thread{display:flex;flex-direction:column;gap:4px;padding:14px 16px;border:1px solid var(--edge);border-radius:var(--radius);background:color-mix(in srgb,var(--bg) 35%,var(--panel));min-width:0}
@@ -106,15 +70,7 @@
 .thread li.is-latest .t-title{font-weight:600;color:var(--ink)}
 .thread .t-title{display:block}
 /* sources */
-.scroll{overflow-x:auto}
 .cs{display:inline-block;width:14px;height:14px;border-radius:4px;vertical-align:middle}
-table.logtbl{border-collapse:collapse;font-size:13px;width:100%}
-.logtbl th,.logtbl td{padding:7px 8px;text-align:left;border-bottom:1px solid var(--edge);vertical-align:top}
-.logtbl thead th{font-family:var(--f-num);font-weight:500;color:var(--muted)}
-.logtbl tbody th{font-weight:500}
-.src-links{padding-left:18px;margin:8px 0 14px}
-.src-links li{margin:3px 0}
-.src-sub{margin:16px 0 0;padding-top:14px;border-top:1px solid var(--edge)}
 /* weekly report */
 .rep-tools{display:flex;gap:10px;align-items:center;flex-wrap:wrap;margin:10px 0 4px}
 .rep-body{min-width:0}
@@ -129,4 +85,4 @@ table.logtbl{border-collapse:collapse;font-size:13px;width:100%}
 .rep-body ol.src li{margin:3px 0;overflow-wrap:anywhere}
 .rep-copy{width:100%;min-height:180px;margin-top:10px;font:12px/1.5 var(--f-mono);background:var(--panel);color:var(--ink);border:1px solid var(--line);border-radius:var(--radius-s);padding:8px}
 .rep-tools label.sel{display:flex;gap:6px;align-items:center;font-size:13px}
-@media (prefers-reduced-motion:reduce){.ev.flash{animation:none;outline:2px solid var(--accent)}.country .map-shape,.country .map-marker,.chip,.tab{transition:none}}
+@media (prefers-reduced-motion:reduce){.ev.flash{animation:none;outline:2px solid var(--accent)}}

@@ -17,8 +17,8 @@ const MONTHS_FI=["tammikuu","helmikuu","maaliskuu","huhtikuu","toukokuu","kesäk
 const st={repWeek:"latest",mapPeriod:"year",cats:new Set(),confs:new Set(),text:"",country:null,logLimit:PAGE};
 
 const $=id=>document.getElementById(id);
-const applyStyle=(n,s)=>{for(const p of String(s).split(";")){const i=p.indexOf(":");if(i>0)n.style.setProperty(p.slice(0,i).trim(),p.slice(i+1).trim())}};
-const el=(t,a={},...kids)=>{const n=document.createElement(t);for(const[k,v]of Object.entries(a)){if(k==="class")n.className=v;else if(k==="style")applyStyle(n,v);else if(k.startsWith("on"))n.addEventListener(k.slice(2),v);else if(k==="href"){if(/^https?:\/\//i.test(String(v)))n.setAttribute(k,v)}else n.setAttribute(k,v)}for(const c of kids.flat()){if(c==null||c===false)continue;n.append(c.nodeType?c:document.createTextNode(String(c)))}return n};
+const {applyStyle,safeUrl}=window.PulseUI;
+const el=(t,a={},...kids)=>{const n=document.createElement(t);for(const[k,v]of Object.entries(a)){if(k==="class")n.className=v;else if(k==="style")applyStyle(n,v);else if(k.startsWith("on"))n.addEventListener(k.slice(2),v);else if(k==="href"){const su=safeUrl(v);if(su)n.setAttribute(k,su)}else n.setAttribute(k,v)}for(const c of kids.flat()){if(c==null||c===false)continue;n.append(c.nodeType?c:document.createTextNode(String(c)))}return n};
 const svgEl=(t,a={},...kids)=>{const n=document.createElementNS("http://www.w3.org/2000/svg",t);for(const[k,v]of Object.entries(a||{})){if(v==null||v===false)continue;if(k==="style")applyStyle(n,v);else n.setAttribute(k,String(v))}for(const c of kids.flat()){if(c==null||c===false)continue;n.append(c.nodeType?c:document.createTextNode(String(c)))}return n};
 const pad=n=>String(n).padStart(2,"0");
 const isoDate=s=>{const d=s?new Date(s):null;return d&&!isNaN(d)?d:null};
@@ -375,13 +375,9 @@ function repStep(d){const ws=allWeeks();const i=ws.indexOf(repWeek())+d;if(i<0||
 $("repPrev").addEventListener("click",()=>repStep(-1));$("repNext").addEventListener("click",()=>repStep(1));
 $("fCountry").addEventListener("click",()=>{st.country=null;render()});
 const TABS=["yleiskuva","viikkoraportti","tapahtumat","aiheet","suomi","lahteet"];
-function showTab(t){if(!TABS.includes(t))t="yleiskuva";
-  TABS.forEach(k=>{const on=k===t;$("tab-"+k).hidden=!on;const b=$("tabbtn-"+k);b.setAttribute("aria-selected",String(on));b.tabIndex=on?0:-1});
-  try{localStorage.setItem("tk-tab",t)}catch(e){}}
-function goTab(t){if(location.hash.slice(1)===t)showTab(t);else location.hash=t;window.scrollTo(0,0)}
-window.addEventListener("hashchange",()=>{const h=location.hash.slice(1);if(TABS.includes(h))showTab(h)});
-document.querySelectorAll(".tab").forEach(b=>{b.addEventListener("click",()=>goTab(b.dataset.tab));
-  b.addEventListener("keydown",e=>{const i=TABS.indexOf(b.dataset.tab);let n=null;if(e.key==="ArrowRight")n=(i+1)%TABS.length;else if(e.key==="ArrowLeft")n=(i+TABS.length-1)%TABS.length;if(n!=null){e.preventDefault();goTab(TABS[n]);$("tabbtn-"+TABS[n]).focus()}})});
+const tabsCtrl=window.PulseUI.initTabs({tabs:TABS,storageKey:"tk-tab"});
+const showTab=t=>tabsCtrl.showTab(t);
+const goTab=t=>tabsCtrl.goTab(t);
 function stickyH(){const f=$("filters");return document.querySelector(".tabs").offsetHeight+(getComputedStyle(f).position==="sticky"?f.offsetHeight+6:0)}
 function jumpTo(id){
   st.cats.clear();st.confs.clear();st.text="";st.country=null;$("fText").value="";
@@ -394,19 +390,9 @@ function jumpTo(id){
   window.scrollTo({top:c.getBoundingClientRect().top+window.scrollY-stickyH()-12});
   c.classList.remove("flash");void c.offsetWidth;c.classList.add("flash")}
 $("latestAll").addEventListener("click",()=>goTab("tapahtumat"));
-/* teema: tallennettu valinta tai järjestelmän asetus */
-const mqDark=matchMedia("(prefers-color-scheme: dark)");
-function effTheme(){return document.documentElement.dataset.theme||(mqDark.matches?"dark":"light")}
-function paintThemeBtn(){const d=effTheme()==="dark";const b=$("themeBtn");b.textContent=d?"\u2600\uFE0E":"\u263E";const l=d?"Vaihda vaaleaan teemaan":"Vaihda tummaan teemaan";b.setAttribute("aria-label",l);b.title=l}
-$("themeBtn").addEventListener("click",()=>{const n=effTheme()==="dark"?"light":"dark";const r=document.documentElement;
-  if(n===(mqDark.matches?"dark":"light")){delete r.dataset.theme;try{localStorage.removeItem("tk-theme")}catch(e){}}
-  else{r.dataset.theme=n;try{localStorage.setItem("tk-theme",n)}catch(e){}}
-  paintThemeBtn()});
-mqDark.addEventListener("change",paintThemeBtn);paintThemeBtn();
-/* pysyvän välilehtipalkin korkeus suodatinpalkkia ja vierityskohtia varten */
-{const tb=document.querySelector(".tabs");const f=()=>document.documentElement.style.setProperty("--tabs-h",tb.offsetHeight+"px");f();if(window.ResizeObserver)new ResizeObserver(f).observe(tb)}
+window.PulseUI.initTheme();
 renderConfLegend();render();
-{let t=location.hash.slice(1);if(!TABS.includes(t)){t="yleiskuva";try{const v=localStorage.getItem("tk-tab");if(TABS.includes(v))t=v}catch(e){}}showTab(t)}
+showTab(tabsCtrl.initialTab());
 
 /* ---- Data: data.json ja runs.json ---- */
 const REFRESH_MS=10*60*1000;
