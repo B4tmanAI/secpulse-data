@@ -28,7 +28,7 @@
       "lastStatus": "luettu",
       "method": "feed",
       "name": "CERT Polska RSS",
-      "newestSeen": "2026-12-23",
+      "newestSeen": "2026-12-28",
       "url": "https://cert.pl/rss.xml"
     },
     "certse": {
@@ -168,7 +168,7 @@
       "lastStatus": "luettu",
       "method": "feed",
       "name": "Puolustusministeriö RSS",
-      "newestSeen": "2026-12-25",
+      "newestSeen": "2026-12-28",
       "url": "https://defmin.fi/ajankohtaista/staattiset-rss-syotteet/-/asset_publisher/4HRl1Rg5msuS/rss"
     },
     "pst": {

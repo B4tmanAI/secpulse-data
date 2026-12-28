@@ -6,8 +6,8 @@
   "countries": [
     "FI"
   ],
-  "title": "Ilmavoimat ampui alas todennäköisesti miehittämättömän ilma-aluksen Pihtipudkaan lähellä – epäilty alueloukkaus",
-  "summary": "Puolustusvoimat kertoi ampuneensa alas Suomen ilmatilaan tulleen, todennäköisesti miehittämättömän kohteen Havukkamäen alueella noin 20 km Pihtipudkaalta koilliseen. Tapausta tutkitaan epäiltynä alueloukkauksena, ja Rajavartiolaitos on käynnistänyt esitutkinnan ja on yhteydessä Venäjän rajavartiopalveluun; kohteen alkuperää viranomaiset eivät ole kertoneet.",
+  "title": "Ilmavoimat ampui alas todennäköisesti miehittämättömän ilma-aluksen Pihtiputaan lähellä – epäilty alueloukkaus",
+  "summary": "Puolustusvoimat kertoi ampuneensa alas Suomen ilmatilaan tulleen, todennäköisesti miehittämättömän kohteen Havukkamäen alueella noin 20 km Pihtiputaalta koilliseen. Tapausta tutkitaan epäiltynä alueloukkauksena, ja Rajavartiolaitos on käynnistänyt esitutkinnan ja on yhteydessä Venäjän rajavartiopalveluun; kohteen alkuperää viranomaiset eivät ole kertoneet.",
   "claimant": "Puolustusvoimat, puolustusministeri ja Rajavartiolaitos",
   "confidence": "viranomainen",
   "attribution": "ei nimetty",
@@ -35,5 +35,5 @@
   ],
   "finland": true,
   "thread": "suomen-ilmatilaloukkaukset",
-  "origin": "paivittainen"
+  "origin": "viikkokatsaus"
 }

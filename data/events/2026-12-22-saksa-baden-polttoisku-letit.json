@@ -1,0 +1,27 @@
+{
+  "week": 52,
+  "date": "2026-12-22",
+  "published": "2026-12-22",
+  "category": "sabotaasi",
+  "countries": ["DE"],
+  "title": "Saksa: kaksi latvialaista pidätettiin epäiltynä Ukrainan droonien osia valmistavaan yritykseen kohdistuneen tuhopolton valmistelusta",
+  "summary": "Baden-Württembergin LKA ja Stuttgartin yleinen syyttäjä kertoivat, että kaksi Latvian kansalaista on vangittu epäiltynä terroristisen rikoksen valmistelusta; heidän uskotaan suunnitelleen tuhopolttoa Breisgau-Hochschwarzwaldin alueella sijaitsevaan, Ukrainassa käytettäviin drooneihin osia valmistavaan yritykseen. LKA:n tiedottajan mukaan taustahenkilöt voivat olla Venäjällä, mutta toimeksiantajasta tai Venäjän yhteydestä ei ole vahvistettua tietoa ja tutkinta jatkuu.",
+  "claimant": "Baden-Württembergin LKA ja Stuttgartin yleinen syyttäjä",
+  "confidence": "viranomainen",
+  "attribution": "ei nimetty",
+  "sources": [
+    {
+      "t": "ORF: Anschlagsversuch in D: Festnahmen wegen Terrorverdachts",
+      "u": "https://orf.at/stories/3451766/",
+      "d": "2026-12-22"
+    },
+    {
+      "t": "ZDFheute: Anschlag auf Rüstungsfirma in Ballrechten-Dottingen",
+      "u": "https://www.zdfheute.de/politik/deutschland/cat-anschlag-ballrechten-dottingen-100.html",
+      "d": "2026-12-22"
+    }
+  ],
+  "finland": false,
+  "thread": null,
+  "origin": "viikkokatsaus"
+}
