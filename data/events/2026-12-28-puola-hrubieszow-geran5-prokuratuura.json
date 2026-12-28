@@ -1,0 +1,24 @@
+{
+  "week": 53,
+  "date": "2026-12-28",
+  "published": "2026-12-28",
+  "category": "painostus",
+  "countries": [
+    "PL"
+  ],
+  "title": "Puola: Hrubieszówin lähelle pudonnut kohde oli todennäköisesti venäläinen Geran-5-hyökkäysdrooni",
+  "summary": "Lublinin piirisyyttäjänvirasto kertoi, että hylyn alustava tutkimus viittaa venäläiseen suihkumoottorilliseen Geran-5-droonin, jossa oli taistelukärki; laboratoriotutkimus on kesken. Räjähdys rikkoi ikkunoita kolmella tilalla, loukkaantuneita ei ollut.",
+  "claimant": "Lublinin piirisyyttäjänvirasto",
+  "confidence": "viranomainen",
+  "attribution": "Venäjä",
+  "sources": [
+    {
+      "t": "Notes from Poland: Object that hit Poland likely Russian jet-powered attack drone armed with warhead, say investigators",
+      "u": "https://notesfrompoland.com/2026/12/28/object-that-hit-poland-likely-russian-jet-powered-attack-drone-armed-with-warhead-say-investigators/",
+      "d": "2026-12-28"
+    }
+  ],
+  "finland": false,
+  "thread": null,
+  "origin": "paivittainen"
+}

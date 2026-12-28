@@ -4,8 +4,8 @@
   "start": "2026-12-28",
   "end": "2027-01-03",
   "partial": true,
-  "updatedAt": "2026-12-28T06:01:38+02:00",
-  "picture": "Viikko kesken, tarkistamatta. Viikon alussa ei ole vielä kirjattu uusia vahvistettuja tapahtumia.",
+  "updatedAt": "2026-12-28T18:01:47+02:00",
+  "picture": "Viikko kesken, tarkistamatta. Ulkoministeriö puhutteli Venäjän suurlähettilään Porvoon edustan epäillystä ilmatilaloukkauksesta, ja Lublinin syyttäjät arvioivat Hrubieszówin lähelle pudonneen kohteen venäläiseksi Geran-5-droonin.",
   "finlandNotes": [],
   "coverage": {
     "supo": "luettu",
@@ -34,5 +34,5 @@
     "europol": "ei_pvm",
     "consilium": "luettu"
   },
-  "coverageNote": "28.12. (aamu): Viralliset viranomaissyötteet ja -sivut tarkistettu (Europol ilman julkaisupäivämääriä); KAPO, Säpo ja Nato katettu verkkohauilla, muut hakulähteet tarkistamatta."
+  "coverageNote": "28.12. (ilta): Viralliset viranomaissyötteet ja -sivut tarkistettu (Europol ilman julkaisupäivämääriä); Säpo katettu verkkohaulla, muut hakulähteet (mm. KAPO, PET, VSD, BfV, Nato) tarkistamatta."
 }

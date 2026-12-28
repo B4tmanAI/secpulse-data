@@ -1,0 +1,24 @@
+{
+  "week": 53,
+  "date": "2026-12-28",
+  "published": "2026-12-28",
+  "category": "painostus",
+  "countries": [
+    "FI"
+  ],
+  "title": "Ulkoministeriö puhutteli Venäjän suurlähettilään Porvoon edustan epäillystä ilmatilaloukkauksesta",
+  "summary": "Ulkoministeriö kutsui Venäjän suurlähettilään puhutteluun joulupäivän iltana Porvoon edustalla tapahtuneen epäillyn ilmatilaloukkauksen vuoksi ja esitti Venäjälle selvityspyynnön. Rajavartiolaitoksen mukaan loukkaus tehtiin venäläisellä AN-124-kuljetuskoneella.",
+  "claimant": "Suomen ulkoministeriö",
+  "confidence": "viranomainen",
+  "attribution": "ei nimetty",
+  "sources": [
+    {
+      "t": "Yle: Venäjän suurlähettiläs puhutteluun Porvoon epäillystä ilmatilaloukkauksesta",
+      "u": "https://yle.fi/a/74-20264214",
+      "d": "2026-12-28"
+    }
+  ],
+  "finland": true,
+  "thread": "suomen-ilmatilaloukkaukset",
+  "origin": "paivittainen"
+}
