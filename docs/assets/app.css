@@ -65,9 +65,13 @@
 .threads{display:grid;grid-template-columns:repeat(auto-fill,minmax(290px,1fr));gap:16px}
 .thread{display:flex;flex-direction:column;gap:4px;padding:16px 18px;border:1px solid var(--edge);border-radius:var(--radius);background:color-mix(in srgb,var(--bg) 45%,var(--panel));min-width:0;transition:border-color .2s var(--ease),box-shadow .2s var(--ease),transform .2s var(--ease)}
 .thread:hover{border-color:var(--control-border);box-shadow:var(--shadow-sm);transform:translateY(-2px)}
+.thread.is-fi{border-top:2px solid var(--fi)}
 .thread.stale{background:color-mix(in srgb,var(--soft) 60%,var(--panel));border-color:var(--edge)}
+.thread.stale.is-fi{border-top:2px solid color-mix(in srgb,var(--fi) 55%,var(--edge))}
 .thread-head{display:flex;align-items:flex-start;justify-content:space-between;gap:8px}
-.thread-head h3{min-width:0}
+.thread-head h3{min-width:0;font-size:15px}
+.thread-badges{display:flex;flex-wrap:wrap;justify-content:flex-end;gap:4px;flex:none}
+.fi-badge{flex:none;font-size:10.5px;font-weight:550;color:var(--fi);background:color-mix(in srgb,var(--fi) 12%,var(--panel));border:1px solid color-mix(in srgb,var(--fi) 30%,transparent);border-radius:999px;padding:2px 9px;white-space:nowrap}
 .stale-badge{flex:none;font-size:10.5px;font-weight:500;color:var(--muted);background:var(--panel);border:1px solid var(--edge);border-radius:999px;padding:2px 9px;white-space:nowrap}
 .thread .quiet{font-size:13px;color:var(--muted);margin-top:2px}
 .thread ol{list-style:none;margin:10px 0 0 4px;padding:0 0 0 16px;border-left:2px solid var(--line);display:grid;gap:10px}
@@ -78,8 +82,12 @@
 .thread .d-row{display:flex;flex-wrap:wrap;align-items:center;gap:4px 6px;margin-bottom:2px}
 .thread .d{font-family:var(--f-num);font-size:12px;color:var(--muted)}
 .thread .latest-badge{font-size:10px;font-weight:550;color:var(--ink);background:color-mix(in srgb,var(--c,var(--accent)) 16%,var(--panel));border-radius:999px;padding:1px 8px;line-height:1.4}
-.thread li.is-latest .t-title{font-weight:500;color:var(--ink)}
-.thread .t-title{display:block}
+.thread .t-link{display:block;width:100%;padding:0;border:0;background:none;color:inherit;font:inherit;text-align:left;cursor:pointer;border-radius:4px;transition:color .15s var(--ease)}
+.thread .t-link:hover{color:var(--accent);text-decoration:underline;text-underline-offset:2px}
+.thread .t-link:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
+.thread li.is-latest .t-link{font-weight:500;color:var(--ink)}
+.thread li.is-latest .t-link:hover{color:var(--accent)}
+.thread-hidden{grid-column:1/-1;font-size:12px}
 /* sources */
 .cs{display:inline-block;width:14px;height:14px;border-radius:4px;vertical-align:middle}
 /* weekly report */
