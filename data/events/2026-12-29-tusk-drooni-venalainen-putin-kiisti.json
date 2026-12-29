@@ -1,0 +1,22 @@
+{
+  "week": 53,
+  "date": "2026-12-29",
+  "published": "2026-12-29",
+  "category": "painostus",
+  "countries": ["PL", "RU"],
+  "title": "Tusk: Puolaan pudonnut drooni oli yksiselitteisesti venäläinen – Putin kiisti",
+  "summary": "Pääministeri Tusk sanoi hallituksen kokouksessa Hrubieszówin lähelle pudonneen droonin olevan varmasti venäläinen ja lupasi lähettää todisteet Kremliin sen jälkeen, kun Putin oli kiistänyt droonin venäläisyyden. Puolan tutkijoiden mukaan kyseessä oli todennäköisesti venäläinen Geran-5-hyökkäysdrooni.",
+  "claimant": "Donald Tusk (Puolan pääministeri)",
+  "confidence": "poliittinen",
+  "attribution": "Venäjä",
+  "sources": [
+    {
+      "t": "Notes from Poland: Downed drone “unequivocally Russian and I’ll send evidence to Kremlin,” says Polish PM after Putin denial",
+      "u": "https://notesfrompoland.com/2026/12/29/downed-drone-unequivocally-russian-and-ill-send-evidence-to-kremlin-says-polish-pm-after-putin-denial/",
+      "d": "2026-12-29"
+    }
+  ],
+  "finland": false,
+  "thread": null,
+  "origin": "paivittainen"
+}
