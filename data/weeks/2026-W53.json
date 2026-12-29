@@ -4,17 +4,17 @@
   "start": "2026-12-28",
   "end": "2027-01-03",
   "partial": true,
-  "updatedAt": "2026-12-28T18:01:47+02:00",
-  "picture": "Viikko kesken, tarkistamatta. Ulkoministeriö puhutteli Venäjän suurlähettilään Porvoon edustan epäillystä ilmatilaloukkauksesta, ja Lublinin syyttäjät arvioivat Hrubieszówin lähelle pudonneen kohteen venäläiseksi Geran-5-droonin.",
+  "updatedAt": "2026-12-29T06:03:00+02:00",
+  "picture": "Viikko kesken. Nato aikoo sijoittaa AWACS-tutkavalvontakoneen Pohjolaan tammikuussa, Venäjän SVR uhkasi Puolan ja Romanian saksalaistutkia ja Venäjä julisti Suomi-Venäjä-seuran ei-toivotuksi järjestöksi. Ulkoministeriö puhutteli Venäjän suurlähettilään Porvoon edustan epäillystä ilmatilaloukkauksesta, ja Lublinin syyttäjät arvioivat Hrubieszówin lähelle pudonneen kohteen venäläiseksi Geran-5-droonin.",
   "finlandNotes": [],
   "coverage": {
     "supo": "luettu",
     "raja": "luettu",
     "pv": "ei_tietoa",
     "kapo": "ei_pvm",
-    "vsd": "ei_tietoa",
+    "vsd": "ei_pvm",
     "vdd": "luettu",
-    "pet": "ei_tietoa",
+    "pet": "ei_pvm",
     "fe": "ei_tietoa",
     "sapo": "ei_pvm",
     "pst": "luettu",
@@ -34,5 +34,5 @@
     "europol": "ei_pvm",
     "consilium": "luettu"
   },
-  "coverageNote": "28.12. (ilta): Viralliset viranomaissyötteet ja -sivut tarkistettu (Europol ilman julkaisupäivämääriä); Säpo katettu verkkohaulla, muut hakulähteet (mm. KAPO, PET, VSD, BfV, Nato) tarkistamatta."
+  "coverageNote": "29.12. (aamu): Viralliset viranomaissyötteet ja -sivut tarkistettu (Europol ilman julkaisupäivämääriä); KAPO, PET, VSD, Säpo, Nato ja Britannian ministeriöt katettu verkkohaulla, muut hakulähteet (mm. BfV, Puolustusvoimat, FE) tarkistamatta."
 }

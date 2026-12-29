@@ -1,0 +1,22 @@
+{
+  "week": 53,
+  "date": "2026-12-28",
+  "published": "2026-12-28",
+  "category": "painostus",
+  "countries": ["FI"],
+  "title": "Venäjä julisti Suomi-Venäjä-seuran ei-toivotuksi järjestöksi",
+  "summary": "Venäjän oikeusministeriö on Ylen mukaan luokitellut Suomi-Venäjä-seuran ei-toivotuksi järjestöksi, mikä voi altistaa seuran toimintaan osallistuvat sakoille tai vankeudelle. Seura aikoo jatkaa toimintaansa ja varoittaa Venäjä-siteisten jäsentensä riskeistä.",
+  "claimant": "Venäjän oikeusministeriö (Ylen mukaan)",
+  "confidence": "viranomainen",
+  "attribution": "Venäjä",
+  "sources": [
+    {
+      "t": "Yle News: Russia labels Finnish-Russian Society an 'undesirable organisation'",
+      "u": "https://yle.fi/a/74-20264236?origin=rss",
+      "d": "2026-12-28"
+    }
+  ],
+  "finland": true,
+  "thread": null,
+  "origin": "paivittainen"
+}

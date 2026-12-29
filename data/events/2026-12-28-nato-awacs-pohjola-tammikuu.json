@@ -1,0 +1,27 @@
+{
+  "week": 53,
+  "date": "2026-12-28",
+  "published": "2026-12-28",
+  "category": "painostus",
+  "countries": ["FI", "PL", "NO", "SE"],
+  "title": "Nato lähettää tutkavalvontakoneen Pohjolaan tammikuussa Suomen ohjusvälikohtauksen jälkeen",
+  "summary": "Yle kertoo Naton ylemmän sotilasviranomaisen vahvistaneen, että Nato sijoittaa AWACS-tutkavalvontakoneen Pohjoismaiden ylle tammikuussa. Päätös liittyy Suomen ilmatilassa torjuttuun venäläiseen ohjukseen ja Puolaan pudonneeseen kohteeseen.",
+  "claimant": "Naton ylempi sotilasviranomainen (Ylen mukaan)",
+  "confidence": "viranomainen",
+  "attribution": "ei nimetty",
+  "sources": [
+    {
+      "t": "Yle News: Nato plans AWACS air surveillance over Nordics following missile incursions",
+      "u": "https://yle.fi/a/74-20264138?origin=rss",
+      "d": "2026-12-28"
+    },
+    {
+      "t": "Yle: Nato Ylelle: Nato lähettää tutkavalvontakoneensa Pohjoismaiden ylle tammikuussa",
+      "u": "https://yle.fi/a/74-20264121?origin=rss",
+      "d": "2026-12-27"
+    }
+  ],
+  "finland": true,
+  "thread": "suomen-ilmatilaloukkaukset",
+  "origin": "paivittainen"
+}

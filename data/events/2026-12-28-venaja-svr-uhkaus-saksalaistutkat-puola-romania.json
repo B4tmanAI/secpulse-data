@@ -1,0 +1,22 @@
+{
+  "week": 53,
+  "date": "2026-12-28",
+  "published": "2026-12-28",
+  "category": "painostus",
+  "countries": ["PL", "RO", "DE"],
+  "title": "Venäjän SVR uhkaa Puolaa ja Romaniaa: saksalaistutkat olisivat ensimmäisiä iskun kohteita",
+  "summary": "Venäjän ulkomaantiedustelu SVR varoitti Notes from Polandin mukaan, että Puolaan ja Romaniaan suunnitellut saksalais-israelilaistutkat eivät lisäisi maiden turvallisuutta ja että Naton hyökätessä Venäjää vastaan ensimmäiset vastaiskut kohdistuisivat niihin. Puolan puolustusministeri oli aiemmin vahvistanut neuvottelujen käyneen ilman päätöstä.",
+  "claimant": "Venäjän SVR (Notes from Polandin mukaan)",
+  "confidence": "poliittinen",
+  "attribution": "Venäjä",
+  "sources": [
+    {
+      "t": "Notes from Poland: Russian warns Poland and Romania that hosting German radars would make them first targets",
+      "u": "https://notesfrompoland.com/2026/12/28/russian-warns-poland-and-romania-that-hosting-german-radars-would-make-them-first-targets/",
+      "d": "2026-12-28"
+    }
+  ],
+  "finland": false,
+  "thread": null,
+  "origin": "paivittainen"
+}
