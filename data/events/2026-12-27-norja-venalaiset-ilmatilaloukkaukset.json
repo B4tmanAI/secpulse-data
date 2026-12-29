@@ -1,0 +1,22 @@
+{
+  "week": 52,
+  "date": "2026-12-27",
+  "published": "2026-12-27",
+  "category": "painostus",
+  "countries": ["NO"],
+  "title": "Norja: venäläiset koneet loukanneet ilmatilaa kahdesti tänä vuonna",
+  "summary": "Norjan puolustusvoimien mukaan venäläiset lentokoneet loukkasivat Norjan ilmatilaa heinäkuussa Andøyan länsipuolella ja joulukuussa Vardøn itäpuolella; molempien arvioidaan johtuneen todennäköisesti navigointivirheistä. Puolustusministeri Sandvik sanoi loukkausten olevan hyväksymättömiä riippumatta siitä, ovatko ne tahallisia, ja että vastaavia tapauksia on ollut viisi alle kahdessa vuodessa.",
+  "claimant": "Norjan puolustusvoimat ja puolustusministeri Tore O. Sandvik (VG:lle)",
+  "confidence": "viranomainen",
+  "attribution": "ei nimetty",
+  "sources": [
+    {
+      "t": "DR (Ritzau): Russiske fly krænkede norsk luftrum to gange i år",
+      "u": "https://www.dr.dk/nyheder/seneste/russiske-fly-kraenkede-norsk-luftrum-gange-i-aar",
+      "d": "2026-12-27"
+    }
+  ],
+  "finland": false,
+  "thread": null,
+  "origin": "paivittainen"
+}
