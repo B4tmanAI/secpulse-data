@@ -4,7 +4,7 @@
   "start": "2026-12-28",
   "end": "2027-01-03",
   "partial": true,
-  "updatedAt": "2026-12-29T18:02:02+02:00",
+  "updatedAt": "2026-12-30T06:03:00+02:00",
   "picture": "Viikko kesken. Putin myönsi Stubbille puhelussa Pyhäjärven ohjuksen olleen venäläinen ja selitti sitä tekniseksi viaksi, ja Suomen ja Venäjän rajavaltuutetut tapasivat asian vuoksi 29.12. Nato aikoo sijoittaa AWACS-tutkavalvontakoneen Pohjolaan tammikuussa, Venäjän SVR uhkasi Puolan ja Romanian saksalaistutkia ja Venäjä julisti Suomi-Venäjä-seuran ei-toivotuksi järjestöksi. Ulkoministeriö puhutteli Venäjän suurlähettilään Porvoon edustan epäillystä ilmatilaloukkauksesta, ja Lublinin syyttäjät arvioivat Hrubieszówin lähelle pudonneen kohteen venäläiseksi Geran-5-droonin.",
   "finlandNotes": [],
   "coverage": {
@@ -34,5 +34,5 @@
     "europol": "ei_pvm",
     "consilium": "luettu"
   },
-  "coverageNote": "29.12. (ilta): Viralliset viranomaissyötteet ja -sivut tarkistettu (Europol ilman julkaisupäivämääriä); KAPO, PET, VSD, Säpo, Nato ja Britannian ministeriöt katettu verkkohaulla, muut hakulähteet (mm. BfV, Puolustusvoimat, FE) tarkistamatta."
+  "coverageNote": "30.12. (aamu): Liettuan FNTT:n tapaus kirjattu LRT:n raportin perusteella. 29.12. (ilta): Viralliset viranomaissyötteet ja -sivut tarkistettu (Europol ilman julkaisupäivämääriä); KAPO, PET, VSD, Säpo, Nato ja Britannian ministeriöt katettu verkkohaulla, muut hakulähteet (mm. BfV, Puolustusvoimat, FE) tarkistamatta."
 }

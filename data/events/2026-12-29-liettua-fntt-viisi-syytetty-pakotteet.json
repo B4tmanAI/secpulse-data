@@ -1,0 +1,22 @@
+{
+  "week": 53,
+  "date": "2026-12-29",
+  "published": "2026-12-29",
+  "category": "sabotaasi",
+  "countries": ["LT"],
+  "title": "Liettua: viisi epäiltyä auttoi vierasta valtiota ja kiersi pakotteita",
+  "summary": "Liettuan talousrikostutkintapalvelu FNTT kertoi, että kolmea Venäjän ja kahta Liettuan kansalaista epäillään Liettuaa vastaan toimivan valtion avustamisesta ja pakotteiden kiertämisestä. FNTT:n mukaan epäillyt perustivat Liettuaan kaksi yritystä, jotka toimivat Venäjän tiedustelupalvelujen toimeksiannoilla ja välittivät sotateollisuudelle tarkoitettuja laitteita; kaikki viisi ovat tutkintavankeudessa.",
+  "claimant": "Liettuan talousrikostutkintapalvelu FNTT",
+  "confidence": "viranomainen",
+  "attribution": "Venäjä",
+  "sources": [
+    {
+      "t": "LRT: Five suspected of helping Russia evade sanctions and undermine Lithuania’s security",
+      "u": "https://www.lrt.lt/en/news-in-english/19/3159125/five-suspected-of-helping-russia-evade-sanctions-and-undermine-lithuania-s-security",
+      "d": "2026-12-29"
+    }
+  ],
+  "finland": false,
+  "thread": null,
+  "origin": "paivittainen"
+}
