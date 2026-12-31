@@ -2,22 +2,19 @@
    Yleiskuva, kartta+trendi, tapahtumaloki viikoittain, ketjut, Suomi ja lähteet. */
 :root{
   --brand:var(--brand-sec);
-  --accent:var(--brand-sec);
   --c-painostus:#be123c; --c-sabotaasi:#6342b8; --c-maahantulo:#b45309; --c-informaatio:#0f766e; --c-kyber:#2563eb;
   --k-oikeus:#15803d; --k-viranomainen:#2563eb; --k-poliittinen:#b45309; --k-epaily:#64748b;
-  --heat0:#eef2f6; --heat1:#a7f3d0; --heat2:#fde68a; --heat3:#fb923c; --heat4:#e11d48; --fi:#2563eb;
+  --heat0:#f2f2f2; --heat1:#a7f3d0; --heat2:#fde68a; --heat3:#fb923c; --heat4:#e11d48; --fi:#2563eb;
 }
 @media (prefers-color-scheme: dark){:root:not([data-theme="light"]){
-  --accent:var(--brand-sec);
   --c-painostus:#fb7185; --c-sabotaasi:#a78bfa; --c-maahantulo:#fbbf24; --c-informaatio:#2dd4bf; --c-kyber:#60a5fa;
   --k-oikeus:#4ade80; --k-viranomainen:#60a5fa; --k-poliittinen:#fbbf24; --k-epaily:#94a3b8;
-  --heat0:#1c2636; --heat1:#14532d; --heat2:#854d0e; --heat3:#c2410c; --heat4:#e11d48; --fi:#60a5fa;
+  --heat0:#1a1a1a; --heat1:#14532d; --heat2:#854d0e; --heat3:#c2410c; --heat4:#e11d48; --fi:#60a5fa;
 }}
 :root[data-theme="dark"]{
-  --accent:var(--brand-sec);
   --c-painostus:#fb7185; --c-sabotaasi:#a78bfa; --c-maahantulo:#fbbf24; --c-informaatio:#2dd4bf; --c-kyber:#60a5fa;
   --k-oikeus:#4ade80; --k-viranomainen:#60a5fa; --k-poliittinen:#fbbf24; --k-epaily:#94a3b8;
-  --heat0:#1c2636; --heat1:#14532d; --heat2:#854d0e; --heat3:#c2410c; --heat4:#e11d48; --fi:#60a5fa;
+  --heat0:#1a1a1a; --heat1:#14532d; --heat2:#854d0e; --heat3:#c2410c; --heat4:#e11d48; --fi:#60a5fa;
 }
 /* latest */
 .latest button{grid-template-columns:52px 8px minmax(0,1fr) auto}
