@@ -9,7 +9,7 @@
       "url": "https://www.abw.gov.pl/dokumenty/rss/24-rss-748.rss"
     },
     "bfv": {
-      "lastChecked": "2026-12-26",
+      "lastChecked": "2026-12-31",
       "lastStatus": "ei_pvm",
       "method": "search",
       "name": "BfV"
@@ -101,13 +101,13 @@
       "name": "Liettuan puolustusministeriö"
     },
     "kapo": {
-      "lastChecked": "2026-12-30",
+      "lastChecked": "2026-12-31",
       "lastStatus": "ei_pvm",
       "method": "search",
       "name": "KAPO"
     },
     "mi5": {
-      "lastChecked": "2026-12-30",
+      "lastChecked": "2026-12-31",
       "lastStatus": "ei_pvm",
       "method": "search",
       "name": "MI5"
@@ -121,7 +121,7 @@
       "url": "https://mil.ee/en/feed/"
     },
     "nato": {
-      "lastChecked": "2026-12-30",
+      "lastChecked": "2026-12-31",
       "lastStatus": "ei_pvm",
       "method": "search",
       "name": "Nato ja Allied Air Command"
@@ -135,11 +135,11 @@
       "url": "https://www.kyberturvallisuuskeskus.fi/feed/rss/fi"
     },
     "ncscuk": {
-      "lastChecked": "2026-12-30",
+      "lastChecked": "2026-12-31",
       "lastStatus": "luettu",
       "method": "feed",
       "name": "NCSC UK RSS",
-      "newestSeen": "2026-12-16",
+      "newestSeen": "2026-12-30",
       "url": "https://www.ncsc.gov.uk/api/1/services/v1/all-rss-feed.xml"
     },
     "nksc": {
@@ -180,7 +180,7 @@
       "url": "https://www.pst.no/feed/"
     },
     "pv": {
-      "lastChecked": "2026-12-30",
+      "lastChecked": "2026-12-31",
       "lastStatus": "ei_pvm",
       "method": "search",
       "name": "Puolustusvoimat"
@@ -200,7 +200,7 @@
       "name": "Viron RIA/CERT-EE"
     },
     "sapo": {
-      "lastChecked": "2026-12-30",
+      "lastChecked": "2026-12-31",
       "lastStatus": "ei_pvm",
       "method": "search",
       "name": "Säpo"
@@ -214,11 +214,11 @@
       "url": "https://supo.fi/uutiset/-/asset_publisher/yQeKxbecV9k4/rss"
     },
     "ukmod": {
-      "lastChecked": "2026-12-30",
+      "lastChecked": "2026-12-31",
       "lastStatus": "luettu",
       "method": "feed",
       "name": "Britannian puolustusministeriö (gov.uk Atom)",
-      "newestSeen": "2026-12-24",
+      "newestSeen": "2026-12-31",
       "url": "https://www.gov.uk/search/news-and-communications.atom?organisations%5B%5D=ministry-of-defence"
     },
     "vdd": {

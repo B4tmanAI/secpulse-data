@@ -1,0 +1,22 @@
+{
+  "week": 53,
+  "date": "2026-12-30",
+  "published": "2026-12-30",
+  "category": "sabotaasi",
+  "countries": ["SE"],
+  "title": "Ruotsi: Karlskogan sabotaasivalmistelusta epäilty vapautettiin",
+  "summary": "Joulun alla Karlskogan puolustusteollisuusalueella pidätettyä ulkomaalaista, joka oli vangittu epäiltynä sabotaasin valmistelusta, ei enää pidetä vangittuna. Syyttäjän mukaan epäilyt ovat heikentyneet, eikä hän ole enää todennäköisin perustein epäilty.",
+  "claimant": "Syyttäjä, Riksenheten för säkerhetsmål",
+  "confidence": "oikeus",
+  "attribution": "ei nimetty",
+  "sources": [
+    {
+      "t": "SVT (TT/P4 Örebro): Häktad för sabotageplan i Karlskoga frisläppt",
+      "u": "https://www.svt.se/nyheter/lokalt/orebro/haktad-for-sabotageplan-i-karlskrona-frislappt",
+      "d": "2026-12-30"
+    }
+  ],
+  "finland": false,
+  "thread": null,
+  "origin": "paivittainen"
+}
