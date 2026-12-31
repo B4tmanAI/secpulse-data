@@ -1,7 +1,7 @@
 {
   "items": {
     "abw": {
-      "lastChecked": "2026-12-30",
+      "lastChecked": "2026-12-31",
       "lastStatus": "luettu",
       "method": "feed",
       "name": "ABW RSS",
@@ -15,7 +15,7 @@
       "name": "BfV"
     },
     "certlv": {
-      "lastChecked": "2026-12-30",
+      "lastChecked": "2026-12-31",
       "lastStatus": "luettu",
       "method": "feed",
       "name": "CERT.LV RSS",
@@ -24,7 +24,7 @@
       "url": "https://www.cert.lv/en/feed/rss/news"
     },
     "certpl": {
-      "lastChecked": "2026-12-30",
+      "lastChecked": "2026-12-31",
       "lastStatus": "luettu",
       "method": "feed",
       "name": "CERT Polska RSS",
@@ -32,7 +32,7 @@
       "url": "https://cert.pl/rss.xml"
     },
     "certse": {
-      "lastChecked": "2026-12-30",
+      "lastChecked": "2026-12-31",
       "lastStatus": "luettu",
       "method": "page",
       "name": "CERT-SE",
@@ -40,7 +40,7 @@
       "url": "https://www.cert.se/"
     },
     "consilium": {
-      "lastChecked": "2026-12-30",
+      "lastChecked": "2026-12-31",
       "lastStatus": "luettu",
       "method": "feed",
       "name": "EU:n neuvosto RSS",
@@ -60,14 +60,14 @@
       "name": "Puolan operatiivinen johto"
     },
     "europol": {
-      "lastChecked": "2026-12-30",
+      "lastChecked": "2026-12-31",
       "lastStatus": "ei_pvm",
       "method": "feed",
       "name": "Europol RSS",
       "url": "https://www.europol.europa.eu/rss.xml"
     },
     "euvsdisinfo": {
-      "lastChecked": "2026-12-30",
+      "lastChecked": "2026-12-31",
       "lastStatus": "luettu",
       "method": "feed",
       "name": "EUvsDisinfo RSS",
@@ -75,13 +75,13 @@
       "url": "https://euvsdisinfo.eu/feed/"
     },
     "fe": {
-      "lastChecked": "2026-12-22",
+      "lastChecked": "2026-12-31",
       "lastStatus": "ei_pvm",
       "method": "search",
       "name": "FE"
     },
     "fm": {
-      "lastChecked": "2026-12-30",
+      "lastChecked": "2026-12-31",
       "lastStatus": "luettu",
       "method": "page",
       "name": "Försvarsmakten (Mynewsdesk)",
@@ -113,11 +113,12 @@
       "name": "MI5"
     },
     "mil": {
-      "lastChecked": "2026-12-30",
+      "lastChecked": "2026-12-31",
       "lastStatus": "luettu",
       "method": "feed",
       "name": "Viron puolustusvoimat RSS",
       "newestSeen": "2026-12-11",
+      "staleSince": "2026-12-11",
       "url": "https://mil.ee/en/feed/"
     },
     "nato": {
@@ -127,7 +128,7 @@
       "name": "Nato ja Allied Air Command"
     },
     "ncsc": {
-      "lastChecked": "2026-12-30",
+      "lastChecked": "2026-12-31",
       "lastStatus": "luettu",
       "method": "feed",
       "name": "Kyberturvallisuuskeskus RSS",
@@ -143,13 +144,13 @@
       "url": "https://www.ncsc.gov.uk/api/1/services/v1/all-rss-feed.xml"
     },
     "nksc": {
-      "lastChecked": "2026-12-22",
+      "lastChecked": "2026-12-31",
       "lastStatus": "ei_pvm",
       "method": "search",
       "name": "Liettuan NKSC"
     },
     "npsa": {
-      "lastChecked": "2026-12-30",
+      "lastChecked": "2026-12-31",
       "lastStatus": "luettu",
       "method": "feed",
       "name": "NPSA (gov.uk Atom)",
@@ -158,13 +159,13 @@
       "url": "https://www.gov.uk/search/news-and-communications.atom?organisations%5B%5D=national-protective-security-authority"
     },
     "pet": {
-      "lastChecked": "2026-12-30",
+      "lastChecked": "2026-12-31",
       "lastStatus": "ei_pvm",
       "method": "search",
       "name": "PET"
     },
     "pm": {
-      "lastChecked": "2026-12-30",
+      "lastChecked": "2026-12-31",
       "lastStatus": "luettu",
       "method": "feed",
       "name": "Puolustusministeriö RSS",
@@ -172,11 +173,12 @@
       "url": "https://defmin.fi/ajankohtaista/staattiset-rss-syotteet/-/asset_publisher/4HRl1Rg5msuS/rss"
     },
     "pst": {
-      "lastChecked": "2026-12-30",
+      "lastChecked": "2026-12-31",
       "lastStatus": "luettu",
       "method": "feed",
       "name": "PST RSS",
       "newestSeen": "2026-12-11",
+      "staleSince": "2026-12-11",
       "url": "https://www.pst.no/feed/"
     },
     "pv": {
@@ -186,7 +188,7 @@
       "name": "Puolustusvoimat"
     },
     "raja": {
-      "lastChecked": "2026-12-30",
+      "lastChecked": "2026-12-31",
       "lastStatus": "luettu",
       "method": "feed",
       "name": "Rajavartiolaitos RSS",
@@ -206,7 +208,7 @@
       "name": "Säpo"
     },
     "supo": {
-      "lastChecked": "2026-12-30",
+      "lastChecked": "2026-12-31",
       "lastStatus": "luettu",
       "method": "feed",
       "name": "Supo RSS",
@@ -222,7 +224,7 @@
       "url": "https://www.gov.uk/search/news-and-communications.atom?organisations%5B%5D=ministry-of-defence"
     },
     "vdd": {
-      "lastChecked": "2026-12-30",
+      "lastChecked": "2026-12-31",
       "lastStatus": "luettu",
       "method": "page",
       "name": "VDD tiedotteet",
