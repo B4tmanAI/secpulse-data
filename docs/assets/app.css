@@ -92,7 +92,7 @@
 .rep-body{min-width:0}
 .rep-body .rep-title{font-size:18px;font-weight:400;letter-spacing:-.015em;margin:14px 0 4px;text-wrap:balance}
 .rep-body h4{font-size:13px;font-weight:500;margin:18px 0 6px;color:var(--muted)}
-.rep-body p{margin:0;font-size:14.5px;line-height:1.6}
+.rep-body p{margin:0;font-size:14.5px;line-height:1.6;text-wrap:pretty}
 .rep-body ul{margin:0;padding-left:18px}
 .rep-body li{margin:7px 0;font-size:14.5px;line-height:1.55}
 .rep-body .ref{font-family:var(--f-num);font-size:12px;color:var(--muted);margin-left:4px}

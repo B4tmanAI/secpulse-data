@@ -28,7 +28,7 @@ function isoWeek(d){const t=new Date(d+"T12:00:00Z");const day=(t.getUTCDay()+6)
 const wkOf=e=>e.week||isoWeek(e.published||e.date);
 /* vuosi+viikko lajittelua varten (vuodenvaihteen viikot oikeaan vuoteen) */
 const wkKey=e=>{const d=e.published||e.date||"";let y=+d.slice(0,4);const m=+d.slice(5,7),w=wkOf(e);if(w<=2&&m===12)y++;else if(w>=52&&m===1)y--;return y*100+w};
-const sortLog=a=>a.slice().sort((x,y)=>wkKey(y)-wkKey(x)||(y.date||"").localeCompare(x.date||"")||(y.published||"").localeCompare(x.published||""));
+const sortLog=a=>a.toSorted((x,y)=>wkKey(y)-wkKey(x)||(y.date||"").localeCompare(x.date||"")||(y.published||"").localeCompare(x.published||""));
 
 function allWeeks(){const s=new Set(weeks.map(w=>w.week));events.forEach(e=>s.add(wkOf(e)));return[...s].sort((a,b)=>a-b)}
 function latestWeek(){const ws=allWeeks();return ws.length?ws[ws.length-1]:null}
@@ -47,7 +47,7 @@ function setStatus(kind,text){$("statusDot").className="dot"+(kind?" "+kind:"");
 
 function renderControls(){
   const sel=$("fWeek");sel.replaceChildren();const lw=latestWeek();
-  allWeeks().slice().reverse().forEach(w=>{const wd=weeks.find(x=>x.week===w);sel.append(el("option",{value:w===lw?"latest":String(w)},`Viikko ${w}`+(wd?` (${fmtShort(wd.start)}–${fmtShort(wd.end)})`+(wd.partial?" kesken":""):" (kesken)")+(w===lw?" · uusin":"")))});
+  allWeeks().toReversed().forEach(w=>{const wd=weeks.find(x=>x.week===w);sel.append(el("option",{value:w===lw?"latest":String(w)},`Viikko ${w}`+(wd?` (${fmtShort(wd.start)}–${fmtShort(wd.end)})`+(wd.partial?" kesken":""):" (kesken)")+(w===lw?" · uusin":"")))});
   sel.value=[...sel.options].some(o=>o.value===st.repWeek)?st.repWeek:"latest";
   const fc=$("fCat");fc.replaceChildren();CATS.forEach(([k,n])=>fc.append(el("button",{class:"chip",type:"button","aria-pressed":String(st.cats.has(k)),onclick:()=>{st.cats.has(k)?st.cats.delete(k):st.cats.add(k);render()}},el("i",{style:`background:var(--c-${k})`}),n)));
   const fk=$("fConf");fk.replaceChildren();CONF.forEach(([k,n])=>fk.append(el("button",{class:"chip",type:"button","aria-pressed":String(st.confs.has(k)),onclick:()=>{st.confs.has(k)?st.confs.delete(k):st.confs.add(k);render()}},el("i",{style:`background:var(--k-${k})`}),n)));
@@ -144,7 +144,7 @@ function renderMap(){
   const cLayer=svgEl("g",{class:"map-countries"});
   const lLayer=svgEl("g",{class:"map-labels","aria-hidden":"true"});
   // Piirrä Suomi, valittu maa ja pienet markkerimaat viimeisenä, jotteivät reunukset peity.
-  const ordered=countries.slice().sort((a,b)=>{
+  const ordered=countries.toSorted((a,b)=>{
     const pa=(a.marker?2:0)+(a.code==="FI"?3:0)+(st.country===a.code?4:0);
     const pb=(b.marker?2:0)+(b.code==="FI"?3:0)+(st.country===b.code?4:0);
     return pa-pb;
@@ -254,7 +254,7 @@ function renderLog(){
 
 function renderLatest(){
   const box=$("latest");box.replaceChildren();const key=e=>(e.published||e.date||"");
-  const top=events.slice().sort((a,b)=>key(b).localeCompare(key(a))||(b.date||"").localeCompare(a.date||"")).slice(0,6);
+  const top=events.toSorted((a,b)=>key(b).localeCompare(key(a))||(b.date||"").localeCompare(a.date||"")).slice(0,6);
   if(!top.length){box.append(el("li",{class:"muted"},loadedOnce?"Ei tapahtumia.":"Ladataan…"));return}
   top.forEach(e=>box.append(el("li",{},el("button",{type:"button",title:"Näytä tapahtuma Tapahtumat-välilehdellä",onclick:()=>jumpTo(e.id)},
     el("span",{class:"d"},fmtShort(key(e))),el("span",{class:"c",style:`--c:var(--c-${safeCat(e.category)})`,title:CATN[e.category]||""}),el("span",{class:"t"},e.title),
