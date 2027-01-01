@@ -1,5 +1,6 @@
 /* SecPulsen sovelluskohtaiset tyylit (täydentää assets/pulse-shell.css -tiedostoa).
    Yleiskuva, kartta+trendi, tapahtumaloki viikoittain, ketjut, Suomi ja lähteet. */
+@layer app {
 :root{
   --brand:var(--brand-sec);
   --c-painostus:#be123c; --c-sabotaasi:#6342b8; --c-maahantulo:#b45309; --c-informaatio:#0f766e; --c-kyber:#2563eb;
@@ -102,3 +103,4 @@
 .rep-copy{width:100%;min-height:180px;margin-top:10px;font:12.5px/1.55 var(--f-mono);background:var(--panel);color:var(--ink);border:1px solid var(--line);border-radius:var(--radius-s);padding:10px}
 .rep-tools label.sel{display:flex;gap:6px;align-items:center;font-size:13px}
 @media (prefers-reduced-motion:reduce){.ev.flash{animation:none;outline:2px solid var(--accent)}.thread:hover{transform:none}}
+}
